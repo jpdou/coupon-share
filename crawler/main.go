@@ -1,9 +1,8 @@
 package main
 
 import (
-	_ "embed"
+	"errors"
 	"flag"
-	"fmt"
 	"log"
 	"os"
 	"path/filepath"
@@ -11,29 +10,79 @@ import (
 	"time"
 )
 
-//go:embed seeds.txt
-var seedList string
-
 func main() {
 	log.SetFlags(0)
 
-	merchants := flag.String("merchants", "", "comma-separated Groupon coupon slugs or URLs (default: seeds.txt)")
 	outDir := flag.String("out", defaultOutDir(), "directory for one <slug>.json file per merchant")
-	liveOnly := flag.Bool("live-only", false, "fail instead of falling back to the Wayback Machine")
+	queuePath := flag.String("queue", defaultQueuePath(), "merchant queue file consumed by default (one slug per line)")
+	brand := flag.String("brand", "", "comma-separated merchant slugs or Groupon coupon URLs to crawl instead of the queue")
+	limit := flag.Int("limit", 0, "maximum number of pending merchants to crawl this run (0 = all pending)")
+	progressPath := flag.String("progress", "", "resume progress file (default: crawl-progress.json next to the output directory)")
+	force := flag.Bool("force", false, "re-crawl merchants already marked done/empty or with an existing output file")
 	timeout := flag.Duration("timeout", 45*time.Second, "timeout per browser/HTTP request")
-	delay := flag.Duration("delay", 1500*time.Millisecond, "pause between merchants")
+	delay := flag.Duration("delay", 1500*time.Millisecond, "pause between page requests to rate-limit the crawl")
 	headless := flag.Bool("headless", false, "run Chrome headless (a visible window is more reliable against Groupon's bot check)")
 	chromePath := flag.String("chrome", "", "path to Chrome/Edge executable (default: auto-detect, or CHROME_PATH)")
-	noBrowser := flag.Bool("no-browser", false, "use plain HTTP instead of driving Chrome")
+	noBrowser := flag.Bool("no-browser", false, "use plain HTTP instead of driving Chrome (Groupon will likely return 403)")
+	discoverHTML := flag.String("discover-html", "", "parse a saved Groupon all-brands HTML file, write the merchant queue, and exit")
 	flag.Parse()
 
-	slugs, err := resolveSlugs(*merchants)
+	if *discoverHTML != "" {
+		data, err := os.ReadFile(*discoverHTML)
+		if err != nil {
+			log.Fatalf("read %s: %v", *discoverHTML, err)
+		}
+		slugs, err := extractCouponSlugs(data)
+		if err != nil {
+			log.Fatal(err)
+		}
+		if len(slugs) == 0 {
+			log.Fatalf("no merchant coupon links found in %s", *discoverHTML)
+		}
+		if err := writeSlugQueue(*queuePath, slugs); err != nil {
+			log.Fatal(err)
+		}
+		log.Printf("discovered %d merchant slugs -> %s", len(slugs), *queuePath)
+		for i, slug := range slugs {
+			if i == 10 {
+				log.Printf("  ... and %d more", len(slugs)-i)
+				break
+			}
+			log.Printf("  %s", slug)
+		}
+		return
+	}
+
+	if *progressPath == "" {
+		*progressPath = filepath.Join(filepath.Dir(*outDir), "crawl-progress.json")
+	}
+
+	var (
+		slugs []string
+		err   error
+	)
+	if strings.TrimSpace(*brand) != "" {
+		slugs, err = parseBrandList(*brand)
+	} else {
+		slugs, err = readSlugQueue(*queuePath)
+	}
+	if err != nil {
+		log.Fatal(err)
+	}
+
+	progress, err := loadProgress(*progressPath)
 	if err != nil {
 		log.Fatal(err)
 	}
 	if err := os.MkdirAll(*outDir, 0o755); err != nil {
 		log.Fatalf("create output directory: %v", err)
 	}
+
+	source := *queuePath
+	if strings.TrimSpace(*brand) != "" {
+		source = "-brand"
+	}
+	log.Printf("source: %s (%d merchants)  progress: %s", source, len(slugs), *progressPath)
 
 	var browser *browserFetcher
 	if *noBrowser {
@@ -42,43 +91,78 @@ func main() {
 		path := detectChrome(*chromePath)
 		fetcher, err := newBrowserFetcher(*timeout, *headless, path)
 		if err != nil {
-			log.Printf("Chrome unavailable (%v); falling back to HTTP fetches", err)
-		} else {
-			if path == "" {
-				path = "auto-detected Chrome"
-			}
-			log.Printf("using browser: %s", path)
-			browser = fetcher
+			log.Fatalf("Chrome unavailable: %v (install Chrome/Edge, pass -chrome, or use -no-browser explicitly)", err)
 		}
+		if path == "" {
+			path = "auto-detected Chrome"
+		}
+		log.Printf("using browser: %s", path)
+		browser = fetcher
 	}
 
-	crawler := newCrawler(*timeout, *liveOnly, browser)
-	failed := 0
-	for i, slug := range slugs {
-		if i > 0 && *delay > 0 {
+	crawler := newCrawler(*timeout, browser)
+
+	var done, empty, failed, skipped, pending, processed int
+	for _, slug := range slugs {
+		outPath := filepath.Join(*outDir, slug+".json")
+		if !*force {
+			if progress.settled(slug) {
+				skipped++
+				continue
+			}
+			if _, statErr := os.Stat(outPath); statErr == nil {
+				skipped++
+				continue
+			}
+		}
+		if *limit > 0 && processed >= *limit {
+			pending++
+			continue
+		}
+		if processed > 0 && *delay > 0 {
 			time.Sleep(*delay)
 		}
+		processed++
 
-		store, source, err := crawler.Crawl(slug)
-		if err != nil {
-			log.Printf("FAIL %-18s %v", slug, err)
+		store, fetchedFrom, err := crawler.Crawl(slug)
+		if errors.Is(err, errBlocked) {
+			log.Printf("ABORT %-32s %v", slug, err)
+			log.Printf("Cloudflare blocked Groupon for merchant %q; stopping this run. Finished progress and output files were kept.", slug)
+			browser.Close()
+			os.Exit(1)
+		}
+		switch {
+		case err == nil:
+			if writeErr := writeJSON(outPath, store); writeErr != nil {
+				log.Printf("FAIL  %-32s %v", slug, writeErr)
+				progress.record(slug, statusFailed, 0, fetchedFrom, writeErr)
+				failed++
+			} else {
+				log.Printf("OK    %-32s %2d offers  %-18s -> %s", slug, len(store.Offers), fetchedFrom, outPath)
+				progress.record(slug, statusDone, len(store.Offers), fetchedFrom, nil)
+				done++
+			}
+		case errors.Is(err, errNoOffers):
+			log.Printf("EMPTY %-32s %v", slug, err)
+			progress.record(slug, statusEmpty, 0, "", err)
+			empty++
+		default:
+			log.Printf("FAIL  %-32s %v", slug, err)
+			progress.record(slug, statusFailed, 0, "", err)
 			failed++
-			continue
 		}
 
-		path := filepath.Join(*outDir, store.Slug+".json")
-		if err := writeJSON(path, store); err != nil {
-			log.Printf("FAIL %-18s %v", slug, err)
-			failed++
-			continue
+		if saveErr := progress.save(*progressPath); saveErr != nil {
+			browser.Close()
+			log.Fatalf("save progress: %v", saveErr)
 		}
-		log.Printf("OK   %-18s %2d offers  %-18s -> %s", slug, len(store.Offers), source, path)
 	}
 
 	browser.Close()
 
+	log.Printf("summary: done=%d empty=%d failed=%d skipped=%d pending=%d", done, empty, failed, skipped, pending)
 	if failed > 0 {
-		log.Printf("%d of %d merchants failed", failed, len(slugs))
+		log.Printf("%d merchant(s) failed; failed merchants are retried on the next run", failed)
 		os.Exit(1)
 	}
 }
@@ -90,33 +174,11 @@ func defaultOutDir() string {
 	return filepath.Join("data", "merchants")
 }
 
-func resolveSlugs(raw string) ([]string, error) {
-	items := strings.Split(seedList, "\n")
-	if strings.TrimSpace(raw) != "" {
-		items = strings.FieldsFunc(raw, func(r rune) bool {
-			return r == ',' || r == '\n' || r == '\r'
-		})
+func defaultQueuePath() string {
+	if wd, err := os.Getwd(); err == nil && strings.EqualFold(filepath.Base(wd), "crawler") {
+		return "brands.txt"
 	}
-
-	seen := make(map[string]bool)
-	slugs := make([]string, 0, len(items))
-	for _, item := range items {
-		item = strings.TrimSpace(item)
-		if item == "" || strings.HasPrefix(item, "#") {
-			continue
-		}
-		slug := normalizeSlug(item)
-		if slug == "" || seen[slug] {
-			continue
-		}
-		seen[slug] = true
-		slugs = append(slugs, slug)
-	}
-
-	if len(slugs) == 0 {
-		return nil, fmt.Errorf("no merchant slugs provided")
-	}
-	return slugs, nil
+	return filepath.Join("crawler", "brands.txt")
 }
 
 func normalizeSlug(raw string) string {

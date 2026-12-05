@@ -1,47 +1,47 @@
 package main
 
 import (
-	"encoding/json"
+	"errors"
 	"fmt"
 	"io"
-	"log"
 	"net/http"
-	"net/url"
 	"regexp"
 	"strings"
 	"time"
 )
+
+// errNoOffers marks pages that were fetched successfully but contain no coupon
+// offers, so they can be recorded as empty instead of retried every run.
+var errNoOffers = errors.New("no coupon offers found")
+
+// errBlocked marks requests rejected by Cloudflare/Groupon. It aborts the whole
+// crawl run instead of falling back to a cached snapshot.
+var errBlocked = errors.New("Groupon blocked the request (Cloudflare)")
 
 const maxPageSize = 8 << 20
 
 const userAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
 	"(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 
-var (
-	snapshotTimestamp = regexp.MustCompile(`^\d{14}$`)
-	titlePattern      = regexp.MustCompile(`(?is)<title[^>]*>(.*?)</title>`)
-	h1Pattern         = regexp.MustCompile(`(?is)<h1[^>]*>(.*?)</h1>`)
-)
+var titlePattern = regexp.MustCompile(`(?is)<title[^>]*>(.*?)</title>`)
 
 type crawler struct {
-	client   *http.Client
-	timeout  time.Duration
-	liveOnly bool
-	browser  *browserFetcher
+	client  *http.Client
+	timeout time.Duration
+	browser *browserFetcher
 }
 
-func newCrawler(timeout time.Duration, liveOnly bool, browser *browserFetcher) *crawler {
+func newCrawler(timeout time.Duration, browser *browserFetcher) *crawler {
 	return &crawler{
-		client:   &http.Client{Timeout: timeout},
-		timeout:  timeout,
-		liveOnly: liveOnly,
-		browser:  browser,
+		client:  &http.Client{Timeout: timeout},
+		timeout: timeout,
+		browser: browser,
 	}
 }
 
-// Crawl downloads and parses one Groupon coupon page.
+// Crawl downloads and parses one Groupon coupon page from the live site.
 func (c *crawler) Crawl(slug string) (*Merchant, string, error) {
-	body, source, err := c.fetch(slug)
+	body, err := c.fetch(slug)
 	if err != nil {
 		return nil, "", err
 	}
@@ -51,48 +51,28 @@ func (c *crawler) Crawl(slug string) (*Merchant, string, error) {
 		return nil, "", err
 	}
 	if len(store.Offers) == 0 {
-		return nil, "", fmt.Errorf("no coupon offers found in %s", source)
+		return nil, "", fmt.Errorf("%w in live page", errNoOffers)
 	}
-	return store, source, nil
+	return store, "live", nil
 }
 
-func (c *crawler) fetch(slug string) ([]byte, string, error) {
-	pageURL := "https://www.groupon.com/coupons/" + slug
-
-	body, err := c.fetchLive(pageURL)
-	if err == nil && !isBlockedPage(body) && hasOfferPayload(body) {
-		return body, "live", nil
+func (c *crawler) fetch(slug string) ([]byte, error) {
+	body, err := c.fetchLive("https://www.groupon.com/coupons/" + slug)
+	if err != nil {
+		return nil, err
 	}
-	liveErr := err
-	if liveErr == nil {
-		if isBlockedPage(body) {
-			log.Printf("%-18s live page blocked: title=%q h1=%q", slug, firstMatch(titlePattern, body), firstMatch(h1Pattern, body))
-			liveErr = fmt.Errorf("live page was blocked")
-		} else {
-			log.Printf("%-18s live page had no offers: title=%q h1=%q", slug, firstMatch(titlePattern, body), firstMatch(h1Pattern, body))
-			liveErr = fmt.Errorf("live page did not contain coupon offers")
+
+	if isBlockedPage(body) {
+		title := firstMatch(titlePattern, body)
+		if title == "" {
+			title = "security verification page"
 		}
+		return nil, fmt.Errorf("%w: %s", errBlocked, title)
 	}
-	if c.liveOnly {
-		return nil, "", fmt.Errorf("live fetch failed: %w", liveErr)
+	if !hasOfferPayload(body) {
+		return nil, fmt.Errorf("%w in live page", errNoOffers)
 	}
-
-	timestamp, err := c.latestSnapshot(slug)
-	if err != nil {
-		return nil, "", fmt.Errorf("live fetch failed (%v); archive lookup failed: %w", liveErr, err)
-	}
-
-	archiveURL := fmt.Sprintf("https://web.archive.org/web/%sid_/%s", timestamp, pageURL)
-	body, err = c.get(archiveURL)
-	if err != nil {
-		return nil, "", fmt.Errorf("archive fetch failed: %w", err)
-	}
-	if isBlockedPage(body) || !hasOfferPayload(body) {
-		return nil, "", fmt.Errorf("archive snapshot %s did not contain coupon offers", timestamp)
-	}
-
-	log.Printf("%-18s live Groupon fetch unavailable (%v); using Wayback snapshot %s", slug, liveErr, timestamp)
-	return body, "archive " + timestamp, nil
+	return body, nil
 }
 
 func (c *crawler) fetchLive(rawURL string) ([]byte, error) {
@@ -131,6 +111,9 @@ func (c *crawler) get(rawURL string) ([]byte, error) {
 			lastErr = readErr
 			continue
 		}
+		if resp.StatusCode == http.StatusForbidden {
+			return nil, fmt.Errorf("%w: HTTP 403", errBlocked)
+		}
 		if resp.StatusCode != http.StatusOK {
 			lastErr = fmt.Errorf("HTTP %d", resp.StatusCode)
 			if resp.StatusCode == http.StatusTooManyRequests || resp.StatusCode >= 500 {
@@ -144,35 +127,18 @@ func (c *crawler) get(rawURL string) ([]byte, error) {
 	return nil, lastErr
 }
 
-func (c *crawler) latestSnapshot(slug string) (string, error) {
-	cdxURL := "https://web.archive.org/cdx/search/cdx?url=" +
-		url.QueryEscape("www.groupon.com/coupons/"+slug) +
-		"&output=json&filter=statuscode:200&filter=mimetype:text/html&limit=-1&fl=timestamp"
-
-	body, err := c.get(cdxURL)
-	if err != nil {
-		return "", err
-	}
-
-	var rows [][]string
-	if err := json.Unmarshal(body, &rows); err != nil {
-		return "", fmt.Errorf("decode CDX response: %w", err)
-	}
-	for i := len(rows) - 1; i >= 0; i-- {
-		if len(rows[i]) == 1 && snapshotTimestamp.MatchString(rows[i][0]) {
-			return rows[i][0], nil
-		}
-	}
-	return "", fmt.Errorf("no archived snapshot found")
-}
-
 func isBlockedPage(body []byte) bool {
 	text := string(body)
 	for _, marker := range []string{
 		"Access Restricted",
 		"Error 403",
 		"Performing security verification",
-		"Just a moment...",
+		"Just a moment",
+		"Attention Required! | Cloudflare",
+		"cf-browser-verification",
+		"Enable JavaScript and cookies to continue",
+		"Verifying you are human",
+		"Checking your browser before accessing",
 	} {
 		if strings.Contains(text, marker) {
 			return true
