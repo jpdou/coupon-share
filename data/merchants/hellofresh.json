@@ -1,0 +1,57 @@
+{
+  "slug": "hellofresh",
+  "name": "HelloFresh",
+  "category": "Food & Drink",
+  "tagline": "HelloFresh transforms dinner from daily stress into something you'll actually look forward to.",
+  "rating": 4.3,
+  "reviews": 465,
+  "about": "HelloFresh transforms dinner from daily stress into something you'll actually look forward to. Right now, new customers score 10 free meals plus a premium Zwilling Four Star Chef's Knife with their third box—that's serious value for America's #1 meal kit service. With six different meal plans and 100+ weekly recipes, you'll never run out of fresh ideas. Their pre-portioned ingredients eliminate food waste while their flexible subscription lets you skip weeks or cancel anytime without penalties.",
+  "website": "hellofresh.com",
+  "websiteUrl": "https://www.hellofresh.com",
+  "founded": 0,
+  "shipping": "",
+  "returns": "",
+  "logo": {
+    "text": "H",
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+  },
+  "offers": [
+    {
+      "id": "hellofresh-5496901",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "10 Free Meals Plus Breakfast for Life! 🎉",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for HelloFresh.",
+      "expires": "2027-01-01",
+      "verified": true,
+      "uses": 37,
+      "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
+      "featured": true
+    },
+    {
+      "id": "hellofresh-5567723",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "10 Free Meals w/ This HelloFresh Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for HelloFresh.",
+      "expires": "2027-01-01",
+      "verified": true,
+      "uses": 11,
+      "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
+    },
+    {
+      "id": "hellofresh-5496900",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Cook, Eat, Smile: 10 Free Meals! 😊",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for HelloFresh.",
+      "expires": "2027-01-01",
+      "verified": false,
+      "uses": 5,
+      "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
+    }
+  ]
+}

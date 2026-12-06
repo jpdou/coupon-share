@@ -1,0 +1,45 @@
+{
+  "slug": "tacobell",
+  "name": "Taco Bell",
+  "category": "Food & Drink",
+  "tagline": "Taco Bell's menu is a fiesta of flavor, featuring fan-favorites like the Crunchwrap Supreme and Doritos Locos Tacos.",
+  "rating": 4.5,
+  "reviews": 484,
+  "about": "Taco Bell's menu is a fiesta of flavor, featuring fan-favorites like the Crunchwrap Supreme and Doritos Locos Tacos. With Taco Bell coupons and promo codes, you can score big on their $5, $7, and $9 Luxe Boxes or build your own Cravings Box. The Cravings Value Menu offers 10 items for $3 or less, perfect for satisfying your taste buds without breaking the bank. Order taco deals through the Taco Bell app or website for exclusive offers and easy customization.",
+  "website": "tacobell.com",
+  "websiteUrl": "https://tacobell.com",
+  "founded": 0,
+  "shipping": "",
+  "returns": "",
+  "logo": {
+    "text": "TB",
+    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+  },
+  "offers": [
+    {
+      "id": "tacobell-8700596",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop Now and Save Big",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Taco Bell.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 148,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "tacobell-8700595",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Satisfy Crunch Cravings with Free Doritos Locos Tacos",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Taco Bell.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 32,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "food-lion",
+  "name": "Food Lion",
+  "category": "Food & Drink",
+  "tagline": "Food Lion makes grocery shopping affordable with their free MVP Card that unlocks instant discounts, BOGO deals, and digital coupons worth up to 25% off storewide.",
+  "rating": 4.5,
+  "reviews": 468,
+  "about": "Food Lion makes grocery shopping affordable with their free MVP Card that unlocks instant discounts, BOGO deals, and digital coupons worth up to 25% off storewide. Their Shop & Earn program adds cash back rewards, while pickup and delivery services keep convenience costs low. With over 1,100 stores and a loyalty program that actually delivers value, Food Lion turns smart shopping into serious savings.",
+  "website": "foodlion.com",
+  "websiteUrl": "https://foodlion.com",
+  "founded": 0,
+  "shipping": "",
+  "returns": "30-day returns",
+  "logo": {
+    "text": "FL",
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+  },
+  "offers": [
+    {
+      "id": "food-lion-8560375",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Free Delivery on Your Order w/ Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Food Lion.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 23,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "food-lion-8818741",
+      "type": "deal",
+      "badge": "BOGO",
+      "badgeSub": "DEAL",
+      "title": "Buy 1, Get 1 Free On Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Food Lion.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "food-lion-8412673",
+      "type": "deal",
+      "badge": "BOGO",
+      "badgeSub": "DEAL",
+      "title": "Buy 1, Get 1 Free On Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Food Lion.",
+      "expires": "2027-01-03",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    }
+  ]
+}

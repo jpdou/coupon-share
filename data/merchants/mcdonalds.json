@@ -1,0 +1,57 @@
+{
+  "slug": "mcdonalds",
+  "name": "McDonalds",
+  "category": "Food & Drink",
+  "tagline": "McDonald's makes it genuinely easy to eat for less.",
+  "rating": 4.5,
+  "reviews": 471,
+  "about": "McDonald's makes it genuinely easy to eat for less. Download the app as a first-time user and you'll score free large Fries with any $1 purchase, a strong start before you've even ordered a burger. From there, the McValue Menu keeps everyday meals under control, with breakfast deals from $4 and lunch combos from $5. Stack that with MyMcDonald's Rewards and you're earning free food on every single order, whether you're hitting the Drive Thru or ordering McDelivery from your couch.",
+  "website": "mcdonalds.com",
+  "websiteUrl": "https://www.mcdonalds.com",
+  "founded": 0,
+  "shipping": "",
+  "returns": "",
+  "logo": {
+    "text": "M",
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+  },
+  "offers": [
+    {
+      "id": "mcdonalds-8822161",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Get 50% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for McDonalds.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 118,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "mcdonalds-8418795",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Get 50% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for McDonalds.",
+      "expires": "2027-01-03",
+      "verified": false,
+      "uses": 30,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mcdonalds-8726882",
+      "type": "deal",
+      "badge": "$75",
+      "badgeSub": "OFF",
+      "title": "$75 Off – Discount Applied to Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for McDonalds.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 20,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "meh",
+  "name": "Meh",
+  "category": "Department Stores",
+  "tagline": "Meh runs on a simple but addictive premise: one product per day, priced as low as it can go, until midnight Eastern Time.",
+  "rating": 4.2,
+  "reviews": 10,
+  "about": "Meh runs on a simple but addictive premise: one product per day, priced as low as it can go, until midnight Eastern Time. Categories rotate across electronics, home goods, tools, and more — so every morning brings a fresh reason to check in. Stack that with a $8.99/month membership that covers free shipping across four partner stores, plus up to 10% back in Stores.com Cash on every order, and your savings compound fast.",
+  "website": "meh.com",
+  "websiteUrl": "https://meh.com",
+  "founded": 0,
+  "shipping": "",
+  "returns": "",
+  "logo": {
+    "text": "M",
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+  },
+  "offers": [
+    {
+      "id": "meh-8901222",
+      "type": "deal",
+      "badge": "$6",
+      "badgeSub": "OFF",
+      "title": "$6 Off – Save Instantly on Select Items at Meh",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Meh.",
+      "expires": "2027-01-04",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "meh-6531781",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Exclusive Meh Free Shipping Coupon Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Meh.",
+      "expires": "2027-01-01",
+      "verified": true,
+      "uses": 13,
+      "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
+      "featured": true
+    }
+  ]
+}

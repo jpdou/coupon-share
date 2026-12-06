@@ -1,0 +1,45 @@
+{
+  "slug": "hertz",
+  "name": "Hertz",
+  "category": "Car & Automotive",
+  "tagline": "Hertz offers top-quality car rentals for every journey, from compact cars to luxury vehicles.",
+  "rating": 4.5,
+  "reviews": 465,
+  "about": "Hertz offers top-quality car rentals for every journey, from compact cars to luxury vehicles. With a Hertz coupon code, you can unlock incredible savings on your next adventure. Whether you're planning a weekend getaway or a cross-country road trip, Hertz provides reliable vehicles and unbeatable deals to make your travel dreams a reality. Save on your rental and enjoy the freedom of the open road with Hertz.",
+  "website": "hertz.com",
+  "websiteUrl": "https://www.hertz.com",
+  "founded": 0,
+  "shipping": "",
+  "returns": "",
+  "logo": {
+    "text": "H",
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+  },
+  "offers": [
+    {
+      "id": "hertz-8684276",
+      "type": "deal",
+      "badge": "$50",
+      "badgeSub": "OFF",
+      "title": "Save $50 on Weekly SUV & Minivan Rentals",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hertz.",
+      "expires": "2027-01-01",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "hertz-8684277",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Get 1 Free Day on 7+ Day Rentals",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hertz.",
+      "expires": "2027-01-01",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    }
+  ]
+}

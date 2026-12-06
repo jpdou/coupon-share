@@ -1,0 +1,45 @@
+{
+  "slug": "hardees",
+  "name": "Hardee's",
+  "category": "Food & Drink",
+  "tagline": "Hardee's My Rewards program turns every order into future savings.",
+  "rating": 4.4,
+  "reviews": 452,
+  "about": "Hardee's My Rewards program turns every order into future savings. Earn 10 Stars per dollar spent through their app, then redeem starting at just 150 Stars for free drinks and fries. New members score a free Famous Star, Hand-Breaded Chicken Sandwich, or Frisco Burger with any $1 purchase. Plus, exclusive app deals like $1 iced coffee and Tuesday BOGO tenders make every visit worthwhile.",
+  "website": "hardees.com",
+  "websiteUrl": "https://www.hardees.com",
+  "founded": 0,
+  "shipping": "",
+  "returns": "",
+  "logo": {
+    "text": "H",
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+  },
+  "offers": [
+    {
+      "id": "hardees-8519706",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 Off Instantly When You Order with the App",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hardee's.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "hardees-8519705",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Claim Free Sitewide Delivery Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hardee's.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    }
+  ]
+}

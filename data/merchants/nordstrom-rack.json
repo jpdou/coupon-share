@@ -1,0 +1,45 @@
+{
+  "slug": "nordstrom-rack",
+  "name": "Nordstrom Rack",
+  "category": "Department Stores",
+  "tagline": "Nordstrom Rack delivers designer brands at up to 60% off retail prices, but the real savings come through their free Nordy Club loyalty program.",
+  "rating": 4.4,
+  "reviews": 476,
+  "about": "Nordstrom Rack delivers designer brands at up to 60% off retail prices, but the real savings come through their free Nordy Club loyalty program. Members get early access to Clear the Rack sales, birthday perks, and exclusive Flash Events with limited-time deals on brands like Tommy Bahama and MOTHER. Plus, Nordstrom credit cardholders score an extra 5% off every purchase and free shipping with no minimum order.",
+  "website": "nordstromrack.com",
+  "websiteUrl": "https://www.nordstromrack.com",
+  "founded": 0,
+  "shipping": "Free shipping with no minimum",
+  "returns": "40-day returns",
+  "logo": {
+    "text": "NR",
+    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+  },
+  "offers": [
+    {
+      "id": "nordstrom-rack-8561204",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Take 20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Nordstrom Rack.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 689,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "nordstrom-rack-8519806",
+      "type": "deal",
+      "badge": "$40",
+      "badgeSub": "OFF",
+      "title": "$40 Off Orders with Nordstrom Credit Card — Shop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Nordstrom Rack.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 21,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    }
+  ]
+}

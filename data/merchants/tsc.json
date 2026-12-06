@@ -1,0 +1,33 @@
+{
+  "slug": "tsc",
+  "name": "Today's Shopping Choice",
+  "category": "Department Stores",
+  "tagline": "TSC brings you serious savings on everything from power tools and patio furniture to pet supplies and fitness equipment.",
+  "rating": 4.5,
+  "reviews": 449,
+  "about": "TSC brings you serious savings on everything from power tools and patio furniture to pet supplies and fitness equipment. Right now, you can snag deals like 87% off outdoor gear, plus stack savings with Amazon's Big Spring Sale (up to 65% off) and Target Circle Deal Days (up to 60% off). The best part? Many items ship free, and their browser extension automatically hunts down coupon codes from over 40,000 retailers—so you're basically getting a personal bargain hunter that works 24/7.",
+  "website": "theshoppingchannel.com",
+  "websiteUrl": "https://www.theshoppingchannel.com",
+  "founded": 0,
+  "shipping": "",
+  "returns": "",
+  "logo": {
+    "text": "TS",
+    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+  },
+  "offers": [
+    {
+      "id": "tsc-5043418",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Extra 25% Off Your First Purchase (TSC Promo Code)",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Today's Shopping Choice.",
+      "expires": "2028-11-24",
+      "verified": false,
+      "uses": 8,
+      "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    }
+  ]
+}

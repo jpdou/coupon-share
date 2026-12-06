@@ -1,0 +1,45 @@
+{
+  "slug": "cruise-direct",
+  "name": "CruiseDirect",
+  "category": "Travel",
+  "tagline": "CruiseDirect makes dream vacations affordable with their standout deal: up to 60% off the second guest in the same stateroom.",
+  "rating": 4.5,
+  "reviews": 469,
+  "about": "CruiseDirect makes dream vacations affordable with their standout deal: up to 60% off the second guest in the same stateroom. You'll also score onboard credit up to $1,800 on select sailings, plus 10% off shore excursions across major cruise lines like Royal Caribbean, Disney, and Norwegian. Their Best Price Guarantee means you're getting the lowest rate available, while last-minute deals start from just $139 per person. It's like having a cruise expert negotiate the best package for you.",
+  "website": "cruisedirect.com",
+  "websiteUrl": "https://www.cruisedirect.com",
+  "founded": 0,
+  "shipping": "",
+  "returns": "",
+  "logo": {
+    "text": "C",
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+  },
+  "offers": [
+    {
+      "id": "cruise-direct-8519122",
+      "type": "deal",
+      "badge": "60%",
+      "badgeSub": "OFF",
+      "title": "Up To 60% Off 2nd Guest On Cruise",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CruiseDirect.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "cruise-direct-8845390",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Shore Excursions at CruiseDirect",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CruiseDirect.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    }
+  ]
+}
