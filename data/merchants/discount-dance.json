@@ -1,7 +1,7 @@
 {
   "slug": "discount-dance",
   "name": "Discount Dance",
-  "category": "Fashion",
+  "category": "Womens Athletic Leisure",
   "tagline": "Ready to pirouette into incredible savings?",
   "rating": 4.4,
   "reviews": 478,
@@ -9,24 +9,26 @@
   "website": "discountdance.com",
   "websiteUrl": "https://www.discountdance.com",
   "founded": 0,
-  "shipping": "Free Shipping Storewide for Faster, Cheaper Dance Gear Delivery",
+  "shipping": "Free Shipping For New Customers",
   "returns": "",
   "logo": {
     "text": "DD",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/discount-dance.webp",
+    "alt": "Discount Dance logo"
   },
   "offers": [
     {
-      "id": "discount-dance-8810058",
+      "id": "discount-dance-2629389",
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Cyber Monday: Shop Discount Dance and Enjoy Free Shipping on Orders Over $39",
+      "title": "Free Shipping For New Customers",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Discount Dance.",
-      "expires": "2026-12-07",
+      "expires": "2100-01-02",
       "verified": false,
       "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available while stocks last. All brands reserve the right to remove any offer without giving vouchercloud and its selected partners prior notice.",
       "featured": true
     },
     {
@@ -38,20 +40,8 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Discount Dance.",
       "expires": "2026-12-25",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "discount-dance-2629389",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping For New Customers",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Discount Dance.",
-      "expires": "2100-01-02",
-      "verified": false,
-      "uses": 7,
-      "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available while stocks last. All brands reserve the right to remove any offer without giving vouchercloud and its selected partners prior notice."
     }
   ]
 }

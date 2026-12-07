@@ -1,7 +1,7 @@
 {
   "slug": "halston",
   "name": "Halston Heritage",
-  "category": "Fashion",
+  "category": "Lingerie",
   "tagline": "American luxury fashion is deep at the heart of the Halston Heritage brand.",
   "rating": 4.5,
   "reviews": 434,
@@ -13,9 +13,24 @@
   "returns": "",
   "logo": {
     "text": "HH",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/halston.webp",
+    "alt": "Halston Heritage logo"
   },
   "offers": [
+    {
+      "id": "halston-8900686",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Shop Halston Heritage Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Halston Heritage.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "halston-7991664",
       "type": "deal",
@@ -23,11 +38,10 @@
       "badgeSub": "SHIPPING",
       "title": "Free Shipping Storewide at Halston Heritage",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Halston Heritage.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "halston-7991663",
@@ -36,19 +50,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Halston Heritage",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Halston Heritage.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "halston-8900686",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Shop Halston Heritage Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Halston Heritage.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

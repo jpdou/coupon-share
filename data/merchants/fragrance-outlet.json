@@ -1,7 +1,7 @@
 {
   "slug": "fragrance-outlet",
   "name": "Fragrance Outlet",
-  "category": "Beauty",
+  "category": "Fragrance",
   "tagline": "At Fragrance Outlet, they're your one-stop destination for all things scent-sational!",
   "rating": 4.5,
   "reviews": 484,
@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "FO",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/fragrance-outlet.webp",
+    "alt": "Fragrance Outlet logo"
   },
   "offers": [
-    {
-      "id": "fragrance-outlet-8884898",
-      "type": "deal",
-      "badge": "$40",
-      "badgeSub": "OFF",
-      "title": "$40 Off (Storewide) at Fragrance Outlet",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "fragrance-outlet-8884899",
       "type": "deal",
@@ -36,21 +25,34 @@
       "badgeSub": "OFF",
       "title": "10% Off (Storewide) at Fragrance Outlet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "fragrance-outlet-8900518",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off – Shop Fragrance Outlet Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "fragrance-outlet-8884897",
+      "id": "fragrance-outlet-8884898",
       "type": "deal",
-      "badge": "$10",
+      "badge": "$40",
       "badgeSub": "OFF",
-      "title": "$10 Off (Storewide) at Fragrance Outlet",
+      "title": "$40 Off (Storewide) at Fragrance Outlet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +62,9 @@
       "badgeSub": "OFF",
       "title": "5% Off – Save on Select Scents at Fragrance Outlet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,7 +74,91 @@
       "badgeSub": "OFF",
       "title": "5% Off – Save on Signature Scents from Fragrance Outlet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fragrance-outlet-8900516",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off – Shop Fragrances Now at Fragrance Outlet",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fragrance-outlet-8900515",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off – Save on Signature Scents from Fragrance Outlet",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fragrance-outlet-8884897",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off Storewide on Your Fragrance Outlet Favorites",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 13,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fragrance-outlet-8845545",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Black Friday Buy More Save More at Fragrance Outlet",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fragrance-outlet-8845544",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "$25 Off Select Items (Minimum Order: $200) at Fragrance Outlet",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fragrance-outlet-8845543",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off Select Items (Minimum Order: $100) at Fragrance Outlet",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fragrance-outlet-8699857",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off - Shop Fragrance Outlet Storewide Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
+      "expires": "2026-12-25",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -86,7 +172,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
       "expires": "2026-12-25",
       "verified": false,
-      "uses": 2,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,91 +184,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
       "expires": "2026-12-25",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fragrance-outlet-8900518",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off – Shop Fragrance Outlet Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fragrance-outlet-8900516",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off – Shop Fragrances Now at Fragrance Outlet",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fragrance-outlet-8900515",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off – Save on Signature Scents from Fragrance Outlet",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fragrance-outlet-8845545",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Black Friday Buy More Save More at Fragrance Outlet",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fragrance-outlet-8845544",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "$25 Off Select Items (Minimum Order: $200) at Fragrance Outlet",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fragrance-outlet-8845543",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off Select Items (Minimum Order: $100) at Fragrance Outlet",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fragrance-outlet-8699857",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off - Shop Fragrance Outlet Storewide Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fragrance Outlet.",
-      "expires": "2026-12-25",
-      "verified": false,
-      "uses": 8,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

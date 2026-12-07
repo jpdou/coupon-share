@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "A",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/ataglance.gif",
+    "alt": "AT-A-GLANCE logo"
   },
   "offers": [
     {
@@ -21,34 +23,22 @@
       "type": "deal",
       "badge": "$20",
       "badgeSub": "OFF",
-      "title": "Up to 20 Usd Off on (storewide) (minimum Order: $20) at At-A-Glance Storewide at At-A-Glance",
+      "title": "Up to $20 Off – Storewide at At-A-Glance (Minimum Order $20)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 11,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
     {
-      "id": "ataglance-8776163",
+      "id": "ataglance-8895440",
       "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Storewide at At-A-Glance",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Get Free Shipping Storewide on At-A-Glance — Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 11,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ataglance-8895438",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Save Up to 40% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -58,9 +48,9 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Your Order w/ Discount Code",
+      "title": "20% Off – Applied to Your Order with Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -70,21 +60,9 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "At-A-Glance Promo Code: 25% Off at Checkout",
+      "title": "25% Off – Save Instantly at Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 11,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ataglance-8895440",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping Storewide at At-A-Glance",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -94,11 +72,59 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Free Shipping Storewide at At-A-Glance",
+      "title": "Get Free Shipping Storewide on At-A-Glance — Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
       "expires": "2027-01-02",
       "verified": false,
       "uses": 11,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ataglance-8895438",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "Up to 40% Off – Shop Now and Save Big",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 12,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ataglance-8776163",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Storewide at At-A-Glance",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 15,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ataglance-7347707",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping Storewide at At-A-Glance",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ataglance-7347705",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping Storewide at At-A-Glance",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +134,9 @@
       "badgeSub": "OFF",
       "title": "Take $20 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 9,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +146,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Any Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +158,9 @@
       "badgeSub": "OFF",
       "title": "Take 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +170,9 @@
       "badgeSub": "OFF",
       "title": "Take 15% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,9 +182,9 @@
       "badgeSub": "OFF",
       "title": "Save Up to $20 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,9 +194,9 @@
       "badgeSub": "OFF",
       "title": "At-A-Glance Coupon: $5 Off $20+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,9 +206,9 @@
       "badgeSub": "OFF",
       "title": "At-A-Glance Coupon: Get $20 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,9 +218,9 @@
       "badgeSub": "OFF",
       "title": "At-A-Glance Coupon: 20% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,9 +230,9 @@
       "badgeSub": "OFF",
       "title": "At-A-Glance Coupon: 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,9 +242,9 @@
       "badgeSub": "OFF",
       "title": "25% Off All Orders At At-A-Glance",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -230,7 +256,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 9,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -242,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 9,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 9,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 9,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,19 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ataglance-8615519",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at At-A-Glance",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2026-12-06",
-      "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,31 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
       "expires": "2031-04-10",
       "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ataglance-7347707",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping Storewide at At-A-Glance",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ataglance-7347705",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping Storewide at At-A-Glance",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AT-A-GLANCE.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 2,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

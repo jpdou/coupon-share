@@ -13,22 +13,11 @@
   "returns": "30-day returns",
   "logo": {
     "text": "HS",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/horsesaddleshop.gif",
+    "alt": "Horse Saddle Shop logo"
   },
   "offers": [
-    {
-      "id": "horsesaddleshop-8874187",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Black Saddle Sale - Shop Now and Use Code at Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Horse Saddle Shop.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "horsesaddleshop-7349069",
       "type": "deal",
@@ -36,10 +25,11 @@
       "badgeSub": "OFF",
       "title": "3% Off Specific Categories at HorseSaddleShop. com",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Horse Saddle Shop.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "horsesaddleshop-7349068",
@@ -48,7 +38,7 @@
       "badgeSub": "OFF",
       "title": "2% Off Storewide at HorseSaddleShop. com",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Horse Saddle Shop.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,7 +50,7 @@
       "badgeSub": "OFF",
       "title": "5% Off Select Items at HorseSaddleShop. com",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Horse Saddle Shop.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,9 +62,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Select Items at HorseSaddleShop. com",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Horse Saddle Shop.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Horse Saddle Shop.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Horse Saddle Shop.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -110,7 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Horse Saddle Shop.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -122,7 +112,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Horse Saddle Shop.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

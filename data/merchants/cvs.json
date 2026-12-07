@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "C",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/cvs.jpg",
+    "alt": "CVS logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 161,
+      "uses": 282,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 166,
+      "uses": 258,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 59,
+      "uses": 95,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -58,11 +60,11 @@
       "type": "deal",
       "badge": "70%",
       "badgeSub": "OFF",
-      "title": "Get 70% Discount Using Promo Code",
+      "title": "70% Discount With a Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 11,
+      "uses": 19,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,19 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 15,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cvs-8410255",
-      "type": "deal",
-      "badge": "70%",
-      "badgeSub": "OFF",
-      "title": "Get 70% Discount Using Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
+      "uses": 18,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +88,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 9,
+      "uses": 16,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cvs-8410255",
+      "type": "deal",
+      "badge": "70%",
+      "badgeSub": "OFF",
+      "title": "Get 70% Discount Using Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -106,9 +108,105 @@
       "type": "deal",
       "badge": "DEAL",
       "badgeSub": "OFFER",
-      "title": "On Sale!",
+      "title": "Shop the Sale Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cvs-8883095",
+      "type": "deal",
+      "badge": "$40",
+      "badgeSub": "OFF",
+      "title": "$40 – Order Your 20x30 Canvas at CVS Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cvs-8883094",
+      "type": "deal",
+      "badge": "60%",
+      "badgeSub": "OFF",
+      "title": "60% Off Premium Cards at CVS for More Meaningful Greetings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cvs-8714953",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40% Off – Print Photos at CVS Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cvs-8883093",
+      "type": "deal",
+      "badge": "60%",
+      "badgeSub": "OFF",
+      "title": "60% Off – Refresh Your Space With CVS Wall Décor",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cvs-8883090",
+      "type": "deal",
+      "badge": "$8",
+      "badgeSub": "OFF",
+      "title": "$8 Each – Turn Your Photos Into 8x10 Photo Books at CVS",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cvs-8883089",
+      "type": "deal",
+      "badge": "$24",
+      "badgeSub": "OFF",
+      "title": "$24.99 Each – Order 16x20 Canvas Prints at CVS Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cvs-8883088",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Buy 1, Get 2 Free – Create Three Layflat or Custom Cover Photo Books at CVS",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cvs-8883087",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 – Shop Repositionable Posters Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,31 +218,43 @@
       "badgeSub": "OFF",
       "title": "Get an 11x14 Framed Canvas for $20 at CVS with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 3,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "cvs-8646028",
+      "id": "cvs-8774687",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Buy 25 4x6 Prints, Get 25 Free at CVS",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cvs-8560035",
-      "type": "deal",
-      "badge": "$20",
+      "badge": "50%",
       "badgeSub": "OFF",
-      "title": "CVS $20 Same-Day 11x14 Framed Canvas Print Promo Code",
+      "title": "50% Off CVS Photo Books and Cards, Plus BOGO Enlargements",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
-      "expires": "2026-12-15",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cvs-8714952",
+      "type": "deal",
+      "badge": "60%",
+      "badgeSub": "OFF",
+      "title": "60% Off – Grab Premium Cards at CVS Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cvs-8714951",
+      "type": "deal",
+      "badge": "70%",
+      "badgeSub": "OFF",
+      "title": "70% Off – Preserve Memories with Same-Day CVS Canvas Prints and Mugs",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
+      "expires": "2026-12-26",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -158,7 +268,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cvs-8646029",
+      "type": "deal",
+      "badge": "$8",
+      "badgeSub": "OFF",
+      "title": "Order an 8x10 Photo Book for $8 at CVS",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cvs-8646028",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Buy 25 4x6 Prints, Get 25 Free at CVS",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -182,19 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cvs-8714953",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "40% Off – Print Photos at CVS Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,139 +328,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cvs-8883095",
-      "type": "deal",
-      "badge": "$40",
-      "badgeSub": "OFF",
-      "title": "20x30 Canvas for $40 at CVS with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cvs-8883094",
-      "type": "deal",
-      "badge": "60%",
-      "badgeSub": "OFF",
-      "title": "60% Off Premium Cards at CVS with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cvs-8883093",
-      "type": "deal",
-      "badge": "60%",
-      "badgeSub": "OFF",
-      "title": "CVS Promo Code for 60% Off Wall DÃ©cor",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cvs-8883090",
-      "type": "deal",
-      "badge": "$8",
-      "badgeSub": "OFF",
-      "title": "8x10 Photo Books for $8 Each at CVS with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cvs-8883089",
-      "type": "deal",
-      "badge": "$24",
-      "badgeSub": "OFF",
-      "title": "16x20 Canvas Prints for $24.99 Each at CVS",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cvs-8883088",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Buy 1 Layflat or Custom Cover Photo Book, Get 2 Free at CVS",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cvs-8883087",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "$5 Repositionable Posters With Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cvs-8774687",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off CVS Photo Books and Cards, Plus BOGO Enlargements",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cvs-8714952",
-      "type": "deal",
-      "badge": "60%",
-      "badgeSub": "OFF",
-      "title": "60% Off – Grab Premium Cards at CVS Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cvs-8714951",
-      "type": "deal",
-      "badge": "70%",
-      "badgeSub": "OFF",
-      "title": "70% Off – Preserve Memories with Same-Day CVS Canvas Prints and Mugs",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cvs-8646029",
-      "type": "deal",
-      "badge": "$8",
-      "badgeSub": "OFF",
-      "title": "Order an 8x10 Photo Book for $8 at CVS",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
-      "expires": "2026-12-22",
-      "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cvs-8560035",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "CVS $20 Same-Day 11x14 Framed Canvas Print Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CVS.",
       "expires": "2026-12-20",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
     }
   ]

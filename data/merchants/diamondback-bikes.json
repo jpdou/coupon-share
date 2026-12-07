@@ -1,7 +1,7 @@
 {
   "slug": "diamondback-bikes",
   "name": "Diamondback",
-  "category": "Sports & Fitness",
+  "category": "Bikes",
   "tagline": "Hit the road on an expertly-designed Diamondback bike and experience life in the fast lane.",
   "rating": 4.5,
   "reviews": 489,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "D",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/diamondback-bikes.jpg",
+    "alt": "Diamondback logo"
   },
   "offers": [
     {

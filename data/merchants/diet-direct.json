@@ -1,7 +1,7 @@
 {
   "slug": "diet-direct",
   "name": "Diet Direct",
-  "category": "Beauty",
+  "category": "Diet Fitness",
   "tagline": "Diet Direct makes it genuinely easy to stock up on high-protein meal replacement shakes, bars, and snacks without overpaying.",
   "rating": 4.5,
   "reviews": 489,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "DD",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/diet-direct.webp",
+    "alt": "Diet Direct logo"
   },
   "offers": [
     {
@@ -21,25 +23,13 @@
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
-      "title": "Diet Direct Promo Code: 40% Off Your Order",
+      "title": "40% Off – Order from Diet Direct Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "diet-direct-8896309",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Diet Direct Promo Code: Get 40% Off Wonderslim Protein Wafer Bars",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "diet-direct-8817705",
@@ -48,7 +38,19 @@
       "badgeSub": "OFF",
       "title": "15% Off First-time Customers",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "diet-direct-8896309",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40% Off – Wonderslim Protein Wafer Bars for Guilt-Free High-Protein Snacking",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,9 +62,9 @@
       "badgeSub": "OFF",
       "title": "Up To 25% Off With Minimum Spend",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +74,9 @@
       "badgeSub": "OFF",
       "title": "Take $3 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,9 +86,9 @@
       "badgeSub": "OFF",
       "title": "Diet Direct Order: $20 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +98,9 @@
       "badgeSub": "OFF",
       "title": "Diet Direct 25% Off Protein Shakes and Drinks Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "Take 20% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +122,9 @@
       "badgeSub": "OFFER",
       "title": "Buy 3, Get 1 Free at Diet Direct with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +134,9 @@
       "badgeSub": "OFF",
       "title": "Protein Bars and Snacks 20% Off at Diet Direct",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +146,9 @@
       "badgeSub": "OFF",
       "title": "Get 30% Off Orders of $150+ at Diet Direct",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,9 +158,9 @@
       "badgeSub": "OFF",
       "title": "Get up to $50 Off Protein-Smart Diet Kits at Diet Direct",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -170,7 +172,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -182,7 +184,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -194,7 +196,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -218,7 +220,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -230,7 +232,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -242,7 +244,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +256,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-13",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Diet Direct.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -1,7 +1,7 @@
 {
   "slug": "auto-glass-now",
   "name": "Auto Glass Now",
-  "category": "Car & Automotive",
+  "category": "Car Parts",
   "tagline": "Auto Glass Now makes windshield repair and replacement surprisingly affordable — and right now, there are active deals to grab before your next appointment.",
   "rating": 4.4,
   "reviews": 11,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "AG",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/auto-glass-now.webp",
+    "alt": "Auto Glass Now logo"
   },
   "offers": [
     {

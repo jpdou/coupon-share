@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "FH",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/fairmont.webp",
+    "alt": "Fairmont Hotels and Resorts logo"
   },
   "offers": [
     {
@@ -25,44 +27,20 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 8,
+      "uses": 13,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
     {
-      "id": "fairmont-8818585",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Any Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fairmont-8412254",
+      "id": "fairmont-8883229",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Fairmont Hotels Coupon: 20% Off Your Purchase",
+      "title": "20% Off – Place Your Order Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fairmont-8842314",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at Fairmont Hotels and Resorts",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +50,69 @@
       "badgeSub": "OFF",
       "title": "30% Off Any Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fairmont-8412254",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Fairmont Hotels Coupon: 20% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fairmont-8412253",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Get 10% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fairmont-8842314",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide at Fairmont Hotels and Resorts",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fairmont-8412255",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Your Ordre",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fairmont-8896574",
+      "type": "deal",
+      "badge": "$100",
+      "badgeSub": "OFF",
+      "title": "$100 Off – Discount on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "Take 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Select Items (Scroll Down To See The Code On Casilla Promo Code) at Fairmont Hotels and ...",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,45 +146,9 @@
       "badgeSub": "OFF",
       "title": "Enjoy 10% Off Your Order at Fairmont Hotels",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fairmont-8412255",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Your Ordre",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fairmont-8412253",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get 10% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fairmont-8896574",
-      "type": "deal",
-      "badge": "$100",
-      "badgeSub": "OFF",
-      "title": "$100 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "Save 10% on Your Booking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "Fairmont Hotels Coupon: 10% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Your Order with Fairmont Hotels Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "Save 15% on Your Booking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,21 +206,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Using This Discount Code at Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fairmont-8883229",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off On Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -228,7 +218,7 @@
       "badgeSub": "OFF",
       "title": "Fairmont Hotels Promo Code: Get 5% Off Any Booking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -240,7 +230,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Fairmont Hotels and Resorts",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -252,7 +242,7 @@
       "badgeSub": "OFF",
       "title": "Fairmont Hotels Promo Code: 25% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -264,7 +254,7 @@
       "badgeSub": "OFF",
       "title": "Take 25% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -276,7 +266,7 @@
       "badgeSub": "OFF",
       "title": "Take 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -288,141 +278,9 @@
       "badgeSub": "OFF",
       "title": "Receive 19% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fairmont-8818569",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Take 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fairmont-8818568",
-      "type": "deal",
-      "badge": "19%",
-      "badgeSub": "OFF",
-      "title": "Receive 19% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fairmont-8818579",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get 10% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fairmont-8818578",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Save 10% on Your Booking",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fairmont-8818571",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Fairmont Hotels Promo Code: 25% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fairmont-8818573",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Fairmont Hotels Promo Code: Get 5% Off Any Booking",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fairmont-8818570",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Take 25% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fairmont-8818575",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Save 15% on Your Booking",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fairmont-8818572",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fairmont-8818577",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Fairmont Hotels Coupon: 10% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fairmont-8818574",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Using This Discount Code at Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +292,43 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fairmont-8818569",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Take 15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fairmont-8818568",
+      "type": "deal",
+      "badge": "19%",
+      "badgeSub": "OFF",
+      "title": "Receive 19% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fairmont-8818579",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Get 10% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +340,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fairmont-8818578",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Save 10% on Your Booking",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +376,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fairmont-8818585",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Any Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 23,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +412,91 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fairmont-8818571",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Fairmont Hotels Promo Code: 25% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fairmont-8818573",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Fairmont Hotels Promo Code: Get 5% Off Any Booking",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fairmont-8818570",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Take 25% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fairmont-8818575",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Save 15% on Your Booking",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fairmont-8818572",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fairmont-8818577",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Fairmont Hotels Coupon: 10% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fairmont-8818574",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Using This Discount Code at Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fairmont Hotels and Resorts.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

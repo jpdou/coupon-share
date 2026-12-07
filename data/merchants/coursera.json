@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "C",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/coursera.webp",
+    "alt": "Coursera logo"
   },
   "offers": [
     {
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 15,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,21 +50,9 @@
       "badgeSub": "OFF",
       "title": "Receive 40% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coursera-8716825",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "$50 Off - Save Instantly and Get a Free Gift with Plus Plan Signup",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 4,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,19 +62,19 @@
       "badgeSub": "OFF",
       "title": "Score Up to 50% Off Your Order w/ Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "coursera-8883061",
+      "id": "coursera-8409932",
       "type": "deal",
-      "badge": "10%",
+      "badge": "40%",
       "badgeSub": "OFF",
-      "title": "10% Off at Checkout",
+      "title": "Get 40% Off with Coursera Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -102,13 +92,145 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "coursera-8817250",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Free Gift on Your Order with Coursera Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coursera-8716825",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "$50 Off - Save Instantly and Get a Free Gift with Plus Plan Signup",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "coursera-8409933",
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
       "title": "Coursera Promo Code: 40% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coursera-8409931",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Coursera Discount Code: Save 10% on 12 Months Course",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coursera-8409930",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Free Gift on Your Order with Coursera Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coursera-8409929",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Take Up to 10% Off Your Purchase at Coursera",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coursera-8409927",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Save 5% with Coursera Discount Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coursera-8409926",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coursera-8883061",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Shop Now at Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coursera-8409925",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Get 10% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coursera-8409924",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Your Order with Coursera Discount Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coursera-8817244",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Your Order with Coursera Discount Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
+      "expires": "2026-12-27",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -150,18 +272,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "coursera-8817250",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift on Your Order with Coursera Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "coursera-8817246",
       "type": "deal",
       "badge": "25%",
@@ -186,126 +296,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "coursera-8517088",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coursera-8409932",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Get 40% Off with Coursera Coupon Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coursera-8409931",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Coursera Discount Code: Save 10% on 12 Months Course",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coursera-8409930",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift on Your Order with Coursera Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coursera-8409929",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take Up to 10% Off Your Purchase at Coursera",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coursera-8409927",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Save 5% with Coursera Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coursera-8409926",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coursera-8409925",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get 10% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coursera-8409924",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Your Order with Coursera Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coursera-8817244",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Your Order with Coursera Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "coursera-8817251",
       "type": "deal",
       "badge": "10%",
@@ -314,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +316,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 9,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coursera-8517088",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coursera.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

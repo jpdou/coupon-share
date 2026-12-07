@@ -1,7 +1,7 @@
 {
   "slug": "goodyear",
   "name": "Goodyear",
-  "category": "Car & Automotive",
+  "category": "Tires",
   "tagline": "Goodyear's making tire shopping smarter with their credit card rebate program — you can get up to $180 back on premium tires like the Assurance WeatherReady 2 and Wrangler Duratrac RT.",
   "rating": 4.5,
   "reviews": 478,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "G",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/goodyear.webp",
+    "alt": "Goodyear logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Goodyear.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 19,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Goodyear.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Goodyear.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +62,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Regular Price Tires at Goodyear Auto Service",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Goodyear.",
-      "expires": "2026-12-30",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

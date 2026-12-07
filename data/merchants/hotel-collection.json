@@ -1,7 +1,7 @@
 {
   "slug": "hotel-collection",
   "name": "Hotel Collection",
-  "category": "Home & Living",
+  "category": "Crafts",
   "tagline": "Hotel Collection's First Class membership is a game-changer for luxury fragrance lovers, delivering an incredible 50% off all scents and diffusers for just $99 annually.",
   "rating": 4.5,
   "reviews": 478,
@@ -13,32 +13,70 @@
   "returns": "",
   "logo": {
     "text": "HC",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/hotel-collection.webp",
+    "alt": "Hotel Collection logo"
   },
   "offers": [
     {
-      "id": "hotel-collection-8897121",
+      "id": "hotel-collection-8883479",
       "type": "deal",
-      "badge": "20%",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Up to 20% Off Your Purchase with Coupon",
+      "title": "30% Discount on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
     {
+      "id": "hotel-collection-8883480",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off – Discount on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hotel-collection-8883481",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Book Your Hotel Collection Stay Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hotel-collection-8897121",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Up to 20% Off – Save More on Your Purchase with Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "hotel-collection-8883487",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Your Purchase",
+      "title": "Get 10% Off Your Purchase Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -46,9 +84,9 @@
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "30% Off Your Purchase",
+      "title": "30% Off – Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "35% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -70,9 +108,9 @@
       "type": "deal",
       "badge": "22%",
       "badgeSub": "OFF",
-      "title": "Hotel Collection Coupon: 22% Off Instantly",
+      "title": "22% Off Hotel Collection Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "Take 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "Save 50% Off Large Diffusers",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,21 +158,9 @@
       "badgeSub": "OFF",
       "title": "Take 50% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hotel-collection-8883479",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Score 30% off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -142,11 +168,47 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Hotel Collection Discount: 10% Off Instantly",
+      "title": "10% Off – Hotel Collection Instant Discount",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hotel-collection-8883482",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off – Shop Large Diffusers Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hotel-collection-8883483",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Place Your Order Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hotel-collection-8883485",
+      "type": "deal",
+      "badge": "35%",
+      "badgeSub": "OFF",
+      "title": "35% Off – Discount on Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -158,7 +220,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -170,67 +232,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hotel-collection-8883485",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "35% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hotel-collection-8883483",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Take 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hotel-collection-8883482",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Save 50% Off Large Diffusers",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hotel-collection-8883481",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Hotel Collection Promo Code - Save 10% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hotel-collection-8883480",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Take 50% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -242,7 +244,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +256,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 23,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 10,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 14,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotel Collection.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -1,7 +1,7 @@
 {
   "slug": "flos-usa",
   "name": "FLOS",
-  "category": "Home & Living",
+  "category": "Lighting",
   "tagline": "Will the BLUETTI Apex 200 run your fridge?",
   "rating": 4.5,
   "reviews": 484,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "F",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/flos-usa.webp",
+    "alt": "FLOS logo"
   },
   "offers": [
     {

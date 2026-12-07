@@ -13,7 +13,9 @@
   "returns": "60-day returns",
   "logo": {
     "text": "G",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/glasses-usa.webp",
+    "alt": "GlassesUSA logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GlassesUSA.",
       "expires": "2027-01-01",
       "verified": false,
-      "uses": 11,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -50,7 +52,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GlassesUSA.",
       "expires": "2027-01-01",
       "verified": true,
-      "uses": 1,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "glasses-usa-8743300",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40% Off – Black Friday Designer Frames Including Versace, Coach, Michael Kors and More",
+      "description": "No code needed. Open this offer on Groupon and continue to GlassesUSA to redeem it.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GlassesUSA.",
       "expires": "2027-01-01",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -71,6 +85,18 @@
       "badge": "FREE",
       "badgeSub": "SHIPPING",
       "title": "Dailies, Air Optix, Acuvue and more + Free shipping to your doorstep. Use code:",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GlassesUSA.",
+      "expires": "2027-01-01",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "glasses-usa-7658958",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Save 30% Off safety glasses with code.",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GlassesUSA.",
       "expires": "2027-01-01",
       "verified": false,
@@ -90,11 +116,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "glasses-usa-7658958",
+      "id": "glasses-usa-7658955",
       "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Save 30% Off safety glasses with code.",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "30% Off Contact Lenses including Dailies, Air Optix, Acuvue, and more + Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GlassesUSA.",
       "expires": "2027-01-01",
       "verified": false,
@@ -114,18 +140,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "glasses-usa-7658955",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "30% Off Contact Lenses including Dailies, Air Optix, Acuvue, and more + Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GlassesUSA.",
-      "expires": "2027-01-01",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "glasses-usa-7658982",
       "type": "deal",
       "badge": "$120",
@@ -135,18 +149,6 @@
       "expires": "2027-01-01",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "glasses-usa-8743300",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "40% Off – Black Friday Designer Frames Including Versace, Coach, Michael Kors and More",
-      "description": "No code needed. Open this offer on Groupon and continue to GlassesUSA to redeem it.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

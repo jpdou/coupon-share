@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "HI",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/holiday-inn.webp",
+    "alt": "Holiday Inn logo"
   },
   "offers": [
     {
@@ -21,11 +23,11 @@
       "type": "deal",
       "badge": "$109",
       "badgeSub": "OFF",
-      "title": "Holiday Inn Promo Code: Stay for $109",
+      "title": "$109 – Book Your Holiday Inn Stay Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Holiday Inn.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 9,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "Holiday Inn Promo Code: Stay for $109",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Holiday Inn.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

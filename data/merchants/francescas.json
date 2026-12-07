@@ -13,28 +13,30 @@
   "returns": "",
   "logo": {
     "text": "FC",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/francescas.jpg",
+    "alt": "Francescas Collection's logo"
   },
   "offers": [
+    {
+      "id": "francescas-8412876",
+      "type": "deal",
+      "badge": "60%",
+      "badgeSub": "OFF",
+      "title": "Enjoy 60% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "francescas-8412883",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
       "title": "Francesca's Coupon: 20% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "francescas-8412882",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
       "expires": "2027-01-02",
       "verified": false,
@@ -46,35 +48,11 @@
       "type": "deal",
       "badge": "60%",
       "badgeSub": "OFF",
-      "title": "Enjoy 60% Off Your Purchase",
+      "title": "60% Off – Save on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "francescas-8646443",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Francesca's Promo Code: Extra 20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "francescas-8412876",
-      "type": "deal",
-      "badge": "60%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 60% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -99,6 +77,18 @@
       "expires": "2027-01-02",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "francescas-8412882",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -222,95 +212,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "francescas-8754059",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off on Any Order - Sitewide Promotion",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "francescas-8754058",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Extra Discount on Francesca's Purchases",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "francescas-8754053",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Shop Any Francesca's Purchase Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "francescas-8754055",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Save On New Styles From Francesca's",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "francescas-8754054",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
       "title": "20% Off – Grab Your Francesca's Order Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "francescas-8754057",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Save Instantly on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "francescas-8754056",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "40% Off – Refresh Your Wardrobe with Francesca's",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "francescas-8754061",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Shop Now and Save",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
       "expires": "2026-12-21",
       "verified": false,
@@ -330,11 +236,35 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "francescas-8754057",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Save Instantly on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "francescas-8754063",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
       "title": "20% Off – Your Order Total",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "francescas-8754056",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40% Off – Refresh Your Wardrobe with Francesca's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
       "expires": "2026-12-21",
       "verified": false,
@@ -366,11 +296,35 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "francescas-8754059",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off on Any Order - Sitewide Promotion",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "francescas-8754064",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
       "title": "20% Off – Shop Francesca's Styles Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "francescas-8754058",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Extra Discount on Francesca's Purchases",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
       "expires": "2026-12-21",
       "verified": false,
@@ -390,11 +344,35 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "francescas-8754068",
+      "id": "francescas-8754053",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop Any Francesca's Purchase Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "francescas-8754055",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Save On New Styles From Francesca's",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "francescas-8754061",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off – Shop Francesca's Now on $100+ Orders",
+      "title": "15% Off – Shop Now and Save",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
       "expires": "2026-12-21",
       "verified": false,
@@ -414,6 +392,30 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "francescas-8754068",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Shop Francesca's Now on $100+ Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "francescas-8646443",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Francesca's Promo Code: Extra 20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "francescas-8560417",
       "type": "deal",
       "badge": "60%",
@@ -422,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Francescas Collection's.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

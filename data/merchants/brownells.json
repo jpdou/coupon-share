@@ -9,61 +9,27 @@
   "website": "brownells.com",
   "websiteUrl": "https://www.brownells.com",
   "founded": 0,
-  "shipping": "",
+  "shipping": "Free Shipping on Orders of $99 or More",
   "returns": "120-day returns",
   "logo": {
     "text": "B",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/brownells.jpg",
+    "alt": "Brownells logo"
   },
   "offers": [
     {
-      "id": "brownells-8872621",
+      "id": "brownells-8916608",
       "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Ammo at 10% Off With Code - Black Friday Deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping on Orders of $99 or More",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Brownells.",
-      "expires": "2026-12-07",
+      "expires": "2026-12-13",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "uses": 0,
+      "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "brownells-8872622",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Guns & Suppressors Save 5% - Black Friday Code Inside",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Brownells.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "brownells-8872619",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Almost Everything at Brownells This Black Friday",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Brownells.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "brownells-8852768",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Could Cyber Monday Be the Moment to Stock Up on Brownells Gun Parts and Optics?",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Brownells.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]
 }

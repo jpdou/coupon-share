@@ -13,9 +13,72 @@
   "returns": "",
   "logo": {
     "text": "G",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/goop.webp",
+    "alt": "goop logo"
   },
   "offers": [
+    {
+      "id": "goop-8842609",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "goop-8414014",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "goop-7352840",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Storewide at Goop",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "goop-8896900",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Upgrade Your Self-Care with Goop",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "goop-8414020",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Select Items at Goop",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
     {
       "id": "goop-7991635",
       "type": "deal",
@@ -23,11 +86,10 @@
       "badgeSub": "OFF",
       "title": "15% Off Selet Items at Goop",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "goop-7352842",
@@ -36,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Sloane Sweater and More at Goop",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -48,57 +110,141 @@
       "badgeSub": "OFF",
       "title": "15% Off Select Items at Goop",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "goop-8819516",
+      "id": "goop-8477182",
       "type": "deal",
-      "badge": "30%",
+      "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Take 30% Off Goop Beauty with Promo Code",
+      "title": "25% Off (Storewide) at Goop",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "goop-8414014",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "goop-8842609",
+      "id": "goop-8414021",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Sitewide",
+      "title": "Take 20% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "goop-8414020",
+      "id": "goop-7991634",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Select Items at Goop",
+      "title": "Goop Promo Code: 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "goop-8896901",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Renew Dry Skin with Exosome Hydration Therapy Serum from Goop",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "goop-8896903",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Cozy Up in Sloane Sweater at Goop",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "goop-8896902",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Youth Boost Peptide Serum for Firmer, Youthful Skin at Goop",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "goop-8819508",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Take 30% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "goop-8842606",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Nourishing Lip Repair Mask at Goop",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "goop-8646604",
+      "type": "deal",
+      "badge": "60%",
+      "badgeSub": "OFF",
+      "title": "Friends & Family Sale! Extra 60% Off Sale",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "goop-8560522",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Take 15% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "goop-8517484",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,7 +254,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Youth Boost Peptide Serum at Goop",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,21 +266,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Exosome Hydration Therapy Serum at Goop",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "goop-7352840",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Goop",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,33 +278,21 @@
       "badgeSub": "OFF",
       "title": "15% Off Nourishing Lip Repair Mask at Goop",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "goop-8477182",
+      "id": "goop-8819516",
       "type": "deal",
-      "badge": "25%",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "25% Off (Storewide) at Goop",
+      "title": "Take 30% Off Goop Beauty with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "goop-8414021",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take 20% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 2,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,9 +302,9 @@
       "badgeSub": "OFF",
       "title": "Goop Promo Code: 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,9 +314,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Purchase Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,9 +326,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Purchase — Save Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,21 +338,9 @@
       "badgeSub": "OFF",
       "title": "Goop Discount Code: 15% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "goop-7991634",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Goop Promo Code: 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 8,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -240,9 +350,9 @@
       "badgeSub": "OFF",
       "title": "Take 30% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -252,57 +362,9 @@
       "badgeSub": "OFF",
       "title": "Goop Coupon: 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "goop-8896903",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Sloane Sweater and More at Goop",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "goop-8896902",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Youth Boost Peptide Serum at Goop",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "goop-8896901",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Exosome Hydration Therapy Serum at Goop",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "goop-8896900",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Goop",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -310,7 +372,7 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off (Storewide) at Goop",
+      "title": "25% Off – Shop Goop Storewide Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2027-01-02",
       "verified": false,
@@ -326,19 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "goop-8819508",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Take 30% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,19 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "goop-8842606",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Nourishing Lip Repair Mask at Goop",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,19 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "goop-8646604",
-      "type": "deal",
-      "badge": "60%",
-      "badgeSub": "OFF",
-      "title": "Friends & Family Sale! Extra 60% Off Sale",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +568,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +592,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 6,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,7 +604,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -590,7 +616,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -602,7 +628,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -614,7 +640,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -626,7 +652,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -638,7 +664,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -650,19 +676,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "goop-8560522",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Take 15% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -674,19 +688,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "goop-8517484",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for goop.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -13,7 +13,9 @@
   "returns": "Free returns",
   "logo": {
     "text": "H",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/hanes.webp",
+    "alt": "Hanes logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "Take an Extra 30% Off at Hanes with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 7,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "30% Off Storewide at Hanes",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,7 +50,7 @@
       "badgeSub": "OFF",
       "title": "Up to 15% Off With Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,55 +62,7 @@
       "badgeSub": "OFF",
       "title": "Score 20% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hanes-8414519",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Hanes 20% Off Underwear Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hanes-8896989",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Any Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hanes-8881914",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off - Save Big on Everything Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
-      "terms": "Discount shown at checkout. Cannot be combined with other code driven offers. US delivery addresses only.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hanes-8842676",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Storewide at Hanes",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2026-12-28",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -126,28 +80,40 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "hanes-8819768",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Score 20% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hanes-8819767",
+      "id": "hanes-8414519",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
       "title": "Hanes 20% Off Underwear Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hanes-8896989",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Save Instantly on Every Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hanes-8881914",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off - Save Big on Everything Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 1,
+      "terms": "Discount shown at checkout. Cannot be combined with other code driven offers. US delivery addresses only.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "hanes-8819766",
@@ -158,31 +124,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hanes-8726675",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "25% Off – Save More with Free Shipping for Hanes Rewards Members",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hanes-8726674",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Grab Your Hanes Essentials Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -194,79 +136,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hanes-8715482",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Extra 20% Off – Save on Every Item Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hanes-8715481",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Extra 20% Off – Shop Sitewide Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hanes-8715480",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Save Instantly on Every $40+ Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hanes-8614133",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Limited Time! Extra 20% Off + Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hanes-8636365",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Hanes Orders — Save on Everyday Comfort",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hanes-8614132",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Extra 15% Off Bras, Underwear & More",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
-      "expires": "2026-12-17",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +148,139 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hanes-8819768",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Score 20% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hanes-8819767",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Hanes 20% Off Underwear Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hanes-8842676",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Storewide at Hanes",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hanes-8726675",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "25% Off – Save More with Free Shipping for Hanes Rewards Members",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hanes-8726674",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Grab Your Hanes Essentials Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hanes-8715482",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Extra 20% Off – Save on Every Item Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hanes-8715481",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Extra 20% Off – Shop Sitewide Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hanes-8715480",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Save Instantly on Every $40+ Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hanes-8614133",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Limited Time! Extra 20% Off + Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hanes-8636365",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Hanes Orders — Save on Everyday Comfort",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hanes-8614132",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Extra 15% Off Bras, Underwear & More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
+      "expires": "2026-12-17",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hanes.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 2,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

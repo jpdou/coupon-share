@@ -1,7 +1,7 @@
 {
   "slug": "buffalo-david-bitton",
   "name": "Buffalo David Bitton",
-  "category": "Fashion",
+  "category": "Mens Jeans",
   "tagline": "Buffalo David Bitton is running a mid-season sale with up to 50% off, and a sale section that goes all the way to 70% off selected styles.",
   "rating": 4.6,
   "reviews": 17,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "BD",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/buffalo-david-bitton.jpg",
+    "alt": "Buffalo David Bitton logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Buffalo David Bitton.",
       "expires": "2027-01-30",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "Cannot be combined with other promo codes or applied to gift card purchases.. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
       "featured": true
     }

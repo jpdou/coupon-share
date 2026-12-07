@@ -1,7 +1,7 @@
 {
   "slug": "glasses-com",
   "name": "Glasses.com",
-  "category": "Beauty",
+  "category": "Contacts & Glasses",
   "tagline": "Glasses.com is an online retailer.",
   "rating": 4.5,
   "reviews": 499,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "G",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/glasses-com.webp",
+    "alt": "Glasses.com logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
       "expires": "2027-01-02",
       "verified": true,
-      "uses": 2,
+      "uses": 5,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
       "featured": true
     },
@@ -36,21 +38,9 @@
       "badgeSub": "OFF",
       "title": "Glasses.com Coupon: Extra 40% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "glasses-com-8896822",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Extra $10 off select brands",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 2,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -58,11 +48,23 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Save 20% Off on Orders Over $39 at Glasses. com (Site-wide)",
+      "title": "20% Off Sitewide on Orders over $39 at Glasses. com",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "glasses-com-8896822",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – Extra Discount on Select Brands",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +74,9 @@
       "badgeSub": "OFF",
       "title": "Receive $20 Off Your Order with Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,9 +86,9 @@
       "badgeSub": "OFF",
       "title": "Get 25% Discount With Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +98,9 @@
       "badgeSub": "OFF",
       "title": "Glasses' Coupon: Get $10 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -106,11 +108,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Instantly: Glasses.com Coupon",
+      "title": "10% Off Glasses.com With a Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "Save 20% on Sunglasses",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +134,9 @@
       "badgeSub": "OFF",
       "title": "Take 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +146,9 @@
       "badgeSub": "OFF",
       "title": "$35 Off Any Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,9 +158,9 @@
       "badgeSub": "OFF",
       "title": "Get 20% Off Frames",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,9 +170,9 @@
       "badgeSub": "OFF",
       "title": "$40 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -178,11 +180,11 @@
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "Glasses.com Coupon: Extra 5% Off Your Order",
+      "title": "5% Off – Claim Your Glasses.com Savings Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,9 +194,9 @@
       "badgeSub": "SHIPPING",
       "title": "Glasses.com Promo Code: Up to 50% Off + Extra 10% Off + Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -202,35 +204,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Glasses.com Discount Code: Save 20% on Any Purchase",
+      "title": "20% Off – Any Purchase at Glasses.com",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "glasses-com-8896819",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Glasses.com Promo Code: Up to 50% Off + Extra 10% Off + Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "glasses-com-8883309",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Glasses.com Coupon: Extra 40% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -238,71 +216,35 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Get 20% Off Frames",
+      "title": "20% Off – Shop Frames Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "glasses-com-8819355",
+      "id": "glasses-com-8896819",
       "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "Receive $20 Off Your Order with Code",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Up to 50% Off – Glasses.com: Get Extra 10% Off & Free Shipping Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "glasses-com-8819353",
+      "id": "glasses-com-8883309",
       "type": "deal",
-      "badge": "$10",
+      "badge": "40%",
       "badgeSub": "OFF",
-      "title": "Glasses' Coupon: Get $10 Off Your Order",
+      "title": "Extra 40% Off – Claim Savings on Your Glasses.com Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2026-12-27",
+      "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "glasses-com-8819354",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Get 25% Discount With Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "glasses-com-8819351",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Take 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "glasses-com-8819352",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Save 20% on Sunglasses",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +256,67 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "glasses-com-8819352",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Save 20% on Sunglasses",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "glasses-com-8819354",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Get 25% Discount With Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "glasses-com-8819351",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Take 15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "glasses-com-8819353",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "Glasses' Coupon: Get $10 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "glasses-com-8819355",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "Receive $20 Off Your Order with Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "Celebrate Glasses.com's anniversary with $20 off your next order. Apply the promo code at checkout; not valid on already discounted frames, Glasses.com Collection, taxes or prior purchases.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
       "expires": "2027-03-31",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
       "expires": "2027-01-01",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Glasses.com.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
     }
   ]

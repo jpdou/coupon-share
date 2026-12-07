@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "H",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/hint-water.jpg",
+    "alt": "hint logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "50% Off Any Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 5,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,7 +38,7 @@
       "badgeSub": "SHIPPING",
       "title": "45% Off Mix & Match 3 Cases + Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -46,11 +48,59 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Take up to 20% Off Your Order",
+      "title": "20% Off Your Order — Shop Now and Save",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hint-water-8411152",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Over 15% Off + Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hint-water-8411145",
+      "type": "deal",
+      "badge": "$33",
+      "badgeSub": "OFF",
+      "title": "Take $33 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hint-water-8411153",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "$1 Per Bottle + Mix And Match Any 3 Cases For $36 + Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hint-water-8411148",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Your First Order at Hint",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +110,57 @@
       "badgeSub": "OFF",
       "title": "Receive Up to 15% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hint-water-8411146",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "Hint Water Discount Code: 40% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hint-water-8411141",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Enjoy Up to 20% Off Your Purchase at Hint Water",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hint-water-8817999",
+      "type": "deal",
+      "badge": "$33",
+      "badgeSub": "OFF",
+      "title": "Take $33 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hint-water-8817998",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Enjoy Up to 20% Off Your Purchase at Hint Water",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -78,102 +176,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "hint-water-8411153",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "$1 Per Bottle + Mix And Match Any 3 Cases For $36 + Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hint-water-8411152",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Over 15% Off + Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hint-water-8411148",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Your First Order at Hint",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hint-water-8411146",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Hint Water Discount Code: 40% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hint-water-8411145",
-      "type": "deal",
-      "badge": "$33",
-      "badgeSub": "OFF",
-      "title": "Take $33 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hint-water-8411141",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Enjoy Up to 20% Off Your Purchase at Hint Water",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hint-water-8817999",
-      "type": "deal",
-      "badge": "$33",
-      "badgeSub": "OFF",
-      "title": "Take $33 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hint-water-8817998",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Enjoy Up to 20% Off Your Purchase at Hint Water",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "hint-water-8818004",
       "type": "deal",
       "badge": "FREE",
@@ -182,7 +184,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -194,7 +196,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -218,7 +220,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -230,7 +232,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for hint.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

@@ -13,7 +13,9 @@
   "returns": "90-day returns",
   "logo": {
     "text": "M",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/gomohu.webp",
+    "alt": "Mohu logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "SHIPPING",
       "title": "Free Shipping Storewide at Mohu",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Mohu.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide (minimum Order $49) at Mohu",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Mohu.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,67 +50,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Tv Antennas And Accessories at Mohu",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Mohu.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "gomohu-8379454",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off (Storewide) at Mohu",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Mohu.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "gomohu-8379452",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off (Storewide) at Mohu",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Mohu.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "gomohu-8379455",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off (Storewide) at Mohu",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Mohu.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "gomohu-8379453",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off (Storewide) at Mohu",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Mohu.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "gomohu-8902071",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping Storewide at Mohu — Save on Every Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Mohu.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -126,6 +68,66 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "gomohu-8902071",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping Storewide at Mohu — Save on Every Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Mohu.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "gomohu-8379454",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off (Storewide) at Mohu",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Mohu.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "gomohu-8379452",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off (Storewide) at Mohu",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Mohu.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "gomohu-8379455",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off (Storewide) at Mohu",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Mohu.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "gomohu-8379453",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off (Storewide) at Mohu",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Mohu.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "gomohu-8846531",
       "type": "deal",
       "badge": "20%",
@@ -134,7 +136,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Mohu.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -146,7 +148,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Mohu.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

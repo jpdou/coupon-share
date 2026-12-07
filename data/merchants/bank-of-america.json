@@ -1,7 +1,7 @@
 {
   "slug": "bank-of-america",
   "name": "Bank of America",
-  "category": "Financial",
+  "category": "Banking",
   "tagline": "Bank of America rewards new customers with cash bonuses up to $500 when you open a checking account and set up qualifying direct deposits.",
   "rating": 4.6,
   "reviews": 467,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "BO",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/bank-of-america.webp",
+    "alt": "Bank of America logo"
   },
   "offers": [
     {
@@ -21,11 +23,11 @@
       "type": "deal",
       "badge": "DEAL",
       "badgeSub": "OFFER",
-      "title": "Get A Cashback Bonus When Open Account at Bank of America\\r\\n(Code In The Link)",
+      "title": "Cashback Bonus for New Bank of America Accounts",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bank of America.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 3,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,9 +38,9 @@
       "badgeSub": "OFFER",
       "title": "Get A Cashback Bonus When Open Account at Bank of America\\r\\n(Code In The Link)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bank of America.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-04",
       "verified": false,
-      "uses": 2,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

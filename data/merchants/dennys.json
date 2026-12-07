@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "D",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/dennys.jpg",
+    "alt": "Denny's logo"
   },
   "offers": [
-    {
-      "id": "dennys-8517138",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Receive $10 Off Orders $30+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 17,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "dennys-8817573",
       "type": "deal",
@@ -38,43 +27,20 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 14,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 68,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
-      "id": "dennys-8726423",
+      "id": "dennys-8517138",
       "type": "deal",
-      "badge": "10%",
+      "badge": "$10",
       "badgeSub": "OFF",
-      "title": "10% Off – Available Sitewide",
+      "title": "Receive $10 Off Orders $30+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-29",
+      "expires": "2026-12-08",
       "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dennys-8410534",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get 10% Off Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-30",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dennys-8817571",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
+      "uses": 67,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,6 +52,66 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
       "expires": "2026-12-27",
       "verified": false,
+      "uses": 30,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dennys-8410534",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Get 10% Off Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 12,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dennys-8410533",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Get 20% Off Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 10,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dennys-8410530",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off Your Purchase w/ Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dennys-8410536",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Denny's Promo Code: 30% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dennys-8726423",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Available Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
+      "expires": "2026-12-29",
+      "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
@@ -96,7 +122,55 @@
       "badgeSub": "OFF",
       "title": "Denny's Coupon: $10 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-30",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dennys-8410532",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "Save $10 on Orders $30+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dennys-8410531",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Denny's Coupon: 20% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dennys-8410525",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off with Denny's Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dennys-8410523",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "Denny's Promo Code: Get $10 Off Orders $30+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -114,87 +188,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "dennys-8817564",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dennys-8410536",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Denny's Promo Code: 30% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-30",
-      "verified": false,
-      "uses": 11,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dennys-8410533",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-30",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dennys-8410532",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Save $10 on Orders $30+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-30",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dennys-8410531",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Denny's Coupon: 20% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-30",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dennys-8410530",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off Your Purchase w/ Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-30",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "dennys-8410529",
       "type": "deal",
       "badge": "$10",
       "badgeSub": "OFF",
       "title": "$10 Off Purchases of $30+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-30",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,9 +206,9 @@
       "badgeSub": "OFF",
       "title": "Save 20% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-30",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,9 +218,9 @@
       "badgeSub": "OFF",
       "title": "Receive $10 Off Orders $30 or More",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-30",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -228,21 +230,9 @@
       "badgeSub": "OFF",
       "title": "Get 20% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-30",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dennys-8410525",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off with Denny's Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-30",
-      "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -252,19 +242,7 @@
       "badgeSub": "OFF",
       "title": "$10 Off Your Order at Denny's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-30",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dennys-8410523",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Denny's Promo Code: Get $10 Off Orders $30+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-30",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -276,9 +254,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-30",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -288,9 +266,9 @@
       "badgeSub": "OFF",
       "title": "Receive up to 10% Off Your Order at Denny's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-30",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -300,9 +278,9 @@
       "badgeSub": "OFF",
       "title": "Get 15% Discount Using Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
-      "expires": "2026-12-30",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +328,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dennys-8817571",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Get 20% Off Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 19,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +388,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dennys-8817564",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Get 20% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 9,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 10,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Denny's.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 93,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

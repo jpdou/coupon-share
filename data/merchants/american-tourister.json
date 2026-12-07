@@ -1,7 +1,7 @@
 {
   "slug": "american-tourister",
   "name": "American Tourister",
-  "category": "Travel",
+  "category": "Luggage",
   "tagline": "American Tourister is running a clearance sale with discounts up to 54% off, plus a flash sale taking up to 40% off select styles like the Stratum 3.0, 4 Kix 3.0, and Moonlight II.",
   "rating": 4.5,
   "reviews": 479,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "AT",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/american-tourister.jpg",
+    "alt": "American Tourister logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "10% Off – American Tourister Storewide Sale",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for American Tourister.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,21 +38,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Select Items at American Tourister",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for American Tourister.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "american-tourister-8700135",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off - Grab Select American Tourister Items Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for American Tourister.",
-      "expires": "2026-12-25",
-      "verified": false,
-      "uses": 1,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -63,6 +53,18 @@
       "expires": "2026-12-28",
       "verified": false,
       "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "american-tourister-8700135",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off - Grab Select American Tourister Items Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for American Tourister.",
+      "expires": "2026-12-25",
+      "verified": false,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

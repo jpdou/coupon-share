@@ -1,7 +1,7 @@
 {
   "slug": "american-express",
   "name": "American Express Gift Cards",
-  "category": "Financial",
+  "category": "Banking",
   "tagline": "Amex gift cards deliver smart gifting without the usual headaches.",
   "rating": 4.4,
   "reviews": 470,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "AE",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/american-express.webp",
+    "alt": "American Express Gift Cards logo"
   },
   "offers": [
     {

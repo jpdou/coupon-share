@@ -1,7 +1,7 @@
 {
   "slug": "foster-grant",
   "name": "Foster Grant",
-  "category": "Beauty",
+  "category": "Contacts & Glasses",
   "tagline": "Foster Grant makes quality eyewear affordable with regular sales that actually matter.",
   "rating": 4.5,
   "reviews": 501,
@@ -13,34 +13,11 @@
   "returns": "90-day returns",
   "logo": {
     "text": "FG",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/foster-grant.webp",
+    "alt": "Foster Grant logo"
   },
   "offers": [
-    {
-      "id": "foster-grant-8883260",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off (Storewide) at Foster Grant",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "foster-grant-8896694",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Sunglasses at Foster Grant",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
     {
       "id": "foster-grant-8412783",
       "type": "deal",
@@ -48,10 +25,11 @@
       "badgeSub": "OFF",
       "title": "Foster Grant Promo Code: Get Up to 30% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "foster-grant-8377498",
@@ -60,19 +38,7 @@
       "badgeSub": "OFF",
       "title": "20% Off (Storewide) at Foster Grant",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "foster-grant-8896695",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Foster Grant",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -82,11 +48,191 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Select Items (Minimum Order: $40) at Foster Grant",
+      "title": "20% Off - Shop Select Foster Grant Items Now (Min Order $40)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2027-01-02",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-8883260",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off – Shop Foster Grant Storewide Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-8477022",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Storewide at Foster Grant",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-8074219",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Sunglasses at Foster Grant",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-8412787",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "Foster Grant Promo Code: 40% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-8074220",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off the Sofia Vergara Collection on Reading Glasses and Sunglasses at Foster Grant",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-8412780",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Foster Grant Discount Code: Up to 50% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-7348753",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Selected Products at Foster Grant",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-8412789",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "World Sight Week! 40% Off Glasses",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-8818797",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-8412781",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "Take 40% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-8412779",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Foster Grant Coupon: Take 30% Off Any Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-8896693",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off - Shop Sofia Vergara Reading Glasses and Sunglasses Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-8896692",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off – Shop Select Foster Grant Items Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-8896695",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Save on Stylish Foster Grant Eyewear",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-8896694",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off - Foster Grant Sunglasses",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -102,157 +248,13 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "foster-grant-8477022",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Foster Grant",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "foster-grant-8074219",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Sunglasses at Foster Grant",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "foster-grant-8412787",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Foster Grant Promo Code: 40% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "foster-grant-8074220",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off the Sofia Vergara Collection on Reading Glasses and Sunglasses at Foster Grant",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "foster-grant-8412780",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Foster Grant Discount Code: Up to 50% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "foster-grant-8774886",
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
       "title": "5% Off (Storewide) at Foster Grant",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "foster-grant-7348753",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Selected Products at Foster Grant",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "foster-grant-8412789",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "World Sight Week! 40% Off Glasses",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "foster-grant-8818797",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "40% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "foster-grant-8412781",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Take 40% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "foster-grant-8412779",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Foster Grant Coupon: Take 30% Off Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "foster-grant-8896693",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off the Sofia Vergara Collection on Reading Glasses and Sunglasses at Foster Grant",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "foster-grant-8896692",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off Select Items at Foster Grant",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -278,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,43 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "foster-grant-8842429",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Purchase with Foster Grant Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "foster-grant-8818799",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "40% Off Storewide at Foster Grant",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "foster-grant-8818798",
-      "type": "deal",
-      "badge": "BOGO",
-      "badgeSub": "DEAL",
-      "title": "Buy One Get One Free on Eyewear at Foster Grant",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +328,43 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-8818799",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40% Off Storewide at Foster Grant",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-8818798",
+      "type": "deal",
+      "badge": "BOGO",
+      "badgeSub": "DEAL",
+      "title": "Buy One Get One Free on Eyewear at Foster Grant",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "foster-grant-8842429",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Your Purchase with Foster Grant Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +568,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Foster Grant.",
       "expires": "2027-01-01",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
     }
   ]

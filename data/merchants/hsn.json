@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "H",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/hsn.webp",
+    "alt": "HSN logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HSN.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 47,
+      "uses": 71,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "20% Off On Any Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HSN.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 31,
+      "uses": 38,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HSN.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 9,
+      "uses": 15,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,31 +64,43 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HSN.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 6,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "hsn-8888336",
+      "id": "hsn-8892683",
       "type": "deal",
       "badge": "$20",
       "badgeSub": "OFF",
-      "title": "Take $20 off $40 with Code",
+      "title": "All tech ships free! Take $20 off $40 with Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HSN.",
-      "expires": "2026-12-07",
+      "expires": "2026-12-08",
       "verified": false,
-      "uses": 27,
+      "uses": 46,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
+    },
+    {
+      "id": "hsn-6419254",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free shipping on everything, today only! Plus, take $15 off $35 with Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for HSN.",
+      "expires": "2027-01-01",
+      "verified": false,
+      "uses": 8,
+      "terms": "New HSN customers can apply code WELCOME2026 to receive $15 off orders of $35+ on HSN.com. Certain items and promotions are excluded; coupon must be applied at checkout.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. *Coupon WELCOME2026 can be used on more than one item and can only be used once by its recipient and is valid for new HSN customers only. This coupon is valid for $15 off your purchase of $35 or more from HSN.COM. Offer does not apply to purchases made on QVC+ and HSN+. Coupon code is non-transferable. Coupons must be applied when order is placed. Excludes shipping & handling, sales tax, and clearance items and can only be applied to the first shipment of Auto-Ship items. The use of this coupon may disqualify the order from inclusion in other promotional offers or discounts. Coupons cannot be applied to or combined with other coupons. Employees of HSN or any of its affiliates are not eligible for this offer. Coupon is not valid for Arrow Sewing, charitable contributions, Dyson, gift cards, wines and alcohol, Janome, selected footwear, the iRobot, Bose, Fitbit and Gaming, and Smart Assistants. HSN reserves the right to cancel orders when unexpected coupon system errors occur or in the case of abuse, misuse or fraud in connection with the coupon code. Offer is valid 1/01/2026-12/31/2026. Coupon expires on 12/31/2026 at 11:59pm ET."
     },
     {
       "id": "hsn-8883496",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Savings Sitewide",
+      "title": "20% Off Everything You Need, Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HSN.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 8,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,43 +112,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HSN.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hsn-8806145",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "Cyber Monday Deal: $20 Off Your First HSN Order of $40+ With FlexPay",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for HSN.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hsn-6419254",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free shipping on everything, today only! Plus, take $15 off $35 with Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for HSN.",
-      "expires": "2027-01-01",
-      "verified": false,
-      "uses": 4,
-      "terms": "New HSN customers can apply code WELCOME2026 to receive $15 off orders of $35+ on HSN.com. Certain items and promotions are excluded; coupon must be applied at checkout.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. *Coupon WELCOME2026 can be used on more than one item and can only be used once by its recipient and is valid for new HSN customers only. This coupon is valid for $15 off your purchase of $35 or more from HSN.COM. Offer does not apply to purchases made on QVC+ and HSN+. Coupon code is non-transferable. Coupons must be applied when order is placed. Excludes shipping & handling, sales tax, and clearance items and can only be applied to the first shipment of Auto-Ship items. The use of this coupon may disqualify the order from inclusion in other promotional offers or discounts. Coupons cannot be applied to or combined with other coupons. Employees of HSN or any of its affiliates are not eligible for this offer. Coupon is not valid for Arrow Sewing, charitable contributions, Dyson, gift cards, wines and alcohol, Janome, selected footwear, the iRobot, Bose, Fitbit and Gaming, and Smart Assistants. HSN reserves the right to cancel orders when unexpected coupon system errors occur or in the case of abuse, misuse or fraud in connection with the coupon code. Offer is valid 1/01/2026-12/31/2026. Coupon expires on 12/31/2026 at 11:59pm ET."
-    },
-    {
-      "id": "hsn-8560662",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "HSN Promo Code: Receive Up to 15% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for HSN.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,21 +122,9 @@
       "badgeSub": "OFF",
       "title": "20% Off One Item in the HSN App with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HSN.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hsn-8806146",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off Today's Special at HSN With Your HSN Card - Cyber Monday Savings",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for HSN.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 2,
+      "uses": 17,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -170,20 +136,20 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HSN.",
       "expires": "2027-03-01",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "MAX $20. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "hsn-8892683",
+      "id": "hsn-8560662",
       "type": "deal",
-      "badge": "$20",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "All tech ships free! Take $20 off $40 with Code",
+      "title": "HSN Promo Code: Receive Up to 15% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HSN.",
-      "expires": "2026-12-08",
+      "expires": "2026-12-15",
       "verified": false,
-      "uses": 6,
-      "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
+      "uses": 11,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "hsn-8611596",
@@ -206,7 +172,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HSN.",
       "expires": "2026-12-14",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "Some Exclusions Apply. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

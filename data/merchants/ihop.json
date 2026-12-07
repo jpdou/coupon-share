@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "I",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/ihop.jpg",
+    "alt": "IHOP logo"
   },
   "offers": [
     {
@@ -25,45 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 48,
+      "uses": 60,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "ihop-8636420",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "Claim $5 Off Now Using Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 35,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ihop-8415617",
-      "type": "deal",
-      "badge": "BOGO",
-      "badgeSub": "DEAL",
-      "title": "Buy 1 Get 1 Free Any Item",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 19,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ihop-8897175",
-      "type": "deal",
-      "badge": "55%",
-      "badgeSub": "OFF",
-      "title": "55% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 16,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "ihop-8820400",
@@ -74,17 +40,77 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 15,
+      "uses": 35,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "ihop-8820399",
+      "id": "ihop-8636420",
       "type": "deal",
-      "badge": "15%",
+      "badge": "$5",
       "badgeSub": "OFF",
-      "title": "Receive Up to 15% Off with Code",
+      "title": "Claim $5 Off Now Using Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2026-12-27",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 31,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ihop-8415617",
+      "type": "deal",
+      "badge": "BOGO",
+      "badgeSub": "DEAL",
+      "title": "Buy 1 Get 1 Free Any Item",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 18,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ihop-8897175",
+      "type": "deal",
+      "badge": "55%",
+      "badgeSub": "OFF",
+      "title": "55% Off – Grab Your Order Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 13,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ihop-8415623",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Enjoy Full Discount Using Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ihop-8897173",
+      "type": "deal",
+      "badge": "BOGO",
+      "badgeSub": "DEAL",
+      "title": "Buy One, Get One Free on Entrees",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ihop-8897174",
+      "type": "deal",
+      "badge": "BOGO",
+      "badgeSub": "DEAL",
+      "title": "Buy 1, Get 1 Free – Omelettes Offer",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "Get 20% Off Any Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,7 +134,55 @@
       "badgeSub": "OFF",
       "title": "Take 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ihop-8415625",
+      "type": "deal",
+      "badge": "6%",
+      "badgeSub": "OFF",
+      "title": "6% Off on Any Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ihop-8415622",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Enjoy 20% Discount On Your Entire Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ihop-8415616",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "Get $5 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ihop-8820399",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Receive Up to 15% Off with Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
+      "expires": "2026-12-27",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -126,39 +200,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "ihop-8897174",
+      "id": "ihop-8820405",
       "type": "deal",
-      "badge": "BOGO",
-      "badgeSub": "DEAL",
-      "title": "Buy 1, Get 1 Free On Omelettes",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ihop-8897173",
-      "type": "deal",
-      "badge": "BOGO",
-      "badgeSub": "DEAL",
-      "title": "BOGO Free Entrees",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ihop-8415625",
-      "type": "deal",
-      "badge": "6%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "6% Off on Any Purchase",
+      "title": "Get 20% Off Any Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-27",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,33 +218,9 @@
       "badgeSub": "OFF",
       "title": "International House of Pancakes Coupon: 20% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ihop-8415623",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Enjoy Full Discount Using Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ihop-8415622",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 20% Discount On Your Entire Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,7 +230,7 @@
       "badgeSub": "OFF",
       "title": "Receive Up to 15% Off with Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,7 +242,7 @@
       "badgeSub": "OFF",
       "title": "Claim 20% Discount Using Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,21 +254,9 @@
       "badgeSub": "OFF",
       "title": "Enjoy 20% Discount Using Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ihop-8415616",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "Get $5 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -252,7 +266,7 @@
       "badgeSub": "OFF",
       "title": "Take 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -264,7 +278,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Any Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -278,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 23,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,19 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ihop-8820405",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IHOP.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 54,
+      "uses": 22,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

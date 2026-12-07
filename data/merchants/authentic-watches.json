@@ -1,7 +1,7 @@
 {
   "slug": "authentic-watches",
   "name": "AuthenticWatches.com",
-  "category": "Fashion",
+  "category": "Jewelry",
   "tagline": "The secret blend of mountain herbs in Ricola cough drops.",
   "rating": 4.5,
   "reviews": 478,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "A",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/authentic-watches.webp",
+    "alt": "AuthenticWatches.com logo"
   },
   "offers": [
     {
@@ -21,7 +23,7 @@
       "type": "deal",
       "badge": "$50",
       "badgeSub": "OFF",
-      "title": "$50 Off Storewide at AuthenticWatches.com",
+      "title": "$50 Off – Own a Genuine Luxury Watch From AuthenticWatches.com",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AuthenticWatches.com.",
       "expires": "2027-01-04",
       "verified": false,

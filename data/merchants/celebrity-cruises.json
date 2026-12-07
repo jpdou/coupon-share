@@ -13,9 +13,24 @@
   "returns": "",
   "logo": {
     "text": "CC",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/celebrity-cruises.webp",
+    "alt": "Celebrity Cruises logo"
   },
   "offers": [
+    {
+      "id": "celebrity-cruises-8900103",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off – Enjoy Lower Fares on Celebrity X Cruises",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Celebrity Cruises.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "celebrity-cruises-7352063",
       "type": "deal",
@@ -23,32 +38,7 @@
       "badgeSub": "OFF",
       "title": "$50 Off Your Next Vacation at Celebrity X Cruises",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Celebrity Cruises.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "celebrity-cruises-8430674",
-      "type": "deal",
-      "badge": "$50",
-      "badgeSub": "OFF",
-      "title": "Up To $50 Off Your First Booking",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Celebrity Cruises.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "celebrity-cruises-8430673",
-      "type": "deal",
-      "badge": "$100",
-      "badgeSub": "OFF",
-      "title": "Extra $100 Off Select Caribbean Vacations",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Celebrity Cruises.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,33 +50,9 @@
       "badgeSub": "OFF",
       "title": "$50 Off – Book Celebrity X Cruises Now and Save",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Celebrity Cruises.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "celebrity-cruises-8900103",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off – Enjoy Lower Fares on Celebrity X Cruises",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Celebrity Cruises.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "celebrity-cruises-8430672",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Up To 20% Off Alaska Shore Excursions + Kids Sail Free & 50% Off Additional Guests + $200 Credi ...",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Celebrity Cruises.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -102,25 +68,37 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "celebrity-cruises-8755277",
+      "id": "celebrity-cruises-8430674",
       "type": "deal",
-      "badge": "$100",
+      "badge": "$50",
       "badgeSub": "OFF",
-      "title": "$100 Off - Select Caribbean Vacation Packages",
+      "title": "Up To $50 Off Your First Booking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Celebrity Cruises.",
-      "expires": "2026-12-21",
+      "expires": "2027-01-02",
       "verified": false,
-      "uses": 4,
+      "uses": 15,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "celebrity-cruises-8755276",
+      "id": "celebrity-cruises-8430673",
+      "type": "deal",
+      "badge": "$100",
+      "badgeSub": "OFF",
+      "title": "Extra $100 Off Select Caribbean Vacations",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Celebrity Cruises.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 10,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "celebrity-cruises-8430672",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Up to 20% Off Alaska Shore Excursions — Kids Sail Free, 50% Off Additional Guests + $200 Credit",
+      "title": "Up To 20% Off Alaska Shore Excursions + Kids Sail Free & 50% Off Additional Guests + $200 Credi ...",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Celebrity Cruises.",
-      "expires": "2026-12-21",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -134,7 +112,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Celebrity Cruises.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 6,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "celebrity-cruises-8755277",
+      "type": "deal",
+      "badge": "$100",
+      "badgeSub": "OFF",
+      "title": "$100 Off - Select Caribbean Vacation Packages",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Celebrity Cruises.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "celebrity-cruises-8755276",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Up to 20% Off Alaska Shore Excursions — Kids Sail Free, 50% Off Additional Guests + $200 Credit",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Celebrity Cruises.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -146,7 +148,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Celebrity Cruises.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 10,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

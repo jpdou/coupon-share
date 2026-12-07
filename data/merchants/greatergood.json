@@ -9,80 +9,34 @@
   "website": "greatergood.com",
   "websiteUrl": "https://greatergood.com",
   "founded": 0,
-  "shipping": "Free Shipping On $20+ Orders",
+  "shipping": "Free Shipping Available With a Discount Code",
   "returns": "",
   "logo": {
     "text": "G",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/greatergood.gif",
+    "alt": "GreaterGood logo"
   },
   "offers": [
     {
-      "id": "greatergood-8883348",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Greater Good Network Coupon: 15% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "greatergood-8883349",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Extra 20% Off Black Friday Deals at GreaterGood",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8883351",
+      "id": "greatergood-8896935",
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "OFFER",
-      "title": "Get Free U.S. Standard Shipping On Your Order",
+      "title": "Unlock Free Delivery with Coupon — Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8896936",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "Get $5.63 in Store Credit at GreaterGood",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8883352",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "greatergood-8883350",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off on All Orders",
+      "title": "15% Off – Place Your Order Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-31",
       "verified": false,
@@ -90,15 +44,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "greatergood-8414182",
+      "id": "greatergood-8883353",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Extra 20% Off Your Order",
+      "title": "Extra 20% Off – Save More on Orders of $40+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-31",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,57 +62,9 @@
       "badgeSub": "OFF",
       "title": "Extra 20% Off Orders Of $40+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8414179",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Today Only! Extra 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8414178",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "Today Only! $15 Off $65 Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8414177",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "Free US Standard Shipping On $25+ Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8414176",
-      "type": "deal",
-      "badge": "$49",
-      "badgeSub": "OFF",
-      "title": "Free US Standard Shipping On $49+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,81 +74,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8414175",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8774990",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off $60 Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8774989",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping On $20+ Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8774988",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping On Footwear",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8414173",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "Free Patriotic Socks With $15 Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8414172",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Today Only! Free Shipping On $20+ Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -252,9 +86,9 @@
       "badgeSub": "OFF",
       "title": "5% Off Select Items at Greater Goods",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -264,9 +98,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Greater Goods",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -276,21 +110,21 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Greater Goods",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "greatergood-8774985",
+      "id": "greatergood-8883351",
       "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take Up to 20% Off with Code",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Your Order Ships Free With U.S. Standard Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -300,9 +134,261 @@
       "badgeSub": "OFF",
       "title": "15% Off on All Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8883349",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Extra 20% Off Black Friday Deals at GreaterGood",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8896936",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5.63 - Store Credit at GreaterGood",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8883348",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Purchases at Greater Good Network",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8883347",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping Available With a Discount Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8883346",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Free Standard Shipping at GreaterGood",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8896934",
+      "type": "deal",
+      "badge": "$35",
+      "badgeSub": "OFF",
+      "title": "$35 Off – Claim with Greater Good Network Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8883345",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "$25+ Orders – Shop Now for Free Shipping at Greater Good Network",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8883344",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Order Now for Free U.S. Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8883352",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off All Items Across the Site",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8414182",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Extra 20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8414179",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Today Only! Extra 15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8414178",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "Today Only! $15 Off $65 Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8414177",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "Free US Standard Shipping On $25+ Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8414176",
+      "type": "deal",
+      "badge": "$49",
+      "badgeSub": "OFF",
+      "title": "Free US Standard Shipping On $49+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8414175",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8774990",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off $60 Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8774989",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping On $20+ Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8774988",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping On Footwear",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8414173",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "Free Patriotic Socks With $15 Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8414172",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Today Only! Free Shipping On $20+ Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8774985",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Take Up to 20% Off with Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -312,9 +398,9 @@
       "badgeSub": "OFF",
       "title": "Orders of $20+ Ship Free at GreaterGood with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -324,9 +410,9 @@
       "badgeSub": "OFF",
       "title": "Greater Good Network Coupon: Get Up to 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -336,45 +422,9 @@
       "badgeSub": "OFFER",
       "title": "Greater Good Coupon: Get Free Delivery",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8896935",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Delivery on Your Order with Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8883347",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping w/ Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8883346",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Get Free Standard Shipping at GreaterGood with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -384,9 +434,9 @@
       "badgeSub": "OFF",
       "title": "Greater Good Network Promo Code: $5 Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -396,33 +446,9 @@
       "badgeSub": "SHIPPING",
       "title": "Get Free Shipping on Orders $39+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8896934",
-      "type": "deal",
-      "badge": "$35",
-      "badgeSub": "OFF",
-      "title": "$35 Off Your Order with Greater Good Network Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8883345",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping On $25+ Orders At Greater Good Network",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -432,9 +458,9 @@
       "badgeSub": "OFF",
       "title": "Free Standard Shipping on $13+ Orders at GreaterGood",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -444,9 +470,9 @@
       "badgeSub": "OFFER",
       "title": "Enjoy Free Item on Your Order at Greater Good Network",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -456,45 +482,9 @@
       "badgeSub": "OFF",
       "title": "25% Off One Black Friday Deals Item at GreaterGood",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8883344",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Get Free U.S. Shipping On Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8883353",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Extra 20% Off Orders Of $40+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8842626",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Greater Goods",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +508,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8842626",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Storewide at Greater Goods",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,91 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8774993",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "Free US Standard Shipping On $25+ Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2026-12-24",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8774991",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2026-12-24",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8774992",
-      "type": "deal",
-      "badge": "$49",
-      "badgeSub": "OFF",
-      "title": "Free US Standard Shipping On $49+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2026-12-24",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8774995",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Today Only! Extra 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2026-12-24",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8774996",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Extra 20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2026-12-24",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8774987",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "Free Patriotic Socks With $15 Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2026-12-24",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "greatergood-8774994",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "Today Only! $15 Off $65 Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
-      "expires": "2026-12-24",
-      "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -638,7 +556,91 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8774995",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Today Only! Extra 15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8774991",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8774996",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Extra 20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8774987",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "Free Patriotic Socks With $15 Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8774992",
+      "type": "deal",
+      "badge": "$49",
+      "badgeSub": "OFF",
+      "title": "Free US Standard Shipping On $49+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8774993",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "Free US Standard Shipping On $25+ Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "greatergood-8774994",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "Today Only! $15 Off $65 Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -650,7 +652,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -662,7 +664,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -674,7 +676,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -686,7 +688,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -698,7 +700,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -710,7 +712,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -722,7 +724,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -734,7 +736,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -746,7 +748,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -758,7 +760,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -770,7 +772,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -782,7 +784,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -794,7 +796,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -806,7 +808,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -818,7 +820,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GreaterGood.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -1,7 +1,7 @@
 {
   "slug": "dessy",
   "name": "Dessy Group",
-  "category": "Fashion",
+  "category": "Dresses",
   "tagline": "Dessy Group makes wedding planning affordable with their stunning Under $200 bridesmaid dress collection, featuring gorgeous styles from $159 to $200.",
   "rating": 4.5,
   "reviews": 468,
@@ -13,9 +13,24 @@
   "returns": "30-day returns",
   "logo": {
     "text": "DG",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/dessy.webp",
+    "alt": "Dessy Group logo"
   },
   "offers": [
+    {
+      "id": "dessy-8430750",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off $100+ Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dessy Group.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "dessy-8637498",
       "type": "deal",
@@ -25,20 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dessy Group.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "dessy-8430750",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off $100+ Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dessy Group.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -49,30 +51,6 @@
       "title": "15% Off $100+ Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dessy Group.",
       "expires": "2026-12-22",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dessy-8637499",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Orders $100+ - Save More Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dessy Group.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dessy-8148346",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Get 10% Off + Free Shipping with code QDFREESHIP on all orders over $100 at Dessy.com!",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dessy Group.",
-      "expires": "2028-01-01",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -110,7 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dessy Group.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -121,6 +99,18 @@
       "title": "15% Off Your Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dessy Group.",
       "expires": "2026-12-22",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dessy-8637499",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Orders $100+ - Save More Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dessy Group.",
+      "expires": "2026-12-19",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -159,6 +149,18 @@
       "expires": "2026-12-19",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dessy-8148346",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Get 10% Off + Free Shipping with code QDFREESHIP on all orders over $100 at Dessy.com!",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dessy Group.",
+      "expires": "2028-01-01",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

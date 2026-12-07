@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "H",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/hulu.jpg",
+    "alt": "Hulu logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 34,
+      "uses": 53,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 23,
+      "uses": 41,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -46,11 +48,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Hulu Coupon Code: Take 20% Off Your Purchase",
+      "title": "20% Off – Save on Hulu and Stream More for Less",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 7,
+      "uses": 16,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 2,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -82,11 +84,71 @@
       "type": "deal",
       "badge": "$10",
       "badgeSub": "OFF",
-      "title": "Take $10 Off with Code",
+      "title": "$10 Off – Claim Your Savings with Code Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 8,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hulu-8415406",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Purchase with Hulu Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hulu-8775116",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Select Items at Hulu",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hulu-8897152",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Unlock More Entertainment with Select Hulu Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hulu-8897151",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Grab Select Items at Hulu Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hulu-8415421",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Take 10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,7 +158,19 @@
       "badgeSub": "OFF",
       "title": "Receive 15% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hulu-8415405",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Your Purchase w/ Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -107,6 +181,30 @@
       "badge": "15%",
       "badgeSub": "OFF",
       "title": "Receive 15% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hulu-8842786",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Your Purchase w/ Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hulu-8842789",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Take 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
       "expires": "2026-12-28",
       "verified": false,
@@ -122,7 +220,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,7 +232,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -147,102 +245,6 @@
       "expires": "2026-12-19",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hulu-8897152",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Select Items at Hulu",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hulu-8775116",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Select Items at Hulu",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hulu-8897151",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Select Items at Hulu",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hulu-8415421",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hulu-8415406",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Purchase with Hulu Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hulu-8415405",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Your Purchase w/ Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hulu-8842786",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Your Purchase w/ Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hulu-8842789",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hulu.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "A",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/applebees.webp",
+    "alt": "Applebee's logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 38,
+      "uses": 65,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,19 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 31,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "applebees-8635714",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off $40+: Applied at Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 16,
+      "uses": 38,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,31 +52,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 11,
+      "uses": 28,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "applebees-8815245",
+      "id": "applebees-8635714",
       "type": "deal",
-      "badge": "10%",
+      "badge": "$10",
       "badgeSub": "OFF",
-      "title": "Enjoy up to 10% Off Your Order at Applebee's",
+      "title": "$10 Off $40+: Applied at Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2026-12-27",
+      "expires": "2026-12-19",
       "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "applebees-8406066",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Enjoy up to 10% Off Your Order at Applebee's",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 3,
+      "uses": 23,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,19 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "applebees-8895386",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "Free Sizzlin Caramel Apple Storewide (Minimum Order: $15) Members Only at Applebee's",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -118,23 +84,35 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Storewide (minimum Order $40) at Applebee's Grill & Bar",
+      "title": "25% Off – Enjoy Bigger Meals for Less at Applebee's Grill & Bar (Minimum Order $40)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "applebees-8895384",
+      "id": "applebees-8815245",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift All Clearance (Use Vpn) at Applebee's",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Enjoy up to 10% Off Your Order at Applebee's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
+      "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "applebees-8406066",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Enjoy up to 10% Off Your Order at Applebee's",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -142,57 +120,9 @@
       "type": "deal",
       "badge": "$40",
       "badgeSub": "OFF",
-      "title": "Get 20 Free Wings on (storewide) (minimum Order: $40) at Applebee's Grill & Bar Storewide at App ...",
+      "title": "20 Free Wings – Order $40+ on Applebee's App Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "applebees-8895382",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off Storewide (minimum Order $40) (members Only) at Applebee's Grill & Bar",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "applebees-8895381",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift Storewide (redeem Free Gift at Checkout W/ Code) at Applebee's Grill & Bar",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "applebees-8895380",
-      "type": "deal",
-      "badge": "GIFT",
-      "badgeSub": "CARD",
-      "title": "20% Off Gift Cards (Minimum Order: $50) at Applebee's Grill & Bar",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "applebees-8895379",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift Get Deal When You Sign up and Order at Applebee's Grill & Bar",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,43 +134,55 @@
       "badgeSub": "OFF",
       "title": "$10 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "applebees-8406067",
+      "id": "applebees-8815232",
       "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Today Only! 10% Off Sitewide",
+      "badge": "BOGO",
+      "badgeSub": "DEAL",
+      "title": "Buy 1 Get 1 Free Entree",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "applebees-8635712",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off $40+ Orders for Instant Savings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "applebees-8895386",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "Free Sizzlin Caramel Apple — Members Only Offer With $15 Minimum Order at Applebee's",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "applebees-8776145",
+      "id": "applebees-8895382",
       "type": "deal",
-      "badge": "15%",
+      "badge": "$10",
       "badgeSub": "OFF",
-      "title": "15% Off Catering Order (Minimum Order: $150) at Applebee's Grill & Bar",
+      "title": "$10 Off – Save On Applebee's Favorites With $40 Minimum For Members",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "applebees-8406061",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Items on Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -252,31 +194,31 @@
       "badgeSub": "OFF",
       "title": "10% Off Any Order of $50+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "applebees-8815239",
+      "id": "applebees-8406058",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Any Order of $50+",
+      "title": "Get Up To 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "applebees-8815232",
+      "id": "applebees-8406051",
       "type": "deal",
       "badge": "BOGO",
       "badgeSub": "DEAL",
       "title": "Buy 1 Get 1 Free Entree",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -294,13 +236,97 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "applebees-8815239",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Any Order of $50+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "applebees-8895384",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Claim Free Gift on All Clearance Items — Use VPN at Applebee's",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "applebees-8895381",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Claim a Free Gift Storewide at Applebee's Grill & Bar",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "applebees-8895380",
+      "type": "deal",
+      "badge": "GIFT",
+      "badgeSub": "CARD",
+      "title": "20% Off – Buy Gift Cards $50+ Now at Applebee's Grill & Bar",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "applebees-8895379",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Enjoy a Free Gift When You Sign Up and Order at Applebee's Grill & Bar",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "applebees-8406067",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Today Only! 10% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 22,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "applebees-8776146",
       "type": "deal",
       "badge": "50%",
       "badgeSub": "OFF",
       "title": "50% Off Second Handcrafted Burger",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "applebees-8776145",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Catering Order (Minimum Order: $150) at Applebee's Grill & Bar",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -312,9 +338,9 @@
       "badgeSub": "OFF",
       "title": "Get Free Boneless Wings Purchase Of $40+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 5,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -324,9 +350,21 @@
       "badgeSub": "OFFER",
       "title": "Get 20 Free Boneless Wings On Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "applebees-8406061",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Free Items on Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -336,21 +374,9 @@
       "badgeSub": "OFFER",
       "title": "Get 2 Free Kids Meals Per 1 Adult Entree",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "applebees-8406058",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get Up To 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 6,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -360,7 +386,7 @@
       "badgeSub": "OFF",
       "title": "Applebee's Promo Code: Save up to 5% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -372,9 +398,9 @@
       "badgeSub": "OFF",
       "title": "24% Off Your Delivery Order with Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 5,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -384,9 +410,9 @@
       "badgeSub": "OFFER",
       "title": "Get Free Dessert For Your Birthday With Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 5,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -396,9 +422,9 @@
       "badgeSub": "GIFT",
       "title": "Applebee's Coupon: Free Gift on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -408,33 +434,9 @@
       "badgeSub": "DEAL",
       "title": "Applebee's Buy 1 Get 1 Promo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "applebees-8406051",
-      "type": "deal",
-      "badge": "BOGO",
-      "badgeSub": "DEAL",
-      "title": "Buy 1 Get 1 Free Entree",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "applebees-8815238",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get Up To 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 11,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 9,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 8,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 19,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 10,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 6,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +532,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 10,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "applebees-8815238",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Get Up To 10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,19 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "applebees-8635712",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off $40+ Orders for Instant Savings",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 16,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +568,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 13,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Applebee's.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 11,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

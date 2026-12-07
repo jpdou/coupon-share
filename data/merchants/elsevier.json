@@ -1,7 +1,7 @@
 {
   "slug": "elsevier",
   "name": "Elsevier Publishing",
-  "category": "Elsevier Publishing",
+  "category": "Other",
   "tagline": "Will the BLUETTI Apex 200 run your fridge?",
   "rating": 4.5,
   "reviews": 469,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "EP",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/elsevier.png",
+    "alt": "Elsevier Publishing logo"
   },
   "offers": [
     {

@@ -1,7 +1,7 @@
 {
   "slug": "autozone",
   "name": "AutoZone",
-  "category": "Car & Automotive",
+  "category": "Car Parts",
   "tagline": "AutoZone makes car maintenance affordable with their smart rewards program that puts $20 back in your pocket after every five purchases of $20 or more.",
   "rating": 4.4,
   "reviews": 452,
@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "A",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/autozone.webp",
+    "alt": "AutoZone logo"
   },
   "offers": [
-    {
-      "id": "autozone-8559502",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Autozone Special Offer: 20% Off Your Cart",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 105,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "autozone-8516714",
       "type": "deal",
@@ -38,7 +27,20 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 101,
+      "uses": 127,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "autozone-8559502",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Autozone Special Offer: 20% Off Your Cart",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 93,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 69,
+      "uses": 85,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 36,
+      "uses": 43,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,21 +74,9 @@
       "badgeSub": "OFF",
       "title": "Up To $80 Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 18,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "autozone-8635733",
-      "type": "deal",
-      "badge": "$7",
-      "badgeSub": "OFF",
-      "title": "$7 Off $30+ - Shop Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 18,
+      "uses": 17,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +86,21 @@
       "badgeSub": "OFF",
       "title": "Autozone Code: 20% Off Your Shopping Cart",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 17,
+      "uses": 14,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "autozone-8895464",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off - Save on Auto Parts at AutoZone (Min Order $100)",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -110,31 +112,79 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 12,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "autozone-8697958",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off Your Autozone Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "autozone-8895464",
+      "id": "autozone-8895466",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Storewide (Minimum Order: $100) at AutoZone",
+      "title": "20% Off - Shop AutoZone Storewide Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "autozone-8895468",
+      "type": "deal",
+      "badge": "$80",
+      "badgeSub": "OFF",
+      "title": "Up To $80 Off on Orders Meeting Minimum Spend",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "autozone-8895467",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off All Items Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "autozone-8635733",
+      "type": "deal",
+      "badge": "$7",
+      "badgeSub": "OFF",
+      "title": "$7 Off $30+ - Shop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "autozone-8559503",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Up to 15% Off Your Purchase with Autozone Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "autozone-7992762",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Eligible Orders at AutoZone for Members (Minimum Order: $100) — Requires US VPN",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +194,105 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "autozone-8895469",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Up To 20% Off — Save Instantly When You Hit The Minimum Spend",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "autozone-8895461",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Eligible Orders of $100 or More at AutoZone",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "autozone-8895456",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Storewide – Save On Auto Parts At AutoZone (Min Order $100)",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "autozone-7992761",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Take 10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "autozone-8895450",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off — Your Autozone Cart",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "autozone-8406470",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Get 20% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "autozone-8895451",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Save on Auto Parts Over $100 for AutoZone Members (US VPN Required)",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "autozone-8774336",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off $75+ Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -158,161 +304,17 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "autozone-8895469",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Up To 20% Off With Minimum Spend",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "autozone-8895468",
-      "type": "deal",
-      "badge": "$80",
-      "badgeSub": "OFF",
-      "title": "Up To $80 Off With Minimum Spend",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "autozone-8774336",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off $75+ Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "autozone-8895467",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "autozone-8895454",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Elegible Orders at AutoZone",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "autozone-8406464",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take 20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "autozone-8895466",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Storewide at AutoZone",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
-      "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "autozone-8895452",
+      "id": "autozone-8697958",
       "type": "deal",
-      "badge": "20%",
+      "badge": "$10",
       "badgeSub": "OFF",
-      "title": "Requires US VPNrn20% Off Select Items (Minimum Order: $35) MEMBERS ONLY at AutoZone",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "autozone-8895450",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Cart at Autozone",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "autozone-7992763",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get 10% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "autozone-8841432",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take 20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "autozone-8697957",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Autozone Discount on $100+ Orders",
+      "title": "$10 Off Your Autozone Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-26",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "autozone-8559503",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Up to 15% Off Your Purchase with Autozone Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2026-12-15",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -336,9 +338,9 @@
       "badgeSub": "OFF",
       "title": "Up To 10% Off Select POWERSTOP Brake Kits",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -346,9 +348,9 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Select Items at AutoZone",
+      "title": "20% Off - Shop Select AutoZone Items Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -358,9 +360,9 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Select Items at AutoZone",
+      "title": "20% Off - Save on Auto Repairs With Select AutoZone Parts",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -370,21 +372,9 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Valid for Online Ship to Home Orders Excluding Same Day Delivery (minimum Order $100) at ...",
+      "title": "20% Off – Save on Online Home Delivery with $100 Minimum, Excludes Same-Day",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "autozone-8895461",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Elegible Orders (minimum Order $100) at AutoZone",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -394,9 +384,9 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Select Items (Minimum Order: $100) at AutoZone",
+      "title": "20% Off – Save on Essential Auto Parts at AutoZone (Min. $100)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -406,9 +396,9 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Next Day Delivery at AutoZone",
+      "title": "20% Off – Save on Fast Next Day Delivery from AutoZone",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -418,9 +408,9 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Next Day Delivery (minimum Order $100) at AutoZone",
+      "title": "20% Off - Next Day Delivery - Save on Fast Shipping When You Spend $100+ at AutoZone",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -430,23 +420,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Select Items (minimum Order $100) at AutoZone",
+      "title": "20% Off Select Auto Parts At AutoZone - Save On Repairs (Min Order $100)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "autozone-8895456",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Storewide (minimum Order $100) at AutoZone",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -454,11 +432,23 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Storewide (Minimum Order: $100) at AutoZone",
+      "title": "20% Off - Save on Auto Parts at AutoZone (Min Order $100)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "autozone-8895454",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off - Save on Eligible AutoZone Parts and Maintenance",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -466,23 +456,23 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Elegible Orders (minimum Order $35) at AutoZone",
+      "title": "20% Off – Shop AutoZone Eligible Orders over $35 Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "autozone-7992762",
+      "id": "autozone-8895452",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Eligible Orders at AutoZone for Members (Minimum Order: $100) — Requires US VPN",
+      "title": "20% Off – Shop Select Items Now (Min Order $35) Members Only at AutoZone (Requires US VPN)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -492,33 +482,33 @@
       "badgeSub": "SHIPPING",
       "title": "20% Off + Free Shipping with Autozone Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "autozone-7992761",
+      "id": "autozone-7992763",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Take 10% Off Your Order",
+      "title": "Get 10% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "autozone-8406470",
+      "id": "autozone-8406464",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Get 20% Off Your Purchase",
+      "title": "Take 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -528,21 +518,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "autozone-8895451",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Requires US VPNrn20% Off Elegible Orders (Minimum Order: $100) Members Only at AutoZone",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 5,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,7 +556,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 11,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "autozone-8841432",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Take 20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -590,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -602,7 +592,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 8,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -626,7 +616,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 7,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -638,7 +628,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 22,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -654,6 +644,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "autozone-8697957",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Autozone Discount on $100+ Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "autozone-8645434",
       "type": "deal",
       "badge": "20%",
@@ -662,7 +664,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 8,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -674,7 +676,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -698,7 +700,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -710,7 +712,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -722,7 +724,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -734,7 +736,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AutoZone.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

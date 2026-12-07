@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "FC",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/foot-locker-canada.webp",
+    "alt": "Footlocker Canada logo"
   },
   "offers": [
     {
@@ -21,13 +23,25 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Take 20% off Your order",
+      "title": "20% Off – Discount on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Footlocker Canada.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "foot-locker-canada-8883256",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "$25 Off Foot Locker In-App Orders Over $125",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Footlocker Canada.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "foot-locker-canada-8412716",
@@ -38,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Footlocker Canada.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,21 +62,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Footlocker Canada.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "foot-locker-canada-8883256",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "Foot Locker Coupon: $25 Off Your In-App Orders Over $125",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Footlocker Canada.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +74,9 @@
       "badgeSub": "OFF",
       "title": "Save 25% on $150+ Orders at Foot Locker",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Footlocker Canada.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,9 +86,9 @@
       "badgeSub": "OFF",
       "title": "Save 20% at Foot Locker With No Minimum Spend",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Footlocker Canada.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -110,7 +112,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Footlocker Canada.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -146,7 +148,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Footlocker Canada.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -198,6 +200,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "foot-locker-canada-8754038",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Save on Foot Locker Sneakers and Streetwear",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Footlocker Canada.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "foot-locker-canada-8754035",
       "type": "deal",
       "badge": "25%",
@@ -227,18 +241,6 @@
       "badge": "25%",
       "badgeSub": "OFF",
       "title": "25% Off – Shop Now and Save",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Footlocker Canada.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "foot-locker-canada-8754038",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Save on Foot Locker Sneakers and Streetwear",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Footlocker Canada.",
       "expires": "2026-12-21",
       "verified": false,

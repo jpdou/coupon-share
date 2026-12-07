@@ -1,7 +1,7 @@
 {
   "slug": "cash-app-taxes",
   "name": "Cash App Taxes",
-  "category": "Financial",
+  "category": "Taxes",
   "tagline": "Cash App Taxes offers 100% free tax filing, covering federal and state returns with no hidden fees, so the money you'd usually hand to filing software stays in your pocket.",
   "rating": 4.4,
   "reviews": 451,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "CA",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/cash-app-taxes.webp",
+    "alt": "Cash App Taxes logo"
   },
   "offers": [
     {

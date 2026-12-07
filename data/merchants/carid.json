@@ -1,7 +1,7 @@
 {
   "slug": "carid",
   "name": "CARiD",
-  "category": "Car & Automotive",
+  "category": "Car Parts",
   "tagline": "CARiD makes upgrading your ride surprisingly affordable with their Ready-to-Install Wheel & Tire Combos that come mounted and balanced — saving you installation costs while ensuring perfect fitment.",
   "rating": 4.4,
   "reviews": 501,
@@ -13,15 +13,17 @@
   "returns": "30-day returns",
   "logo": {
     "text": "C",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/carid.webp",
+    "alt": "CARiD logo"
   },
   "offers": [
     {
-      "id": "carid-8900082",
+      "id": "carid-8900081",
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "5% Off – Enhance Style and Handling with Pure Rear Spoilers at CARiD",
+      "title": "5% Off – Protect Vehicle Interior with Husky Liners from CARiD",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CARiD.",
       "expires": "2027-01-02",
       "verified": false,
@@ -30,11 +32,11 @@
       "featured": true
     },
     {
-      "id": "carid-8900081",
+      "id": "carid-8900082",
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "5% Off – Protect Vehicle Interior with Husky Liners from CARiD",
+      "title": "5% Off – Enhance Style and Handling with Pure Rear Spoilers at CARiD",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CARiD.",
       "expires": "2027-01-02",
       "verified": false,
@@ -60,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "5% Off Pure Rear Spoilers at CARiD",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CARiD.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "5% Off Husky Liners at CARiD",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CARiD.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,7 +86,7 @@
       "badgeSub": "OFF",
       "title": "5% Off – Improve Performance with Ap Exhaust Products from CARiD",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CARiD.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -98,7 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CARiD.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -110,7 +112,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CARiD.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

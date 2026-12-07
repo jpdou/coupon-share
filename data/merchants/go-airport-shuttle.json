@@ -1,7 +1,7 @@
 {
   "slug": "go-airport-shuttle",
   "name": "GO Airport Shuttle",
-  "category": "Travel",
+  "category": "Transportation",
   "tagline": "GO Airport Shuttle makes getting to the airport stress-free and budget-friendly with their no-surge pricing guarantee.",
   "rating": 4.5,
   "reviews": 471,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "GA",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/go-airport-shuttle.webp",
+    "alt": "GO Airport Shuttle logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GO Airport Shuttle.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 3,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GO Airport Shuttle.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GO Airport Shuttle.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GO Airport Shuttle.",
       "expires": "2036-01-01",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "Advanced reservations recommended for most airports,In addition to the United States, GO's international network includes affiliates in Canada, Mexico, the Dominican Republic, Ecuador,England, France, The Czech Republic and Australia.. Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for GO Airport Shuttle.",
       "expires": "2100-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available while stocks last. All brands reserve the right to remove any offer without giving vouchercloud and its selected partners prior notice."
     }
   ]

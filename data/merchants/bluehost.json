@@ -1,7 +1,7 @@
 {
   "slug": "bluehost",
   "name": "BlueHost",
-  "category": "BlueHost",
+  "category": "Other",
   "tagline": "Those who fancy setting up their personal web page need look no further than Bluehost, experts on domain building and online hosting.",
   "rating": 4.5,
   "reviews": 414,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "B",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/bluehost.webp",
+    "alt": "BlueHost logo"
   },
   "offers": [
     {

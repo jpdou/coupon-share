@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "HH",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/hilton.webp",
+    "alt": "Hilton Hotels logo"
   },
   "offers": [
     {
@@ -21,11 +23,11 @@
       "type": "deal",
       "badge": "50%",
       "badgeSub": "OFF",
-      "title": "Get 50% Discount Using This Promo Code",
+      "title": "50% Off with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hilton Hotels.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 45,
+      "uses": 84,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -34,11 +36,11 @@
       "type": "deal",
       "badge": "43%",
       "badgeSub": "OFF",
-      "title": "43% Discount Using Promo Code",
+      "title": "43% Off When You Apply a Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hilton Hotels.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 18,
+      "uses": 21,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -46,71 +48,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Hilton Hotels & Resorts Coupon Code: Receive 10% Off Your Order",
+      "title": "10% Off – Book Hilton Hotels & Resorts Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hilton Hotels.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 14,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hilton-8897081",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Take 40% Off Any Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hilton Hotels.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hilton-8477331",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Take 40% Off Any Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hilton Hotels.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hilton-8477329",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Get 50% Discount Using This Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hilton Hotels.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hilton-8897084",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Hilton Irvine Stays at Hilton",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hilton Hotels.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hilton-8477338",
-      "type": "deal",
-      "badge": "43%",
-      "badgeSub": "OFF",
-      "title": "43% Discount Using Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hilton Hotels.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 56,
+      "uses": 17,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +62,45 @@
       "badgeSub": "OFF",
       "title": "Hilton Hotels & Resorts Coupon Code: Receive 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hilton Hotels.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 15,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hilton-8477329",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Get 50% Discount Using This Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hilton Hotels.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hilton-8477338",
+      "type": "deal",
+      "badge": "43%",
+      "badgeSub": "OFF",
+      "title": "43% Discount Using Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hilton Hotels.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hilton-8477331",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "Take 40% Off Any Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hilton Hotels.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +110,33 @@
       "badgeSub": "OFF",
       "title": "Get 10% Savings Using Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hilton Hotels.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hilton-8897081",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40% Off - Shop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hilton Hotels.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hilton-8897084",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Book Hilton Irvine Stays Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hilton Hotels.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -142,7 +144,7 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Get 10% Savings Using Promo Code",
+      "title": "10% Off – Save Instantly on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hilton Hotels.",
       "expires": "2027-01-02",
       "verified": false,
@@ -158,7 +160,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hilton Hotels.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 58,
+      "uses": 57,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

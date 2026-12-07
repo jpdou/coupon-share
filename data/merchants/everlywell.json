@@ -1,7 +1,7 @@
 {
   "slug": "everlywell",
   "name": "Everlywell",
-  "category": "Beauty",
+  "category": "Pharmacy",
   "tagline": "Everlywell revolutionizes personal health with convenient, at-home lab testing kits.",
   "rating": 4.5,
   "reviews": 147,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "E",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/everlywell.webp",
+    "alt": "Everlywell logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
       "expires": "2028-01-01",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
       "featured": true
     },
@@ -36,31 +38,31 @@
       "badgeSub": "OFF",
       "title": "45% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "everlywell-8774826",
+      "id": "everlywell-8896545",
       "type": "deal",
-      "badge": "30%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "30% Off Sitewide",
+      "title": "15% Off – Save on Select Items and Upgrade Your Essentials",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "everlywell-8774822",
+      "id": "everlywell-8896546",
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Up To 25% Off With Minimum Spend",
+      "title": "Up to 25% Off – Shop Today, Save Big",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,9 +74,9 @@
       "badgeSub": "SHIPPING",
       "title": "25% Off Sitewide + Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,151 +86,7 @@
       "badgeSub": "OFF",
       "title": "Spring Flash Sale! 25% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everlywell-8774824",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everlywell-8774823",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Limited Time Offer! 20% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everlywell-8412049",
-      "type": "deal",
-      "badge": "$100",
-      "badgeSub": "OFF",
-      "title": "Get $100 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everlywell-8774820",
-      "type": "deal",
-      "badge": "$100",
-      "badgeSub": "OFF",
-      "title": "$100 Off 1st-Year EverlyWell 360 Membership",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everlywell-8774819",
-      "type": "deal",
-      "badge": "$300",
-      "badgeSub": "OFF",
-      "title": "$300 Off Galleri Multi-Cancer Detection Test",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everlywell-8774818",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "It's Colon Cancer Awareness Month! 20% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everlywell-8774817",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "Up To 35% Off With Your Minimum Spend",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everlywell-8774816",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Black Friday! 30% Off 500+ Lab Tests",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everlywell-8377356",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Select Items (Members Only) at Everlywell",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everlywell-8074139",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Select Items (Members Only) at Everlywell",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everlywell-8412047",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off Metabolism Test with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everlywell-8412046",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "EverlyWell Coupon Code: Take 15% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -240,9 +98,189 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Everlywell",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everlywell-8896544",
+      "type": "deal",
+      "badge": "$250",
+      "badgeSub": "OFF",
+      "title": "$250 Off – Early Detection Peace of Mind with Galleri Multi-Cancer Test at Everlywell",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everlywell-8774826",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 12,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everlywell-8774824",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everlywell-8774823",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Limited Time Offer! 20% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everlywell-8774822",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Up To 25% Off With Minimum Spend",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everlywell-8412049",
+      "type": "deal",
+      "badge": "$100",
+      "badgeSub": "OFF",
+      "title": "Get $100 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everlywell-8774820",
+      "type": "deal",
+      "badge": "$100",
+      "badgeSub": "OFF",
+      "title": "$100 Off 1st-Year EverlyWell 360 Membership",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everlywell-8774819",
+      "type": "deal",
+      "badge": "$300",
+      "badgeSub": "OFF",
+      "title": "$300 Off Galleri Multi-Cancer Detection Test",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everlywell-8774818",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "It's Colon Cancer Awareness Month! 20% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everlywell-8774817",
+      "type": "deal",
+      "badge": "35%",
+      "badgeSub": "OFF",
+      "title": "Up To 35% Off With Your Minimum Spend",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everlywell-8774816",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Black Friday! 30% Off 500+ Lab Tests",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everlywell-8377356",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Select Items (Members Only) at Everlywell",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everlywell-8074139",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Select Items (Members Only) at Everlywell",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everlywell-8412047",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Get 20% Off Metabolism Test with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everlywell-8412046",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "EverlyWell Coupon Code: Take 15% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -252,7 +290,7 @@
       "badgeSub": "OFF",
       "title": "EverlyWell Coupon: 25% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -264,9 +302,9 @@
       "badgeSub": "OFF",
       "title": "Take $100 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -276,9 +314,9 @@
       "badgeSub": "OFF",
       "title": "$250 Off Galleri Multi-Cancer Early Detection Test at Everlywell",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -288,43 +326,7 @@
       "badgeSub": "OFF",
       "title": "Score 20% Extra Savings On Your Buy",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everlywell-8896546",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Up to 25% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everlywell-8896545",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Get 15% Off Select Items with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everlywell-8896544",
-      "type": "deal",
-      "badge": "$250",
-      "badgeSub": "OFF",
-      "title": "$250 Off Galleri Multi-Cancer Early Detection Test at Everlywell",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -338,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everlywell.",
       "expires": "2027-01-01",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

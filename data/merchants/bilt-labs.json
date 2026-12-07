@@ -1,7 +1,7 @@
 {
   "slug": "bilt-labs",
   "name": "Bilt Labs",
-  "category": "Fashion",
+  "category": "Sneakers",
   "tagline": "Bilt Labs is shaking up the custom orthotic game with their direct-from-lab model that delivers medical-grade, podiatrist-approved insoles at half what you'd pay traditionally.",
   "rating": 4.5,
   "reviews": 382,
@@ -13,7 +13,9 @@
   "returns": "Free returns",
   "logo": {
     "text": "BL",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/bilt-labs.webp",
+    "alt": "Bilt Labs logo"
   },
   "offers": [
     {

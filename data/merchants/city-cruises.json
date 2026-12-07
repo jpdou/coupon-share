@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "CC",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/city-cruises.jpg",
+    "alt": "City Cruises logo"
   },
   "offers": [
     {
@@ -25,9 +27,21 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for City Cruises.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "city-cruises-8519088",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off City Cruises Live Events — Save on Unforgettable Waterfront Views at City Experiences",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for City Cruises.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "city-cruises-8845329",
@@ -36,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Select Items at Deer Women",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for City Cruises.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for City Cruises.",
       "expires": "2026-12-25",
       "verified": false,
-      "uses": 3,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,19 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for City Cruises.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "city-cruises-8519088",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off City Cruises Live Events — Save on Unforgettable Waterfront Views at City Experiences",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for City Cruises.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 6,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

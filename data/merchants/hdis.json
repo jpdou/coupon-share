@@ -13,9 +13,24 @@
   "returns": "60-day returns",
   "logo": {
     "text": "H",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/hdis.jpg",
+    "alt": "HDIS.com logo"
   },
   "offers": [
+    {
+      "id": "hdis-8897019",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "$15 Off - Shop HDIS Storewide Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "hdis-7352964",
       "type": "deal",
@@ -23,34 +38,9 @@
       "badgeSub": "OFF",
       "title": "$4 Off (Storewide) at HDIS",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "hdis-8819892",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "$15 Off (Storewide) (Minimum Order: $80) at HDIS",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hdis-8897022",
-      "type": "deal",
-      "badge": "$7",
-      "badgeSub": "OFF",
-      "title": "$7 Off (Storewide) (Minimum Order: $60) at HDIS",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,45 +50,9 @@
       "badgeSub": "OFF",
       "title": "$3 Off Storewide at HDIS",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hdis-8897020",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "$15 Off (Storewide) (Minimum Order: $100) at HDIS",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hdis-8897019",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "$15 Off Storewide at HDIS",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hdis-8414768",
-      "type": "deal",
-      "badge": "7%",
-      "badgeSub": "OFF",
-      "title": "7% Off Your Order w/ Coupon Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,7 +62,67 @@
       "badgeSub": "OFF",
       "title": "HDIS Coupon: $12 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hdis-8414765",
+      "type": "deal",
+      "badge": "$7",
+      "badgeSub": "OFF",
+      "title": "Get $7 Off Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hdis-8819892",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "$15 Off (Storewide) (Minimum Order: $80) at HDIS",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hdis-8897022",
+      "type": "deal",
+      "badge": "$7",
+      "badgeSub": "OFF",
+      "title": "$7 Off – Instant Savings on HDIS Orders $60+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hdis-8897020",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "$15 Off – Shop Storewide on $100+ Orders at HDIS Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hdis-8414768",
+      "type": "deal",
+      "badge": "7%",
+      "badgeSub": "OFF",
+      "title": "7% Off Your Order w/ Coupon Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,19 +134,7 @@
       "badgeSub": "OFF",
       "title": "HDIS Discount Code: $3 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hdis-8414765",
-      "type": "deal",
-      "badge": "$7",
-      "badgeSub": "OFF",
-      "title": "Get $7 Off Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "Up to 10% Off Your Purchase at HDIS",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "Get $5 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "HDIS Coupon: $15 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "HDIS Discount Code: $10 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "HDIS Coupon: $11 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,9 +206,33 @@
       "badgeSub": "OFF",
       "title": "Take $3 Off at HDIS with This Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hdis-8897021",
+      "type": "deal",
+      "badge": "$3",
+      "badgeSub": "OFF",
+      "title": "$3 Off - Instant Savings on Every HDIS Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hdis-8897023",
+      "type": "deal",
+      "badge": "$4",
+      "badgeSub": "OFF",
+      "title": "$4 Off - Instant Savings on Every HDIS Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,7 +242,7 @@
       "badgeSub": "OFF",
       "title": "Score $9 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,21 +254,9 @@
       "badgeSub": "OFF",
       "title": "HDIS Promo Code: Get $12 Off Orders $90+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hdis-8897023",
-      "type": "deal",
-      "badge": "$4",
-      "badgeSub": "OFF",
-      "title": "$4 Off (Storewide) at HDIS",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -291,18 +305,6 @@
       "expires": "2027-01-02",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hdis-8897021",
-      "type": "deal",
-      "badge": "$3",
-      "badgeSub": "OFF",
-      "title": "$3 Off Storewide at HDIS",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HDIS.com.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

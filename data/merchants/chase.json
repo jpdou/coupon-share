@@ -1,7 +1,7 @@
 {
   "slug": "chase",
   "name": "Chase",
-  "category": "Financial",
+  "category": "Banking",
   "tagline": "Chase hands new customers a $400 bonus when you open a Chase Total Checking® account and set up direct deposits.",
   "rating": 4.5,
   "reviews": 469,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "C",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/chase.webp",
+    "alt": "Chase logo"
   },
   "offers": [
     {
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chase.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

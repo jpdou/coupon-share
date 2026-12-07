@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "C",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/chipotle.jpg",
+    "alt": "Chipotle logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 829,
+      "uses": 743,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 590,
+      "uses": 614,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 359,
+      "uses": 369,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 198,
+      "uses": 214,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 116,
+      "uses": 106,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,19 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 82,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chipotle-8816958",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 62,
+      "uses": 68,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -110,19 +100,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 44,
+      "uses": 65,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "chipotle-8613664",
+      "id": "chipotle-8816958",
       "type": "deal",
-      "badge": "25%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Score 25% Off Your Order w/ Coupon",
+      "title": "Take 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2026-12-19",
+      "expires": "2026-12-27",
       "verified": false,
-      "uses": 36,
+      "uses": 55,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,7 +124,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 35,
+      "uses": 37,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chipotle-8613664",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Score 25% Off Your Order w/ Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 30,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -146,7 +148,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 21,
+      "uses": 24,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -162,15 +164,39 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "chipotle-8635919",
+      "id": "chipotle-8816954",
       "type": "deal",
-      "badge": "50%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Save Up to 50% on Chipotle Meals and Stretch Your Budget",
+      "title": "Up to 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2026-12-19",
+      "expires": "2026-12-27",
       "verified": false,
-      "uses": 15,
+      "uses": 17,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chipotle-8896044",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 Off – Shop Orders $15+ Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 13,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chipotle-8896043",
+      "type": "deal",
+      "badge": "35%",
+      "badgeSub": "OFF",
+      "title": "35% Off - Order Now and Save",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,93 +206,9 @@
       "badgeSub": "OFF",
       "title": "Take 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chipotle-8774578",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Queso Blanco at Chipotle",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chipotle-8816954",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Up to 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chipotle-8896044",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "$5 Off Orders $15+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chipotle-8409265",
-      "type": "deal",
-      "badge": "24%",
-      "badgeSub": "OFF",
-      "title": "24% Off on All Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chipotle-8896043",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "35% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chipotle-8409261",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Up to 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chipotle-8559911",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift When You Spend $10",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -274,11 +216,11 @@
       "type": "deal",
       "badge": "$0",
       "badgeSub": "OFF",
-      "title": "$0 Delivery Fee on Chipotle Orders with Promo Code",
+      "title": "$0 Delivery Fee – Order Chipotle With a Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,19 +232,79 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-27",
       "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chipotle-8774578",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Free Queso Blanco at Chipotle",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chipotle-8635919",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Save Up to 50% on Chipotle Meals and Stretch Your Budget",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chipotle-8896046",
+      "type": "deal",
+      "badge": "$0",
+      "badgeSub": "OFF",
+      "title": "$0.01 Off - Claim Your Order Discount Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
+      "expires": "2027-01-06",
+      "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "chipotle-8645838",
+      "id": "chipotle-8896042",
       "type": "deal",
-      "badge": "20%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "20% Off Sitewide",
+      "title": "10% Off – Delicious Food",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2026-12-22",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chipotle-8409262",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Receive Free Gift on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chipotle-8409261",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Up to 15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -318,11 +320,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "chipotle-8645833",
+      "id": "chipotle-8645838",
       "type": "deal",
-      "badge": "50%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "50% Off When You Order Via DoorDash",
+      "title": "20% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-22",
       "verified": false,
@@ -338,65 +340,29 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "chipotle-8559903",
+      "id": "chipotle-8409265",
       "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "On Sale! w/ Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chipotle-8896046",
-      "type": "deal",
-      "badge": "$0",
+      "badge": "24%",
       "badgeSub": "OFF",
-      "title": "$0.01 Off Your Order",
+      "title": "24% Off on All Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "chipotle-8896042",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Savings on Delicious Food",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chipotle-8409264",
+      "id": "chipotle-8896041",
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "GIFT",
-      "title": "Free Gift on Your Order",
+      "title": "Free Gift with Order Pickup",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chipotle-8409257",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping On Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -408,7 +374,7 @@
       "badgeSub": "OFFER",
       "title": "Get Free Chips & Guac With Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -420,7 +386,19 @@
       "badgeSub": "OFFER",
       "title": "Chipotle Coupon Code: Get Free Side or Topping of Guac on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chipotle-8816951",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Chipotle Coupon Code: Get Free Side or Topping of Guac on Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
+      "expires": "2026-12-27",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -438,11 +416,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "chipotle-8645837",
+      "id": "chipotle-8645828",
       "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "Free Quesadilla On $20+ Online Orders",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Free Guacamole With Sitewide Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-22",
       "verified": false,
@@ -450,39 +428,39 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "chipotle-8645832",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Free Delivery On Minimum Spend Of $10",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chipotle-8409262",
+      "id": "chipotle-8559911",
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "GIFT",
-      "title": "Receive Free Gift on Your Order",
+      "title": "Free Gift When You Spend $10",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chipotle-8409264",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Free Gift on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chipotle-8409257",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping On Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chipotle-8896041",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Take Free Gift pick Up On Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -492,9 +470,9 @@
       "badgeSub": "OFF",
       "title": "Save 20% Off Electrolytes",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,19 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chipotle-8816951",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Chipotle Coupon Code: Get Free Side or Topping of Guac on Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 8,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +520,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chipotle-8645837",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "Free Quesadilla On $20+ Online Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,19 +556,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "chipotle-8645828",
+      "id": "chipotle-8645833",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Guacamole With Sitewide Purchase",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off When You Order Via DoorDash",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 3,
+      "uses": 29,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chipotle-8645832",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "Free Delivery On Minimum Spend Of $10",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -627,6 +617,18 @@
       "expires": "2026-12-15",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chipotle-8559903",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "On Sale! w/ Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chipotle.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

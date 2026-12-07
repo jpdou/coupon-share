@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "FR",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/fox-rent-a-car.webp",
+    "alt": "Fox Rent A Car logo"
   },
   "offers": [
-    {
-      "id": "fox-rent-a-car-8726569",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "Up To 45% Off — Extra 20% Off Rental, Book Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 16,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "fox-rent-a-car-8560397",
       "type": "deal",
@@ -38,31 +27,20 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 12,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
-      "id": "fox-rent-a-car-8853523",
+      "id": "fox-rent-a-car-8726569",
       "type": "deal",
-      "badge": "20%",
+      "badge": "45%",
       "badgeSub": "OFF",
-      "title": "Save Extra 20% on Car Rentals This Cyber Monday with Fox",
+      "title": "Up To 45% Off — Extra 20% Off Rental, Book Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-07",
+      "expires": "2026-12-29",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8883264",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Fox Rent A Car Coupon Code: Take 15% Off Rental",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 3,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +50,69 @@
       "badgeSub": "OFF",
       "title": "10% Off Book Your Rental Car (click on Activate Code) at Fox Rent A Car",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8883264",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Save on Your Next Fox Rent A Car Rental",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8412800",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Fox Rent A Car Coupon: Get Up to 25% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8412807",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Get 10% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8412806",
+      "type": "deal",
+      "badge": "12%",
+      "badgeSub": "OFF",
+      "title": "Get Extra 12% Off US Core Class Car Rentals",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8412805",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Take 10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -82,11 +120,11 @@
       "type": "deal",
       "badge": "11%",
       "badgeSub": "OFF",
-      "title": "Fox Rent A Car Promo Code: 11% Off",
+      "title": "11% Off Fox Rent A Car Rentals",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +134,21 @@
       "badgeSub": "OFF",
       "title": "Fox Rent A Car Coupon Code: 10% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8412799",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off on All Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -106,11 +156,23 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Fox Rent A Car Coupon: 20% Off Your Purchase",
+      "title": "20% Off Your Fox Rent A Car Booking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8412796",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Up to 20% on September Compact SUV Rentals at Fox Rent A Car",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -118,11 +180,35 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Take 25% Off Your Purchase",
+      "title": "25% Off – Shop Now and Save on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8412795",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Save 10% on Select Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8412792",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Get 10% Off Summer Car Rental",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,7 +220,199 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-28",
       "verified": false,
+      "uses": 9,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8818805",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Fox Rent A Car Coupon Code: 10% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8818804",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Fox Rent A Car Coupon: Get Up to 25% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8818807",
+      "type": "deal",
+      "badge": "12%",
+      "badgeSub": "OFF",
+      "title": "Get Extra 12% Off US Core Class Car Rentals",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8818806",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Take 10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2026-12-27",
+      "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8818801",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Save 10% on Select Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8818800",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Get 10% Off Summer Car Rental",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8818803",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off on All Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8818802",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Up to 20% on September Compact SUV Rentals at Fox Rent A Car",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8818808",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Get 10% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8726571",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Order at Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8726570",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "Up to 40% Off – Book Miami in May Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8726568",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Book Rentals Now and Save",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8726567",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Shop Now, Save Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8726566",
+      "type": "deal",
+      "badge": "29%",
+      "badgeSub": "OFF",
+      "title": "Up to 29% Off – Cut Trip Costs with Easy Car Rentals",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8726565",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Booking Discount",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fox-rent-a-car-8726564",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Claim Now for Active and Veteran Military Members and Their Families",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -150,294 +428,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "fox-rent-a-car-8412807",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get 10% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8412806",
-      "type": "deal",
-      "badge": "12%",
-      "badgeSub": "OFF",
-      "title": "Get Extra 12% Off US Core Class Car Rentals",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8412805",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8412800",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Fox Rent A Car Coupon: Get Up to 25% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8412799",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off on All Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8412796",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Up to 20% on September Compact SUV Rentals at Fox Rent A Car",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8412795",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Save 10% on Select Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8412792",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get 10% Off Summer Car Rental",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8818805",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Fox Rent A Car Coupon Code: 10% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8818804",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Fox Rent A Car Coupon: Get Up to 25% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8818807",
-      "type": "deal",
-      "badge": "12%",
-      "badgeSub": "OFF",
-      "title": "Get Extra 12% Off US Core Class Car Rentals",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8818806",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8818801",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Save 10% on Select Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8818800",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get 10% Off Summer Car Rental",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8818803",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off on All Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8818802",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Up to 20% on September Compact SUV Rentals at Fox Rent A Car",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8818808",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get 10% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8726571",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Order at Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8726570",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Up to 40% Off – Book Miami in May Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8726568",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Book Rentals Now and Save",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8726567",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Shop Now, Save Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8726566",
-      "type": "deal",
-      "badge": "29%",
-      "badgeSub": "OFF",
-      "title": "Up to 29% Off – Cut Trip Costs with Easy Car Rentals",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8726565",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Booking Discount",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fox-rent-a-car-8726564",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Claim Now for Active and Veteran Military Members and Their Families",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "fox-rent-a-car-8726562",
       "type": "deal",
       "badge": "10%",
@@ -446,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,7 +568,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -590,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -602,7 +592,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -614,7 +604,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -626,7 +616,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -638,7 +628,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2031-02-20",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -650,7 +640,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fox Rent A Car.",
       "expires": "2028-09-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

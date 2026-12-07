@@ -13,7 +13,9 @@
   "returns": "Free returns",
   "logo": {
     "text": "BR",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/boutique-rugs.jpg",
+    "alt": "Boutique Rugs logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Any Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Boutique Rugs.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Boutique Rugs.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +50,45 @@
       "badgeSub": "OFF",
       "title": "10% Off – All Items Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Boutique Rugs.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "boutique-rugs-8915694",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop Every Rug in the Christmas Sale Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Boutique Rugs.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "boutique-rugs-8885199",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Sitewide on Everything You Need",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Boutique Rugs.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "boutique-rugs-8885200",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "50% Off Sitewide, Plus Free Shipping on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Boutique Rugs.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -66,42 +104,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "boutique-rugs-8885200",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "50% Off Sitewide + Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Boutique Rugs.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "boutique-rugs-8885199",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Boutique Rugs.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "boutique-rugs-8853912",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Discover Thousands of Rugs With Up to 50% Off During Cyber Monday",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Boutique Rugs.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "boutique-rugs-8648748",
       "type": "deal",
       "badge": "FREE",
@@ -110,7 +112,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Boutique Rugs.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -122,7 +124,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Boutique Rugs.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "I",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/icanvas.gif",
+    "alt": "iCanvas logo"
   },
   "offers": [
     {
@@ -23,23 +25,11 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at iCanvas",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for iCanvas.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "icanvas-8380716",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Select Items at iCanvas",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for iCanvas.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "icanvas-8776286",
@@ -48,7 +38,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at iCanvas – Canvas Prints and Wall Art",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for iCanvas.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -62,7 +52,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for iCanvas.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "icanvas-8380716",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Select Items at iCanvas",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for iCanvas.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

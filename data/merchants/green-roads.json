@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "GR",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/green-roads.jpg",
+    "alt": "Green Roads logo"
   },
   "offers": [
-    {
-      "id": "green-roads-8900670",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Daily Wellness Essentials for Less at Green Roads",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Green Roads.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "green-roads-8727560",
       "type": "deal",
@@ -38,8 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Green Roads.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "green-roads-7352872",
@@ -49,6 +39,18 @@
       "title": "20% Off Storewide at Green Roads",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Green Roads.",
       "expires": "2027-01-04",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "green-roads-8900670",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Daily Wellness Essentials for Less at Green Roads",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Green Roads.",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

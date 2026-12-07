@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "H",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/hotels-com.jpg",
+    "alt": "Hotels.com logo"
   },
   "offers": [
     {
@@ -30,18 +32,6 @@
       "featured": true
     },
     {
-      "id": "hotels-com-8382273",
-      "type": "deal",
-      "badge": "8%",
-      "badgeSub": "OFF",
-      "title": "8% Off Hotels.com Hotel Reservations",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotels.com.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 43,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "hotels-com-8754949",
       "type": "deal",
       "badge": "5%",
@@ -50,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hotels.com.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

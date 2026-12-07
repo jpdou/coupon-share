@@ -1,7 +1,7 @@
 {
   "slug": "hockey-monkey",
   "name": "Hockey Monkey",
-  "category": "Sports & Fitness",
+  "category": "Sports Equipment",
   "tagline": "Hockey Monkey's got premium hockey equipment from top brands like Bauer, CCM, and Warrior — plus they'll actually reward you for buying it through their Rebound Rewards program.",
   "rating": 4.5,
   "reviews": 453,
@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "HM",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/hockey-monkey.webp",
+    "alt": "Hockey Monkey logo"
   },
   "offers": [
-    {
-      "id": "hockey-monkey-8517619",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "HockeyMonkey Coupon: Extra 35% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 18,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "hockey-monkey-8560635",
       "type": "deal",
@@ -38,7 +27,20 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 11,
+      "uses": 24,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "hockey-monkey-8517619",
+      "type": "deal",
+      "badge": "35%",
+      "badgeSub": "OFF",
+      "title": "HockeyMonkey Coupon: Extra 35% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 22,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 7,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +62,33 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide (minimum Order $100) at HockeyMonkey",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hockey-monkey-8897107",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Save Big On Clearance Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hockey-monkey-8415012",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "HockeyMonkey Discount Code: Save Extra 15% on",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -70,11 +96,11 @@
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Save 30% Off Any Order",
+      "title": "30% Off Available on Any Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -82,7 +108,7 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Save 10% at Hockey Monkey",
+      "title": "10% Off – Available at Hockey Monkey",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
       "expires": "2027-01-02",
       "verified": false,
@@ -96,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "Summer Blowout! 20% Off All Clearance Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -106,23 +132,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Summer Blowout! 15% Off All Clearance Items",
+      "title": "15% Off – All Summer Clearance Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hockey-monkey-8897107",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Extra 20% Off All Clearance Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -130,9 +144,9 @@
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Extra 30% Off All Clearance Items",
+      "title": "30% Off – Shop Extra Clearance Deals Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "Memorial Day Sale! Extra 25% Off Clearance",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "Celebrate Fourth Of July! 30% Off Clearance",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -166,9 +180,9 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Your Order",
+      "title": "15% Off – Discount Applied to Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -178,23 +192,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Clearance",
+      "title": "15% Off - Shop Clearance Deals Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hockey-monkey-8415012",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "HockeyMonkey Discount Code: Save Extra 15% on",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,9 +206,9 @@
       "badgeSub": "OFF",
       "title": "Take 25% Off Your Order with HockeyMonkey Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,21 +218,9 @@
       "badgeSub": "OFF",
       "title": "15% Off at HockeyMonkey with Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hockey-monkey-8897109",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Summer Blowout! 20% Off All Clearance Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -238,7 +228,7 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Memorial Day Sale! Extra 25% Off Clearance",
+      "title": "Extra 25% Off – Save Big on Memorial Day Clearance Finds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
       "expires": "2027-01-02",
       "verified": false,
@@ -250,7 +240,7 @@
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Celebrate Fourth Of July! 30% Off Clearance",
+      "title": "30% Off – Shop Fourth of July Clearance Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
       "expires": "2027-01-02",
       "verified": false,
@@ -262,11 +252,23 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Using HockeyMonkey Discount Code",
+      "title": "20% Off – Save On Pro Hockey Gear At HockeyMonkey",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
       "expires": "2027-01-02",
       "verified": false,
       "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hockey-monkey-8897109",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Refresh Your Summer Wardrobe with Clearance Finds",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 5,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 6,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hockey Monkey.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

@@ -1,7 +1,7 @@
 {
   "slug": "hayneedle",
   "name": "Hayneedle",
-  "category": "Home & Living",
+  "category": "Bathroom",
   "tagline": "Upgrade your space with online retailer Hayneedle.com.",
   "rating": 4.5,
   "reviews": 470,
@@ -13,30 +13,44 @@
   "returns": "",
   "logo": {
     "text": "H",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/hayneedle.webp",
+    "alt": "Hayneedle logo"
   },
   "offers": [
     {
-      "id": "hayneedle-8726681",
+      "id": "hayneedle-8414721",
       "type": "deal",
-      "badge": "$5",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "$5 Off – Instantly Lower Your Walmart Order Total",
+      "title": "20% Off Your Walmart Purchase with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2026-12-29",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
     {
-      "id": "hayneedle-8897016",
+      "id": "hayneedle-8560599",
       "type": "deal",
-      "badge": "$5",
+      "badge": "$35",
       "badgeSub": "OFF",
-      "title": "Score $5 Off Your Order with Walmart Code",
+      "title": "Walmart Coupon: $35 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2027-01-03",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hayneedle-8560598",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off with Walmart Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
+      "expires": "2026-12-15",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -46,23 +60,23 @@
       "type": "deal",
       "badge": "$150",
       "badgeSub": "OFF",
-      "title": "$150 Off InHome Devices at Walmart with Coupon",
+      "title": "$150 Off – Grab InHome Devices With Coupon at Walmart Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "hayneedle-8414721",
+      "id": "hayneedle-8897016",
       "type": "deal",
-      "badge": "20%",
+      "badge": "$5",
       "badgeSub": "OFF",
-      "title": "20% Off Your Walmart Purchase with Promo Code",
+      "title": "$5 Off – Save Instantly on Your Walmart Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,7 +86,7 @@
       "badgeSub": "OFF",
       "title": "$10 Off Scheduled Pickup or Delivery at Walmart",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,9 +98,9 @@
       "badgeSub": "OFF",
       "title": "Save $20 with Walmart Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "$20 Off $50+ at Walmart on Your First Three Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "$10 Off Each of Your First 3 Food & Housewares Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "Take 10% Off Your Walmart Order with Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "$10 Off Game Pre-Orders Over $35 at Walmart",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,9 +158,9 @@
       "badgeSub": "OFF",
       "title": "Get $10 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "Save 15% with Walmart Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "Up to 10% Off Qualifying Items at Walmart",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "Score Up to 20% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "$15 Off Any Purchase at Walmart with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,9 +218,9 @@
       "badgeSub": "OFF",
       "title": "Get $25 Off Your Order with Walmart Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -390,6 +404,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "hayneedle-8726681",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 Off – Instantly Lower Your Walmart Order Total",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "hayneedle-8698418",
       "type": "deal",
       "badge": "10%",
@@ -481,30 +507,6 @@
       "title": "Score 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
       "expires": "2026-12-19",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hayneedle-8560599",
-      "type": "deal",
-      "badge": "$35",
-      "badgeSub": "OFF",
-      "title": "Walmart Coupon: $35 Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hayneedle-8560598",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off with Walmart Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hayneedle.",
-      "expires": "2026-12-15",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

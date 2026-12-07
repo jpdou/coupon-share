@@ -13,9 +13,24 @@
   "returns": "60-day returns",
   "logo": {
     "text": "C",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/cabelas.webp",
+    "alt": "Cabela's logo"
   },
   "offers": [
+    {
+      "id": "cabelas-8408359",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Your Purchase with Coupon Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Cabela's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 142,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "cabelas-8714843",
       "type": "deal",
@@ -25,9 +40,8 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cabela's.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 124,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "uses": 136,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "cabelas-8737963",
@@ -38,7 +52,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cabela's.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 79,
+      "uses": 133,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cabelas-8408348",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Cabela's Up to 10% Off Select Purchases Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Cabela's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 33,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cabelas-8408343",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Cabela's 10% Off $50+ Online Orders for CLUB Members",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Cabela's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 16,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,43 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cabela's.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 64,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cabelas-8408359",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Your Purchase with Coupon Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Cabela's.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 125,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cabelas-8408348",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Cabela's Up to 10% Off Select Purchases Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Cabela's.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 27,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cabelas-8408343",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Cabela's 10% Off $50+ Online Orders for CLUB Members",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Cabela's.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 18,
+      "uses": 79,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cabela's.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 4,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -1,7 +1,7 @@
 {
   "slug": "calm",
   "name": "Calm",
-  "category": "Beauty",
+  "category": "Pharmacy",
   "tagline": "Calm is the mental health and sleep app trusted by over 180 million people worldwide, offering hundreds of guided meditations, 300+ Sleep Stories, calming music, soundscapes, and masterclasses to help you manage stress and anxiety, improve sleep quality, and sharpen focus.",
   "rating": 4.5,
   "reviews": 480,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "C",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/calm.jpg",
+    "alt": "Calm logo"
   },
   "offers": [
     {
@@ -25,21 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Calm.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 23,
+      "uses": 35,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "calm-8739159",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off – Save Big on Select Items Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Calm.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "calm-8615933",
@@ -50,7 +40,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Calm.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 6,
+      "uses": 11,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "calm-8739159",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off – Save Big on Select Items Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Calm.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Calm.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Calm.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Calm.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

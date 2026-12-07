@@ -1,7 +1,7 @@
 {
   "slug": "bowling",
   "name": "bowling.com",
-  "category": "Attractions",
+  "category": "Bowling",
   "tagline": "Bowling.com has been the go-to online pro shop since 1999, and right now their closeout deals are genuinely hard to beat — we're talking balls, shoes, and bags marked down by more than half.",
   "rating": 4.5,
   "reviews": 473,
@@ -13,7 +13,9 @@
   "returns": "60-day returns",
   "logo": {
     "text": "B",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/bowling.webp",
+    "alt": "bowling.com logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for bowling.com.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 6,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for bowling.com.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -1,7 +1,7 @@
 {
   "slug": "book-pal",
   "name": "BookPal",
-  "category": "Entertainment",
+  "category": "Books Magazines",
   "tagline": "Book-Pal is based in Southern California and sells books mainly in bulk quantities.",
   "rating": 4.5,
   "reviews": 491,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "B",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/book-pal.webp",
+    "alt": "BookPal logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "$25 Off Storewide (Must Order Minimum Purchase: $0) at BookPal",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for BookPal.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "$25 Off Storewide (Must Order Minimum Purchase: $0) at BookPal",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for BookPal.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for BookPal.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for BookPal.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

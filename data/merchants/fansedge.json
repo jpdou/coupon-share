@@ -13,21 +13,35 @@
   "returns": "",
   "logo": {
     "text": "F",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/fansedge.webp",
+    "alt": "FansEdge logo"
   },
   "offers": [
+    {
+      "id": "fansedge-8883233",
+      "type": "deal",
+      "badge": "60%",
+      "badgeSub": "OFF",
+      "title": "60% Off – Place Any Order Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FansEdge.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "fansedge-8896591",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Storewide at FansEdge",
+      "title": "20% Off Storewide - Shop FansEdge Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FansEdge.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "fansedge-8412378",
@@ -36,43 +50,7 @@
       "badgeSub": "OFF",
       "title": "70% Off Any Order Sitewide of $99 or More",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FansEdge.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fansedge-8412372",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for FansEdge.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fansedge-8883233",
-      "type": "deal",
-      "badge": "60%",
-      "badgeSub": "OFF",
-      "title": "Take 60% Off Any Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for FansEdge.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fansedge-8412367",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "FansEdge Promo Code: Enjoy Up to 40% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for FansEdge.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,7 +62,31 @@
       "badgeSub": "OFF",
       "title": "60% Off With FansEdge Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FansEdge.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fansedge-8412372",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FansEdge.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fansedge-8412367",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "FansEdge Promo Code: Enjoy Up to 40% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FansEdge.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

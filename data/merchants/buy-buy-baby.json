@@ -13,19 +13,21 @@
   "returns": "60-day returns",
   "logo": {
     "text": "BB",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/buy-buy-baby.jpg",
+    "alt": "buybuy BABY logo"
   },
   "offers": [
     {
-      "id": "buy-buy-baby-8900037",
+      "id": "buy-buy-baby-8900039",
       "type": "deal",
-      "badge": "30%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "30% Off – Refresh Your Wardrobe for Less",
+      "title": "20% Off Eligible Purchases",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for buybuy BABY.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,19 +38,31 @@
       "badgeSub": "OFF",
       "title": "20% Off All Full-Price Merchandise",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for buybuy BABY.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "buy-buy-baby-8900038",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop Now and Save",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for buybuy BABY.",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "buy-buy-baby-8900039",
+      "id": "buy-buy-baby-8900037",
       "type": "deal",
-      "badge": "20%",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "20% Off Eligible Purchases",
+      "title": "30% Off – Refresh Your Wardrobe for Less",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for buybuy BABY.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,9 +74,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for buybuy BABY.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +86,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Qualifying Purchases",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for buybuy BABY.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,19 +98,67 @@
       "badgeSub": "OFF",
       "title": "20% Off Select Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for buybuy BABY.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "buy-buy-baby-8900038",
+      "id": "buy-buy-baby-8716819",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off – All Items Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for buybuy BABY.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "buy-buy-baby-8637685",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Sitewide on All Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for buybuy BABY.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "buy-buy-baby-8637683",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Claim Extra 10% Off Your Order Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for buybuy BABY.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "buy-buy-baby-8637682",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off – Shop Now and Save",
+      "title": "Get 20% Off Qualifying Promo Items Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for buybuy BABY.",
-      "expires": "2027-01-02",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "buy-buy-baby-8637681",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off on All Items Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for buybuy BABY.",
+      "expires": "2026-12-19",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -126,18 +188,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "buy-buy-baby-8716819",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off – All Items Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for buybuy BABY.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "buy-buy-baby-8637686",
       "type": "deal",
       "badge": "20%",
@@ -150,18 +200,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "buy-buy-baby-8637685",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Sitewide on All Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for buybuy BABY.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "buy-buy-baby-8637684",
       "type": "deal",
       "badge": "20%",
@@ -171,42 +209,6 @@
       "expires": "2026-12-19",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "buy-buy-baby-8637683",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Claim Extra 10% Off Your Order Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for buybuy BABY.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "buy-buy-baby-8637682",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off Qualifying Promo Items Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for buybuy BABY.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "buy-buy-baby-8637681",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off on All Items Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for buybuy BABY.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

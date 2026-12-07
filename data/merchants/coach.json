@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "C",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/coach.jpg",
+    "alt": "Coach logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
       "expires": "2027-05-16",
       "verified": false,
-      "uses": 266,
+      "uses": 288,
       "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 791,
+      "uses": 934,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 267,
+      "uses": 448,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,33 +62,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Coach Orders — Redeem Code Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 246,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coach-8645873",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 147,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coach-8817085",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Get 25% Discount On $100+ Orders Using Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 131,
+      "uses": 333,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +74,21 @@
       "badgeSub": "OFF",
       "title": "Enjoy 10% Off Your Order at COACH",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 124,
+      "uses": 182,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coach-8817085",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Get 25% Discount On $100+ Orders Using Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 135,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -106,23 +96,11 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Use COACH Discount Code for 25% Off Instantly",
+      "title": "25% Off COACH Purchases With a Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 107,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coach-8817081",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "COACH Coupon: 20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 45,
+      "uses": 89,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,7 +112,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 43,
+      "uses": 55,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coach-8817081",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "COACH Coupon: 20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 48,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coach-8645873",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 40,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,21 +158,21 @@
       "badgeSub": "OFF",
       "title": "Get 10% Discount Using Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 30,
+      "uses": 29,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "coach-8409529",
+      "id": "coach-8896107",
       "type": "deal",
-      "badge": "$99",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Get $99 Off Any Items",
+      "title": "15% Off – Save Instantly On Every Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 27,
+      "uses": 23,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -182,19 +184,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 17,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coach-8896107",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Save Instantly On Every Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 16,
+      "uses": 15,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,19 +196,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 16,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "coach-8645877",
+      "id": "coach-8817088",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Select Items For New Customers",
+      "title": "Coach Promo Code: Get 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2026-12-22",
+      "expires": "2026-12-27",
       "verified": false,
-      "uses": 16,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -228,21 +218,21 @@
       "badgeSub": "OFF",
       "title": "COACH Coupon: 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 14,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "coach-8409524",
+      "id": "coach-8409529",
       "type": "deal",
-      "badge": "$210",
+      "badge": "$99",
       "badgeSub": "OFF",
-      "title": "$210+ Orders Qualify For Free Bag Charm",
+      "title": "Get $99 Off Any Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,17 +244,65 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "coach-8409521",
+      "id": "coach-8645877",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Select Items For New Customers",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 9,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coach-8883008",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Order for Extra Savings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coach-8409524",
+      "type": "deal",
+      "badge": "$210",
+      "badgeSub": "OFF",
+      "title": "$210+ Orders Qualify For Free Bag Charm",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coach-8817083",
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "GIFT",
       "title": "COACH Coupon: Receive a Free Gift When You Order $200+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coach-8409527",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Get 20% Off Your Purchase with COACH Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -282,61 +320,49 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "coach-8896111",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Shop Eligible Orders Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coach-8409521",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "COACH Coupon: Receive a Free Gift When You Order $200+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "coach-8896109",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
       "title": "10% Off – Lower Prices for Eligible Purchases",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "coach-8883008",
+      "id": "coach-8883007",
       "type": "deal",
-      "badge": "15%",
+      "badge": "$400",
       "badgeSub": "OFF",
-      "title": "15% Off Your Order",
+      "title": "$400+ – Shop COACH and Get a Free Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coach-8409527",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off Your Purchase with COACH Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coach-8817088",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Coach Promo Code: Get 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coach-8896111",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Eligible Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -354,6 +380,42 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "coach-8517020",
+      "type": "deal",
+      "badge": "$300",
+      "badgeSub": "OFF",
+      "title": "COACH Coupon: Enjoy a Free Butterfly Card Case When You Spend $300+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coach-8409525",
+      "type": "deal",
+      "badge": "$300",
+      "badgeSub": "OFF",
+      "title": "Free Small Chain Wristlet When You Spend $300+ — No Extra Cost",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coach-8409528",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "COACH Coupon: Get a Free Zip Card Case",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "coach-8645872",
       "type": "deal",
       "badge": "22%",
@@ -366,37 +428,13 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "coach-8409525",
-      "type": "deal",
-      "badge": "$300",
-      "badgeSub": "OFF",
-      "title": "Free Small Chain Wristlet When You Spend $300+ — No Extra Cost",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coach-8883007",
-      "type": "deal",
-      "badge": "$400",
-      "badgeSub": "OFF",
-      "title": "COACH Coupon Code: Get Free Orders $400+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coach-8409528",
+      "id": "coach-8409523",
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "OFFER",
-      "title": "COACH Coupon: Get a Free Zip Card Case",
+      "title": "Free Cords for COACH Coachtopia Re Laceable Tote for Secure Fit and Style",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -408,7 +446,7 @@
       "badgeSub": "OFFER",
       "title": "Free COACH Bag Charm Adds Instant Style to Alter/Ego or Mini Satchel",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -419,6 +457,18 @@
       "badge": "$300",
       "badgeSub": "OFF",
       "title": "$300+ – Free Small Chain Wristlet for Hands-Free Convenience",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "coach-8896108",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Grab Free Cords With Coachtopia Re Laceable Tote Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
       "expires": "2027-01-02",
       "verified": false,
@@ -438,42 +488,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "coach-8517020",
-      "type": "deal",
-      "badge": "$300",
-      "badgeSub": "OFF",
-      "title": "COACH Coupon: Enjoy a Free Butterfly Card Case When You Spend $300+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coach-8409523",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Cords for COACH Coachtopia Re Laceable Tote for Secure Fit and Style",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coach-8896108",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Grab Free Cords With Coachtopia Re Laceable Tote Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "coach-8817087",
       "type": "deal",
       "badge": "$210",
@@ -482,19 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 33,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "coach-8817083",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "COACH Coupon: Receive a Free Gift When You Order $200+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Coach.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 42,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

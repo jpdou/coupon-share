@@ -1,7 +1,7 @@
 {
   "slug": "demarini",
   "name": "DeMarini",
-  "category": "Sports & Fitness",
+  "category": "Sports Equipment",
   "tagline": "DeMarini is one of the most respected names in baseball and softball bats, and right now the DeMarini Outlet is where the real value lives.",
   "rating": 4.5,
   "reviews": 460,
@@ -13,9 +13,24 @@
   "returns": "",
   "logo": {
     "text": "D",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/demarini.webp",
+    "alt": "DeMarini logo"
   },
   "offers": [
+    {
+      "id": "demarini-8896285",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – DeMarini Bats and Gear to Boost Your Game",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for DeMarini.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "demarini-8649002",
       "type": "deal",
@@ -25,20 +40,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DeMarini.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "demarini-8896285",
+      "id": "demarini-8380402",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
       "title": "15% Off Your Purchase with DeMarini Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DeMarini.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -54,30 +68,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "demarini-8637493",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Entire Site",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DeMarini.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "demarini-8380402",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Purchase with DeMarini Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DeMarini.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "demarini-8637494",
       "type": "deal",
       "badge": "50%",
@@ -86,7 +76,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DeMarini.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "demarini-8637493",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Entire Site",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for DeMarini.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DeMarini.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

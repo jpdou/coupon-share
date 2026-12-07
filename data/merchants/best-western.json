@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "BW",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/best-western.jpg",
+    "alt": "Best Western logo"
   },
   "offers": [
     {
@@ -30,27 +32,15 @@
       "featured": true
     },
     {
-      "id": "best-western-8407087",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Enjoy A 20% Discount Using The Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "best-western-8895666",
       "type": "deal",
       "badge": "$30",
       "badgeSub": "OFF",
-      "title": "$30 Off with Promo Code",
+      "title": "$30 Off – Claim Your Discount Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 4,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -58,33 +48,57 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Get 15% Discount Using Coupon Code",
+      "title": "15% Off – Using Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "best-western-8407088",
+      "id": "best-western-8407097",
       "type": "deal",
-      "badge": "15%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Get 15% Discount Using This Coupon",
+      "title": "Get 20% Discount Using Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "best-western-8407085",
+      "id": "best-western-8407095",
       "type": "deal",
-      "badge": "15%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Best Western Discount Code: Save 15% on Any Order",
+      "title": "Enjoy A 10% Discount Using Their Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "best-western-8476206",
+      "type": "deal",
+      "badge": "$30",
+      "badgeSub": "OFF",
+      "title": "$30 Off with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "best-western-8407087",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Enjoy A 20% Discount Using The Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -102,13 +116,25 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "best-western-8559641",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "Get Up to 45% Off Sitewide with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "best-western-7988142",
       "type": "deal",
       "badge": "DEAL",
       "badgeSub": "OFFER",
       "title": "Extra 500 Bwr Points Hotels in Asia (ktc Card Special Offer) at Best Western",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "Get 20% Discount Using Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,31 +158,7 @@
       "badgeSub": "OFF",
       "title": "Enjoy A 20% Discount Using Their Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "best-western-8407097",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Discount Using Coupon Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "best-western-8407095",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Enjoy A 10% Discount Using Their Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "Save 10% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,21 +182,9 @@
       "badgeSub": "OFF",
       "title": "Best Western 20% Off BWR Gold Elite Status Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "best-western-8476206",
-      "type": "deal",
-      "badge": "$30",
-      "badgeSub": "OFF",
-      "title": "$30 Off with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 59,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,9 +194,9 @@
       "badgeSub": "OFF",
       "title": "Enjoy 10% Savings Using Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,9 +206,9 @@
       "badgeSub": "OFF",
       "title": "Save 20% at Best Western with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -228,9 +218,21 @@
       "badgeSub": "OFF",
       "title": "Enjoy $10 Discount Using Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "best-western-8407088",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Get 15% Discount Using This Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -240,9 +242,21 @@
       "badgeSub": "OFFER",
       "title": "Best Western Coupon: Free Cancellation",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "best-western-8407085",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Best Western Discount Code: Save 15% on Any Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -252,9 +266,9 @@
       "badgeSub": "OFF",
       "title": "Get 15% Discount Using Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 11,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -264,7 +278,7 @@
       "badgeSub": "OFF",
       "title": "Enjoy 10% Discount Using The Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -278,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,19 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "best-western-8559641",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "Get Up to 45% Off Sitewide with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Best Western.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 17,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

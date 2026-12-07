@@ -1,7 +1,7 @@
 {
   "slug": "dreo",
   "name": "Dreo",
-  "category": "Home & Living",
+  "category": "Cleaning",
   "tagline": "Dreo's got some seriously good bundle deals that'll make upgrading your home comfort way more affordable.",
   "rating": 4.5,
   "reviews": 455,
@@ -13,66 +13,44 @@
   "returns": "",
   "logo": {
     "text": "D",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/dreo.jpg",
+    "alt": "Dreo logo"
   },
   "offers": [
-    {
-      "id": "dreo-8883134",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "dreo-8429217",
-      "type": "deal",
-      "badge": "17%",
-      "badgeSub": "OFF",
-      "title": "17% Off Dreo Water Filter 112",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dreo-8429215",
-      "type": "deal",
-      "badge": "18%",
-      "badgeSub": "OFF",
-      "title": "18% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dreo-8429212",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
     {
       "id": "dreo-8883128",
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Receive Up to 30% Off with Code",
+      "title": "Up to 30% Off With a Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 13,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "dreo-8883134",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off All Products Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dreo-8613787",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "Smart Tower Fan 519S 40% Off at Dreo",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
+      "expires": "2026-12-19",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Humidifiers",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,9 +74,33 @@
       "badgeSub": "OFF",
       "title": "17% Off 360° Warmth Heater",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dreo-8429217",
+      "type": "deal",
+      "badge": "17%",
+      "badgeSub": "OFF",
+      "title": "17% Off Dreo Water Filter 112",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dreo-8429215",
+      "type": "deal",
+      "badge": "18%",
+      "badgeSub": "OFF",
+      "title": "18% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "$160 Off Select Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +122,21 @@
       "badgeSub": "OFF",
       "title": "Spring Sale! 16% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dreo-8429212",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +146,9 @@
       "badgeSub": "OFF",
       "title": "18% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,7 +158,7 @@
       "badgeSub": "SHIPPING",
       "title": "15% Off Sitewide + Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "18% Off With Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -166,9 +180,9 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off with Dreo Promo Code",
+      "title": "15% Off Dreo Products for More Value",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -178,9 +192,9 @@
       "type": "deal",
       "badge": "23%",
       "badgeSub": "OFF",
-      "title": "Get 23% Off Your Order",
+      "title": "23% Off – Place Your Order Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,9 +206,9 @@
       "badgeSub": "OFF",
       "title": "Dreo 15% Off All Heaters Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,9 +218,9 @@
       "badgeSub": "OFF",
       "title": "Up to 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 13,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -214,119 +228,11 @@
       "type": "deal",
       "badge": "$15",
       "badgeSub": "OFF",
-      "title": "Save $15 on the Smart Humidifier 409S at Dreo",
+      "title": "$15 Off – Sleep Better and Breathe Cleaner with the Smart Humidifier 409S from Dreo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dreo-8808558",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Find Your Cyber Monday Bundle: 30% Off RO Water Filter 511 and Frother",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dreo-8808554",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Ready for Cyber Monday Savings? Get 50% Off the ChefMaker Combi Fryer",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dreo-8808556",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "Shop Cyber Monday and Save 35% on the Smart Ceiling Fan 712S",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dreo-8808555",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Cyber Monday Bundles Are Live: 20% Off the Cozy Comfort Set",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dreo-8808557",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Cyber Monday Cooling Deal: 25% Off the Tower Fan Nomad One",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dreo-8883140",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Humidifiers",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dreo-8883139",
-      "type": "deal",
-      "badge": "17%",
-      "badgeSub": "OFF",
-      "title": "17% Off 360° Warmth Heater",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dreo-8883138",
-      "type": "deal",
-      "badge": "17%",
-      "badgeSub": "OFF",
-      "title": "17% Off Dreo Water Filter 112",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dreo-8883137",
-      "type": "deal",
-      "badge": "18%",
-      "badgeSub": "OFF",
-      "title": "18% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -334,7 +240,7 @@
       "type": "deal",
       "badge": "$160",
       "badgeSub": "OFF",
-      "title": "$160 Off Select Items",
+      "title": "$160 Off – Stretch Your Budget on Select Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-31",
       "verified": false,
@@ -346,7 +252,7 @@
       "type": "deal",
       "badge": "16%",
       "badgeSub": "OFF",
-      "title": "Spring Sale! 16% Off Sitewide",
+      "title": "16% Off Sitewide – Spring Sale",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-31",
       "verified": false,
@@ -354,11 +260,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "dreo-8883133",
+      "id": "dreo-8883137",
       "type": "deal",
       "badge": "18%",
       "badgeSub": "OFF",
-      "title": "18% Off",
+      "title": "18% Off – Available Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-31",
       "verified": false,
@@ -370,7 +276,7 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "15% Off Sitewide + Free Shipping",
+      "title": "15% Off Across the Site, Plus Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-31",
       "verified": false,
@@ -382,11 +288,59 @@
       "type": "deal",
       "badge": "18%",
       "badgeSub": "OFF",
-      "title": "18% Off With Code",
+      "title": "18% Off Your Purchase With a Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-31",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dreo-8883133",
+      "type": "deal",
+      "badge": "18%",
+      "badgeSub": "OFF",
+      "title": "18% Off – Promotional Savings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dreo-8883138",
+      "type": "deal",
+      "badge": "17%",
+      "badgeSub": "OFF",
+      "title": "17% Off – Shop Dreo Water Filter 112 Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dreo-8883139",
+      "type": "deal",
+      "badge": "17%",
+      "badgeSub": "OFF",
+      "title": "17% Off – Enjoy Warmth From Every Angle",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dreo-8883140",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Humidifiers for More Comfortable Air",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 5,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 5,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -590,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -602,7 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -614,7 +568,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -626,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -638,19 +592,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dreo-8613787",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Smart Tower Fan 519S 40% Off at Dreo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -662,7 +604,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -674,7 +616,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -686,7 +628,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -698,19 +640,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dreo-8702050",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Stretch Your Budget This Black Friday",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
-      "expires": "2026-12-06",
-      "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -722,7 +652,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -734,7 +664,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -746,7 +676,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -758,7 +688,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -770,7 +700,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -782,7 +712,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -794,7 +724,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -806,7 +736,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -818,7 +748,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -830,7 +760,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -842,7 +772,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dreo.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

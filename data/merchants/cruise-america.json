@@ -1,7 +1,7 @@
 {
   "slug": "cruise-america",
   "name": "Cruise America",
-  "category": "Car & Automotive",
+  "category": "Travel",
   "tagline": "Cruise America is North America's largest RV rental operator, with over 4,000 motorhomes at 132+ locations across the US and Canada.",
   "rating": 4.6,
   "reviews": 14,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "CA",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/cruise-america.jpg",
+    "alt": "Cruise America logo"
   },
   "offers": [
     {

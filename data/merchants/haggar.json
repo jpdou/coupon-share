@@ -1,7 +1,7 @@
 {
   "slug": "haggar",
   "name": "Haggar",
-  "category": "Fashion",
+  "category": "Suits Mens Formal",
   "tagline": "Haggar's making menswear shopping smarter with 15% off your first order when you join their newsletter.",
   "rating": 4.5,
   "reviews": 470,
@@ -13,22 +13,11 @@
   "returns": "30-day returns",
   "logo": {
     "text": "H",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/haggar.webp",
+    "alt": "Haggar logo"
   },
   "offers": [
-    {
-      "id": "haggar-8414425",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off Sitewide + Additional 20% Off + More",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "haggar-8414423",
       "type": "deal",
@@ -36,9 +25,22 @@
       "badgeSub": "SHIPPING",
       "title": "Extra 15% Off Sitewide + Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "haggar-8414425",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off Sitewide + Additional 20% Off + More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -46,95 +48,23 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Storewide at Haggar",
+      "title": "10% Off – Shop Haggar Storewide Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "haggar-8414421",
+      "id": "haggar-8915056",
       "type": "deal",
-      "badge": "50%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "50% Off Sitewide + Extra 20% Off",
+      "title": "20% Off – Shop All Pants Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2026-12-07",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "haggar-8414418",
-      "type": "deal",
-      "badge": "42%",
-      "badgeSub": "OFF",
-      "title": "42% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "haggar-8896967",
-      "type": "deal",
-      "badge": "16%",
-      "badgeSub": "OFF",
-      "title": "16% Off (Storewide) at Haggar",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "haggar-8896971",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "60% Off Your Order + Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "haggar-8896969",
-      "type": "deal",
-      "badge": "16%",
-      "badgeSub": "OFF",
-      "title": "16% Off (Storewide) at Haggar",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "haggar-8896968",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at Haggar",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "haggar-8896966",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at Haggar",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "Select Items From $29.99 + 15% Off All Other Categories",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,9 +86,21 @@
       "badgeSub": "OFF",
       "title": "Up To 75% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "haggar-8414421",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off Sitewide + Extra 20% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,7 +110,7 @@
       "badgeSub": "OFF",
       "title": "25% Off Select Items at Haggar",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "55% Off MSRP",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,21 +134,21 @@
       "badgeSub": "SHIPPING",
       "title": "55% Off MSRP + Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "haggar-8775020",
+      "id": "haggar-8414418",
       "type": "deal",
-      "badge": "10%",
+      "badge": "42%",
       "badgeSub": "OFF",
-      "title": "10% Off Casual Pant at Haggar",
+      "title": "42% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "Take 16% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "16% Off (Storewide) at Haggar",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -240,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "Take 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -252,7 +194,19 @@
       "badgeSub": "OFF",
       "title": "Extra 10% Off Dress Pants at Haggar with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "haggar-8896967",
+      "type": "deal",
+      "badge": "16%",
+      "badgeSub": "OFF",
+      "title": "16% Off – Refresh Your Wardrobe with Haggar Savings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -264,7 +218,7 @@
       "badgeSub": "OFF",
       "title": "Enjoy 15% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -276,9 +230,81 @@
       "badgeSub": "SHIPPING",
       "title": "10% Off – Haggar Suits and Sport Coats with Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "haggar-8896971",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "60% Off Your Order - Free Shipping for Big Savings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "haggar-8896970",
+      "type": "deal",
+      "badge": "16%",
+      "badgeSub": "OFF",
+      "title": "16% Off – Refresh Your Wardrobe with Haggar Savings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "haggar-8896969",
+      "type": "deal",
+      "badge": "16%",
+      "badgeSub": "OFF",
+      "title": "16% Off – Refresh Your Wardrobe with Haggar Savings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "haggar-8896968",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Look Sharp for Less with Haggar",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "haggar-8896966",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Shop Haggar Storewide Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "haggar-8775020",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Casual Pant at Haggar",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -288,9 +314,9 @@
       "badgeSub": "OFF",
       "title": "Take 15% off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -300,9 +326,9 @@
       "badgeSub": "SHIPPING",
       "title": "Free Shipping Using Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -312,9 +338,9 @@
       "badgeSub": "OFF",
       "title": "Haggar Discount: $15 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -324,7 +350,7 @@
       "badgeSub": "OFF",
       "title": "Save 10% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -335,18 +361,6 @@
       "badge": "10%",
       "badgeSub": "OFF",
       "title": "Extra 10% Off - Shop Now, Limited Time",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "haggar-8896970",
-      "type": "deal",
-      "badge": "16%",
-      "badgeSub": "OFF",
-      "title": "16% Off (Storewide) at Haggar",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
       "expires": "2027-01-02",
       "verified": false,
@@ -362,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -402,30 +416,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "haggar-8842648",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off Sitewide + Extra 20% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "haggar-8842649",
-      "type": "deal",
-      "badge": "75%",
-      "badgeSub": "OFF",
-      "title": "Up To 75% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "haggar-8842646",
       "type": "deal",
       "badge": "42%",
@@ -434,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 5,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +460,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 6,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "haggar-8842648",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off Sitewide + Extra 20% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "haggar-8842649",
+      "type": "deal",
+      "badge": "75%",
+      "badgeSub": "OFF",
+      "title": "Up To 75% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 9,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 16,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Haggar.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -1,7 +1,7 @@
 {
   "slug": "entirely-pets",
   "name": "EntirelyPets",
-  "category": "Home & Living",
+  "category": "Pets",
   "tagline": "EntirelyPets is a vet-operated online retailer that's been helping pet owners spend less on medications, supplements, and supplies since 1999.",
   "rating": 4.5,
   "reviews": 481,
@@ -13,9 +13,36 @@
   "returns": "",
   "logo": {
     "text": "E",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/entirely-pets.webp",
+    "alt": "EntirelyPets logo"
   },
   "offers": [
+    {
+      "id": "entirely-pets-8896471",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Sale Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "entirely-pets-8896472",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off - Save On All Elanco Sizes For Healthier, Happier Pets",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
     {
       "id": "entirely-pets-7988752",
       "type": "deal",
@@ -23,34 +50,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Entirely Pets",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "entirely-pets-8896471",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off Sale",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "entirely-pets-8896472",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Entirely Pets Promo Code: Get 15% Off All Elanco Sizes",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Entirely Pets",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "25% Off Top Brands at Entirely Pets",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,7 +86,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Otis and Claude Pet Products at Entirely Pets",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Entirely Pets",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +110,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Entirely Pets",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at Entirely Pets",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Azodyl at Entirely Pets",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "15% Off with Entirely Pets Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "20% Off with Entirely Pets Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,9 +170,9 @@
       "badgeSub": "OFF",
       "title": "Entirely Pets Coupon: 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,9 +182,9 @@
       "badgeSub": "OFF",
       "title": "Entirely Pets Promo Code: Get 15% Off All Elanco Sizes",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,93 +194,9 @@
       "badgeSub": "OFF",
       "title": "$30 Off with Entirely Pets Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "entirely-pets-8842262",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at Entirely Pets",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "entirely-pets-8842263",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Otis and Claude Pet Products at Entirely Pets",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "entirely-pets-8842260",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Azodyl at Entirely Pets",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "entirely-pets-8842261",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at Entirely Pets",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "entirely-pets-8842266",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at Entirely Pets",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "entirely-pets-8842264",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Top Brands at Entirely Pets",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "entirely-pets-8842265",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Entirely Pets",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +220,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +232,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,19 +244,91 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "entirely-pets-8852802",
+      "id": "entirely-pets-8842262",
       "type": "deal",
-      "badge": "20%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Explore Your Cyber Monday Savings on Pet Supplies - 20% Off Sitewide",
+      "title": "10% Off Storewide at Entirely Pets",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
-      "expires": "2026-12-07",
+      "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "entirely-pets-8842263",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Otis and Claude Pet Products at Entirely Pets",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "entirely-pets-8842260",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Azodyl at Entirely Pets",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "entirely-pets-8842261",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide at Entirely Pets",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "entirely-pets-8842266",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide at Entirely Pets",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "entirely-pets-8842264",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Top Brands at Entirely Pets",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "entirely-pets-8842265",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Storewide at Entirely Pets",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-25",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for EntirelyPets.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

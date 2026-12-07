@@ -1,7 +1,7 @@
 {
   "slug": "happynest-laundry-service",
   "name": "HappyNest",
-  "category": "HappyNest",
+  "category": "Other",
   "tagline": "HappyNest's pickup and delivery laundry service rolls out the red carpet for newcomers with a sweet $10 credit on your first order - just remember to snag it within 30 days of signing up.",
   "rating": 4.5,
   "reviews": 317,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "H",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/happynest-laundry-service.webp",
+    "alt": "HappyNest logo"
   },
   "offers": [
     {
@@ -23,7 +25,7 @@
       "badgeSub": "GIFT",
       "title": "Free Gift Storewide (new Customers Only) at HappyNest Laundry",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HappyNest.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
@@ -36,7 +38,7 @@
       "badgeSub": "OFF",
       "title": "50% Off Your First Two Laundry Bags at HappyNest Laundry",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HappyNest.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HappyNest.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for HappyNest.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

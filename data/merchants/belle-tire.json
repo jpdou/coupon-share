@@ -1,7 +1,7 @@
 {
   "slug": "belle-tire",
   "name": "Belle Tire",
-  "category": "Car & Automotive",
+  "category": "Tires",
   "tagline": "Belle Tire's Advantage Club gets you started with a $40 off coupon on purchases over $150, then keeps the savings rolling with exclusive tire deals and early sale access.",
   "rating": 4.5,
   "reviews": 317,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "BT",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/belle-tire.jpg",
+    "alt": "Belle Tire logo"
   },
   "offers": [
     {

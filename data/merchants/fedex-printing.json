@@ -1,7 +1,7 @@
 {
   "slug": "fedex-printing",
   "name": "Fedex Office",
-  "category": "Fedex Office",
+  "category": "Other",
   "tagline": "Let's be real—printing can get pricey, but FedEx Office actually makes it pretty easy to keep your budget intact.",
   "rating": 4.5,
   "reviews": 473,
@@ -13,33 +13,23 @@
   "returns": "",
   "logo": {
     "text": "FO",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/fedex-printing.webp",
+    "alt": "Fedex Office logo"
   },
   "offers": [
     {
-      "id": "fedex-printing-8842362",
+      "id": "fedex-printing-8412501",
       "type": "deal",
-      "badge": "15%",
+      "badge": "40%",
       "badgeSub": "OFF",
-      "title": "15% Off Sitewide",
+      "title": "Up to 40% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2026-12-28",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 32,
+      "uses": 48,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "fedex-printing-8560324",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Take 15% Off Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 27,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "fedex-printing-8842360",
@@ -50,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 23,
+      "uses": 36,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,31 +52,43 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 3,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "fedex-printing-8334989",
+      "id": "fedex-printing-8842362",
       "type": "deal",
-      "badge": "20%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "20% Off Purchases Over $100 - Save Instantly",
+      "title": "15% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-01",
+      "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
-      "terms": "max discount of $250. Discount applies to orders placed through FedEx Office® Print Online,(excluding products provided by third parties/marketplace sellers) from 6/1/2026 to 12/31/2026. Exclusions and restrictions apply. Offer valid at time of purchase only and may not be discounted or credited toward past or future purchases; discount cannot be used in combination with custom-bid orders,other coupons,volume pricing,or account pricing. Discount not valid on the following products and services: finishing-only orders; digital,or passport photo; self-service print,fax,scan,or shred. . Does not apply to packing,shipping,rush,or delivery charges. Does not apply to retail products. No cash value. Offer void where prohibited or restricted by law. Products,services,and hours may vary by location. © 2026 FedEx. All rights reserved. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "fedex-printing-8412501",
+      "id": "fedex-printing-8560324",
       "type": "deal",
-      "badge": "40%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Up to 40% Off Your Order",
+      "title": "Take 15% Off Any Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-15",
       "verified": false,
-      "uses": 3,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fedex-printing-8883239",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Place Print Orders of $50 or More Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,55 +98,31 @@
       "badgeSub": "OFF",
       "title": "Score 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "fedex-printing-8412500",
+      "id": "fedex-printing-8476988",
       "type": "deal",
-      "badge": "$20",
+      "badge": "$30",
       "badgeSub": "OFF",
-      "title": "Take $20 Off Your Order",
+      "title": "$30 Off $150+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "fedex-printing-8476986",
+      "id": "fedex-printing-8560328",
       "type": "deal",
-      "badge": "$20",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "$20 Off $75+ Print Orders",
+      "title": "20% Off $100 Spend",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fedex-printing-8883240",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Big Savings For Black Friday & Cyber Monday! 30% Off $50+ Print Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fedex-printing-8883239",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Print Orders Of $50 Or More",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-15",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "$15 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "$10 Off $50+ Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,21 +158,9 @@
       "badgeSub": "OFF",
       "title": "FedEx Discount Code to Score 15% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fedex-printing-8476988",
-      "type": "deal",
-      "badge": "$30",
-      "badgeSub": "OFF",
-      "title": "$30 Off $150+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,9 +170,33 @@
       "badgeSub": "OFF",
       "title": "$10 Off $50+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fedex-printing-8412500",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "Take $20 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 23,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fedex-printing-8476986",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "$20 Off $75+ Print Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "Take $20 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,7 +218,7 @@
       "badgeSub": "OFF",
       "title": "Enjoy 15% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -240,9 +230,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -252,7 +242,7 @@
       "badgeSub": "OFF",
       "title": "$10 Off $50+ Print Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -264,7 +254,7 @@
       "badgeSub": "OFF",
       "title": "Get 15% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -276,9 +266,21 @@
       "badgeSub": "OFF",
       "title": "Additional $10 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fedex-printing-8883240",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Place a $50+ Print Order for Black Friday & Cyber Monday",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 16,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -288,7 +290,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -300,7 +302,7 @@
       "badgeSub": "OFF",
       "title": "Extra 40% Off Select Final Sale Styles",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -310,11 +312,11 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Up To 25% Off With Minimum Purchase",
+      "title": "Up to 25% Off - Act Now with Minimum Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -322,9 +324,9 @@
       "type": "deal",
       "badge": "17%",
       "badgeSub": "OFF",
-      "title": "17% Off Sitewide",
+      "title": "17% Off – Shop Sitewide Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -334,9 +336,9 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off $10+ Purchase",
+      "title": "10% Off – Shop Now on Orders $10+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -348,7 +350,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Your Purchase with FedEx Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -360,7 +362,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Your Order with FedEx Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -372,9 +374,9 @@
       "badgeSub": "OFF",
       "title": "Fed Ex's Promo Code: Take 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -384,7 +386,7 @@
       "badgeSub": "OFF",
       "title": "Get 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -396,19 +398,7 @@
       "badgeSub": "OFF",
       "title": "1% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fedex-printing-8774872",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Purchases of $75+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -420,9 +410,141 @@
       "badgeSub": "OFF",
       "title": "10% Off Holiday Shipping Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fedex-printing-8774872",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Purchases of $75+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fedex-printing-8896622",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off - Save Instantly on Orders $50+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fedex-printing-8896623",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Claim Your Extra Discount Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fedex-printing-8896627",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "Extra 40% Off – Shop Select Final Sale Styles Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fedex-printing-8896628",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off - Shop Now, Save Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fedex-printing-8896629",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – Additional Discount on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fedex-printing-8896630",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off - Order Prints over $50 Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fedex-printing-8896631",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off - Save Instantly on Every Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fedex-printing-8896632",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "$20 Off – Shop $75+ Print Orders Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fedex-printing-8896633",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off $50+ - Offer on Orders of $50 or More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fedex-printing-8896634",
+      "type": "deal",
+      "badge": "$30",
+      "badgeSub": "OFF",
+      "title": "$30 Off - Shop $150+ Orders Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -431,42 +553,6 @@
       "badge": "$10",
       "badgeSub": "OFF",
       "title": "$10 Off $50+ Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fedex-printing-8896634",
-      "type": "deal",
-      "badge": "$30",
-      "badgeSub": "OFF",
-      "title": "$30 Off $150+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fedex-printing-8896633",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off $50+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fedex-printing-8896632",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "$20 Off $75+ Print Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
       "expires": "2027-01-02",
       "verified": false,
@@ -483,90 +569,6 @@
       "expires": "2027-01-02",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fedex-printing-8896631",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fedex-printing-8896630",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off $50+ Print Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fedex-printing-8896629",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Additional $10 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fedex-printing-8896628",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fedex-printing-8896627",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Extra 40% Off Select Final Sale Styles",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fedex-printing-8896623",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Extra 15% Off with Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fedex-printing-8896622",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Orders of $50+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -614,7 +616,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -626,7 +628,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 8,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -638,7 +640,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -650,7 +652,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -662,7 +664,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -674,7 +676,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -686,7 +688,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -698,7 +700,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -709,18 +711,6 @@
       "title": "6% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
       "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fedex-printing-8560328",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off $100 Spend",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
-      "expires": "2026-12-15",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -808,6 +798,18 @@
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fedex-printing-8334989",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Purchases Over $100 - Save Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Fedex Office.",
+      "expires": "2027-01-01",
+      "verified": false,
+      "uses": 8,
+      "terms": "max discount of $250. Discount applies to orders placed through FedEx Office® Print Online,(excluding products provided by third parties/marketplace sellers) from 6/1/2026 to 12/31/2026. Exclusions and restrictions apply. Offer valid at time of purchase only and may not be discounted or credited toward past or future purchases; discount cannot be used in combination with custom-bid orders,other coupons,volume pricing,or account pricing. Discount not valid on the following products and services: finishing-only orders; digital,or passport photo; self-service print,fax,scan,or shred. . Does not apply to packing,shipping,rush,or delivery charges. Does not apply to retail products. No cash value. Offer void where prohibited or restricted by law. Products,services,and hours may vary by location. © 2026 FedEx. All rights reserved. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "fedex-printing-8335044",

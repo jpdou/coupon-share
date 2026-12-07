@@ -13,28 +13,42 @@
   "returns": "30-day returns",
   "logo": {
     "text": "D",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/dolcevita.gif",
+    "alt": "DolceVita logo"
   },
   "offers": [
     {
-      "id": "dolcevita-7991355",
+      "id": "dolcevita-8883125",
       "type": "deal",
-      "badge": "15%",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at Dolce Vita",
+      "title": "30% Off – Save on Purchases of $120+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
     {
+      "id": "dolcevita-8883126",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Storewide at Dolce Vita for a Style Refresh",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "dolcevita-8896351",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Storewide at Dolce Vita",
+      "title": "15% Off – All Items at Dolce Vita",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
       "expires": "2027-01-02",
       "verified": false,
@@ -42,40 +56,16 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "dolcevita-8332471",
+      "id": "dolcevita-8896349",
       "type": "deal",
-      "badge": "42%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "42% Off Storewide at Dolce Vita — Refresh Your Wardrobe",
+      "title": "10% Off – Order Now and Save",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
       "expires": "2027-01-02",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dolcevita-8896350",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Dolce Vita Promo Code: Get 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dolcevita-8910420",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off – Refresh Your Wardrobe with Select Styles",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 1,
-      "terms": "Terms and Exclusions Apply,See Site for Details,Limited Time Offer. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "dolcevita-7352417",
@@ -84,7 +74,19 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Dolce Vita",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dolcevita-7991355",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off (Storewide) at Dolce Vita",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "Dolce Vita Promo Code: Get 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +110,7 @@
       "badgeSub": "OFF",
       "title": "Get 15% Off with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Order with Dolce Vita Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "Dolce Vita Discount Code: 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "Receive 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "Save 20% at Dolce Vita",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "Dolce Vita Coupon: 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "Save 15% Off Your Purchase with Dolce Vita Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,7 +218,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Order with Dolce Vita Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,7 +230,7 @@
       "badgeSub": "OFF",
       "title": "Score 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -240,7 +242,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -252,19 +254,7 @@
       "badgeSub": "OFF",
       "title": "Take 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dolcevita-8883125",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Purchases of $120+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -276,7 +266,7 @@
       "badgeSub": "OFF",
       "title": "Dolce Vita Coupon Code: Score 30% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -288,7 +278,7 @@
       "badgeSub": "OFF",
       "title": "Up to 50% Off Select Sale Styles at Dolce Vita",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -300,7 +290,31 @@
       "badgeSub": "OFF",
       "title": "Take 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dolcevita-8854240",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Sandals, Heels and Boots at Up to 50% Off With the Summer Clearance Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dolcevita-8896350",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off - Dolce Vita Order Discount",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -330,37 +344,13 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "dolcevita-8896349",
+      "id": "dolcevita-8332471",
       "type": "deal",
-      "badge": "10%",
+      "badge": "42%",
       "badgeSub": "OFF",
-      "title": "Take 10% Off Your Order",
+      "title": "42% Off Storewide at Dolce Vita — Refresh Your Wardrobe",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
       "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dolcevita-8883126",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Dolce Vita",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dolcevita-8854240",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Sandals, Heels and Boots at Up to 50% Off With the Summer Clearance Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2026-12-27",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -402,30 +392,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "dolcevita-8842134",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off (Storewide, Excludes Sale Items ) at Dolce Vita",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dolcevita-8842133",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off (Storewide, Excludes Sale Items ) at Dolce Vita",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "dolcevita-8817905",
       "type": "deal",
       "badge": "15%",
@@ -438,61 +404,13 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "dolcevita-8817904",
+      "id": "dolcevita-8842134",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Your Order with Dolce Vita Discount Code",
+      "title": "15% Off (Storewide, Excludes Sale Items ) at Dolce Vita",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dolcevita-8817901",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Receive 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dolcevita-8817903",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Dolce Vita Discount Code: 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dolcevita-8817900",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Save 20% at Dolce Vita",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dolcevita-8817902",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
-      "expires": "2026-12-27",
+      "expires": "2026-12-28",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -505,6 +423,18 @@
       "title": "Score 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
       "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dolcevita-8842133",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off (Storewide, Excludes Sale Items ) at Dolce Vita",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
+      "expires": "2026-12-28",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -534,11 +464,35 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "dolcevita-8817904",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Order with Dolce Vita Discount Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "dolcevita-8817896",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
       "title": "15% Off Your Order with Dolce Vita Discount Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dolcevita-8817901",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Receive 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
       "expires": "2026-12-27",
       "verified": false,
@@ -558,6 +512,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "dolcevita-8817903",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Dolce Vita Discount Code: 15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "dolcevita-8817893",
       "type": "deal",
       "badge": "15%",
@@ -570,11 +536,35 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "dolcevita-8817900",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Save 20% at Dolce Vita",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "dolcevita-8817892",
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
       "title": "Dolce Vita Coupon Code: Score 30% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dolcevita-8817902",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DolceVita.",
       "expires": "2026-12-27",
       "verified": false,

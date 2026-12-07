@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "B",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/blinds.webp",
+    "alt": "Blinds.com logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Blinds.com.",
       "expires": "2026-12-12",
       "verified": false,
-      "uses": 2,
+      "uses": 5,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
       "featured": true
     }

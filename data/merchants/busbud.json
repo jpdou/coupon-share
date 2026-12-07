@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "B",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/busbud.webp",
+    "alt": "Busbud logo"
   },
   "offers": [
     {
@@ -34,11 +36,11 @@
       "type": "deal",
       "badge": "$5",
       "badgeSub": "OFF",
-      "title": "$5 Off Sitewide",
+      "title": "$5 Off Across the Site",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Busbud.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 13,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +50,21 @@
       "badgeSub": "OFF",
       "title": "$5 Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Busbud.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "busbud-8885201",
+      "type": "deal",
+      "badge": "$54",
+      "badgeSub": "OFF",
+      "title": "$54 – Travel From NY to Toronto for Less",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Busbud.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

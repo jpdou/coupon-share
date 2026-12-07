@@ -1,7 +1,7 @@
 {
   "slug": "banana-republic",
   "name": "Banana Republic",
-  "category": "Fashion",
+  "category": "Lingerie",
   "tagline": "Banana Republic offers timeless, high-quality fashion for the discerning shopper.",
   "rating": 4.5,
   "reviews": 481,
@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "BR",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/banana-republic.webp",
+    "alt": "Banana Republic logo"
   },
   "offers": [
     {
@@ -23,23 +25,11 @@
       "badgeSub": "OFF",
       "title": "Take 30% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 46,
+      "uses": 55,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "banana-republic-8613406",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Extra 15% Off Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 36,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "banana-republic-8815579",
@@ -50,7 +40,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 23,
+      "uses": 43,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banana-republic-8613406",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Extra 15% Off Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 24,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,21 +62,9 @@
       "badgeSub": "OFF",
       "title": "Banana Republic Promo Code: 40% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 20,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banana-republic-8406705",
-      "type": "deal",
-      "badge": "$110",
-      "badgeSub": "OFF",
-      "title": "Banana Republic Coupon: $110 Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 6,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,33 +86,57 @@
       "badgeSub": "OFF",
       "title": "40% Off Your Full-Priced Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 9,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banana-republic-8406699",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Take 25% Off Your Order With Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banana-republic-8406705",
+      "type": "deal",
+      "badge": "$110",
+      "badgeSub": "OFF",
+      "title": "Banana Republic Coupon: $110 Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "banana-republic-8882788",
+      "id": "banana-republic-8406703",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Get 20% Off Your Order",
+      "title": "Take 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "banana-republic-8882787",
+      "id": "banana-republic-8406698",
       "type": "deal",
-      "badge": "40%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Take 40% off your orders",
+      "title": "Banana Republic Promo Code: Save 20% On Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -138,6 +152,42 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "banana-republic-8882788",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Get 20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banana-republic-8882787",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "Take 40% off your orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banana-republic-8815577",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Take 10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "banana-republic-8815580",
       "type": "deal",
       "badge": "20%",
@@ -150,13 +200,13 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "banana-republic-8815587",
+      "id": "banana-republic-8613408",
       "type": "deal",
-      "badge": "40%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Save 40% Off at Banana Republic",
+      "title": "15% Off Your First Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2026-12-27",
+      "expires": "2026-12-19",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,19 +218,31 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "banana-republic-8406703",
+      "id": "banana-republic-8406707",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Take 20% Off Your Order",
+      "title": "20% Off Your Purchase with Banana Republic Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banana-republic-8406704",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Banana Republic Discount Code: Save 15% On Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -190,9 +252,9 @@
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
-      "title": "Banana Republic Discount Code: Up to 40% Off Sale Items",
+      "title": "Up to 40% Off Sale Items at Banana Republic",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -203,6 +265,18 @@
       "badge": "20%",
       "badgeSub": "OFF",
       "title": "Banana Republic Promo Code: 20% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banana-republic-8815587",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "Save 40% Off at Banana Republic",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
       "expires": "2026-12-27",
       "verified": false,
@@ -228,31 +302,7 @@
       "badgeSub": "OFF",
       "title": "Save 40% Off at Banana Republic",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banana-republic-8406707",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Purchase with Banana Republic Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banana-republic-8406704",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Banana Republic Discount Code: Save 15% On Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -264,7 +314,7 @@
       "badgeSub": "OFF",
       "title": "Banana Republic Promo Code: 20% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -276,31 +326,7 @@
       "badgeSub": "OFF",
       "title": "Enjoy 20% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banana-republic-8406699",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Take 25% Off Your Order With Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banana-republic-8406698",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Banana Republic Promo Code: Save 20% On Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -312,7 +338,7 @@
       "badgeSub": "OFF",
       "title": "Take 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -324,7 +350,7 @@
       "badgeSub": "OFF",
       "title": "Take 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -349,18 +375,6 @@
       "title": "10% Off – Grab Banana Republic Storewide Deals Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
       "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banana-republic-8815577",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2026-12-27",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -469,18 +483,6 @@
       "title": "20% Off + Free Standard Shipping On First Purchase With Gap Encore Credit Card",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
       "expires": "2026-12-24",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banana-republic-8613408",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your First Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banana Republic.",
-      "expires": "2026-12-19",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

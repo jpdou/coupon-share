@@ -1,7 +1,7 @@
 {
   "slug": "cookies-kids",
   "name": "Cookie's Kids",
-  "category": "Baby & Kids",
+  "category": "Kids Clothes",
   "tagline": "Welcome to Cookie’s Kid’s, one of the world’s largest and best clothing stores for children of all ages.",
   "rating": 4.5,
   "reviews": 469,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "CK",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/cookies-kids.webp",
+    "alt": "Cookie's Kids logo"
   },
   "offers": [
     {
@@ -21,20 +23,32 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off (Storewide) (Minimum Order: $200) at CookiesKids",
+      "title": "20% Off – Enjoy Storewide Savings at CookiesKids on Orders of $200 or More",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cookie's Kids.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
     {
-      "id": "cookies-kids-8900178",
+      "id": "cookies-kids-7352224",
       "type": "deal",
-      "badge": "30%",
+      "badge": "$75",
       "badgeSub": "OFF",
-      "title": "30% Off – BOGO Storewide, Buy 2 Items Today at CookiesKids",
+      "title": "Free Standard Shipping Storewide (minimum Order $75) at CookiesKids",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Cookie's Kids.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cookies-kids-8754873",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Shop CookiesKids Storewide Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cookie's Kids.",
       "expires": "2027-01-02",
       "verified": false,
@@ -48,7 +62,7 @@
       "badgeSub": "DEAL",
       "title": "Bogo 30 Percent Off On (Storewide) (Must Order 2 Items) at CookiesKids",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cookie's Kids.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,33 +74,21 @@
       "badgeSub": "OFF",
       "title": "$30 Off Storewide (minimum Order $150) at CookiesKids",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cookie's Kids.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "cookies-kids-7352224",
+      "id": "cookies-kids-8900178",
       "type": "deal",
-      "badge": "$75",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Free Standard Shipping Storewide (minimum Order $75) at CookiesKids",
+      "title": "30% Off – BOGO Storewide, Buy 2 Items Today at CookiesKids",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cookie's Kids.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cookies-kids-8754873",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off – Shop CookiesKids Storewide Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Cookie's Kids.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

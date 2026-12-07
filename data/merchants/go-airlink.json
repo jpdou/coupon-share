@@ -1,7 +1,7 @@
 {
   "slug": "go-airlink",
   "name": "Go Airlink NYC",
-  "category": "Car & Automotive",
+  "category": "Travel",
   "tagline": "Go Airlink NYC has been moving New Yorkers between the city and its airports since 2004, and right now they're offering up to 15% off — so there's never been a better time to skip the taxi queue.",
   "rating": 4.5,
   "reviews": 478,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "GA",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/go-airlink.webp",
+    "alt": "Go Airlink NYC logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "20% Off – Save on Fast, Reliable Go Airlink NYC Transfers",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Go Airlink NYC.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,57 +38,9 @@
       "badgeSub": "OFF",
       "title": "17% Off – Book Your Transfer at Go Airlink NYC Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Go Airlink NYC.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "go-airlink-7989065",
-      "type": "deal",
-      "badge": "17%",
-      "badgeSub": "OFF",
-      "title": "17% Off Select Items at Go Airlink NYC",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Go Airlink NYC.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "go-airlink-8900627",
-      "type": "deal",
-      "badge": "17%",
-      "badgeSub": "OFF",
-      "title": "17% Off – Book Your Transfer at Go Airlink NYC Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Go Airlink NYC.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "go-airlink-8562540",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Shared Ride at Go Airlink NYC",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Go Airlink NYC.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "go-airlink-8519246",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Private Vans Booking for Stress-Free Door-to-Door Travel",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Go Airlink NYC.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,33 +50,9 @@
       "badgeSub": "OFF",
       "title": "17% Off Select Items at Go Airlink NYC",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Go Airlink NYC.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "go-airlink-8480440",
-      "type": "deal",
-      "badge": "19%",
-      "badgeSub": "OFF",
-      "title": "19% Off Private Vans at Go Airlink NYC",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Go Airlink NYC.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "go-airlink-8845616",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Private Sedans, SUVs, and Vans at Go Airlink NYC",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Go Airlink NYC.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -138,6 +68,54 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "go-airlink-8900627",
+      "type": "deal",
+      "badge": "17%",
+      "badgeSub": "OFF",
+      "title": "17% Off – Book Your Transfer at Go Airlink NYC Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Go Airlink NYC.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "go-airlink-7989065",
+      "type": "deal",
+      "badge": "17%",
+      "badgeSub": "OFF",
+      "title": "17% Off Select Items at Go Airlink NYC",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Go Airlink NYC.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "go-airlink-8480440",
+      "type": "deal",
+      "badge": "19%",
+      "badgeSub": "OFF",
+      "title": "19% Off Private Vans at Go Airlink NYC",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Go Airlink NYC.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "go-airlink-8845616",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Private Sedans, SUVs, and Vans at Go Airlink NYC",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Go Airlink NYC.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "go-airlink-8845617",
       "type": "deal",
       "badge": "17%",
@@ -146,7 +124,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Go Airlink NYC.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 5,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -174,6 +152,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "go-airlink-8562540",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Shared Ride at Go Airlink NYC",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Go Airlink NYC.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "go-airlink-8519249",
       "type": "deal",
       "badge": "10%",
@@ -182,7 +172,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Go Airlink NYC.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 5,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -207,6 +197,18 @@
       "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "go-airlink-8519246",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Private Vans Booking for Stress-Free Door-to-Door Travel",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Go Airlink NYC.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

@@ -13,33 +13,23 @@
   "returns": "",
   "logo": {
     "text": "C",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/claires.jpg",
+    "alt": "Claire's logo"
   },
   "offers": [
-    {
-      "id": "claires-8613667",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Using Code: Claire's Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "claires-8882998",
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
-      "title": "Claire's Discount Code to Take 40% Off",
+      "title": "40% Off – Use a Claire's Discount Code Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "claires-8753867",
@@ -48,7 +38,19 @@
       "badgeSub": "OFF",
       "title": "50% Off – Shop Claire's Now and Save on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "claires-8613667",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Using Code: Claire's Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
+      "expires": "2026-12-19",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,9 +62,9 @@
       "badgeSub": "OFF",
       "title": "Get 5% Off with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +74,9 @@
       "badgeSub": "OFF",
       "title": "Claire's Coupon Code: 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,9 +86,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Orders of Â£30+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +98,9 @@
       "badgeSub": "OFF",
       "title": "Claire's Coupon: 10% Off Any Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "Get Extra 30% Off Any Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "$10 Off Your Order of $30 or More",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +134,9 @@
       "badgeSub": "OFF",
       "title": "$10 Off Orders of $30 or More",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +146,9 @@
       "badgeSub": "OFFER",
       "title": "Take Â£50 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,9 +158,9 @@
       "badgeSub": "OFF",
       "title": "Claire's Prom Code: Take 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,9 +170,9 @@
       "badgeSub": "OFF",
       "title": "99% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,7 +182,31 @@
       "badgeSub": "OFF",
       "title": "Claire's Coupon: 50% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "claires-8817029",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off Orders of $30 or More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "claires-8817028",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Take Â£50 Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
+      "expires": "2026-12-27",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -230,7 +256,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -282,30 +308,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "claires-8817029",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off Orders of $30 or More",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "claires-8817028",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Take Â£50 Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "claires-8613666",
       "type": "deal",
       "badge": "15%",
@@ -314,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 6,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Claire's.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

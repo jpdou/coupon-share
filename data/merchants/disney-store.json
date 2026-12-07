@@ -13,22 +13,11 @@
   "returns": "30-day returns",
   "logo": {
     "text": "DS",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/disney-store.webp",
+    "alt": "Disney Store logo"
   },
   "offers": [
-    {
-      "id": "disney-store-8806174",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Shop Cyber Monday Deals at Disney Store: Take 25% Off Sitewide Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 25,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "disney-store-8714973",
       "type": "deal",
@@ -38,20 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 14,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "disney-store-8806178",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Shop Cyber Monday Deals at Disney Store and Save 25%",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 15,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "disney-store-8817841",
@@ -60,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "Extra 25% Off Select Merchandise at Disney Store with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,19 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "disney-store-8774706",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Disney Store Coupon: Extra 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,7 +62,55 @@
       "badgeSub": "OFFER",
       "title": "Get Free Delivery On Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "disney-store-8842126",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Disney Store Promo Code: Save 25% Off on Orders $125+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "disney-store-8896326",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off - Redeem Now for Instant Savings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "disney-store-8738085",
+      "type": "deal",
+      "badge": "35%",
+      "badgeSub": "OFF",
+      "title": "Up to 35% Off – Discount Applied to Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "disney-store-8896327",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop Disney Store Dresses Now (Min $75)",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -114,13 +128,85 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "disney-store-8817840",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Free Gift on Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "disney-store-8636049",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Claim Up to 10% Off at Disney Store Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "disney-store-8560083",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Free The Mandalorian Lithograph Set",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "disney-store-8476714",
+      "type": "deal",
+      "badge": "$12",
+      "badgeSub": "OFF",
+      "title": "$12 Off Select Star Wars Items (minimum Order $100) at Disney Store",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "disney-store-8073990",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Dresses (Minimum Order: $75) at Disney Store",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "disney-store-8410908",
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "GIFT",
       "title": "Free Gift on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "disney-store-8410907",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "Free Black Widow Coin at Disney Store With $25+ Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,69 +218,9 @@
       "badgeSub": "OFF",
       "title": "shopDisney Promo Code: Up to 20% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "disney-store-8896326",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 10% Discount Using Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "disney-store-8476714",
-      "type": "deal",
-      "badge": "$12",
-      "badgeSub": "OFF",
-      "title": "$12 Off Select Star Wars Items (minimum Order $100) at Disney Store",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "disney-store-8073990",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Dresses (Minimum Order: $75) at Disney Store",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "disney-store-8410907",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "Free Black Widow Coin at Disney Store With $25+ Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "disney-store-8842126",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Disney Store Promo Code: Save 25% Off on Orders $125+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -202,23 +228,23 @@
       "type": "deal",
       "badge": "$12",
       "badgeSub": "OFF",
-      "title": "$12 Off Select Star Wars Items (minimum Order $100) at Disney Store",
+      "title": "$12 Off – Shop Select Star Wars Items When You Spend $100 at Disney Store",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "disney-store-8896327",
+      "id": "disney-store-8774706",
       "type": "deal",
-      "badge": "20%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "20% Off Dresses (Minimum Order: $75) at Disney Store",
+      "title": "Disney Store Coupon: Extra 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -230,7 +256,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -239,18 +265,6 @@
       "badge": "20%",
       "badgeSub": "OFF",
       "title": "20% Off – Bigger Savings on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "disney-store-8738085",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "Up to 35% Off – Discount Applied to Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
       "expires": "2026-12-31",
       "verified": false,
@@ -266,19 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "disney-store-8817840",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift on Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,31 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "disney-store-8636049",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Claim Up to 10% Off at Disney Store Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "disney-store-8560083",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free The Mandalorian Lithograph Set",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney Store.",
       "expires": "2028-05-26",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

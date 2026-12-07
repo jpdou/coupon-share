@@ -1,7 +1,7 @@
 {
   "slug": "disney",
   "name": "Disney+",
-  "category": "Entertainment",
+  "category": "Movies",
   "tagline": "Disney+ gives you Marvel, Star Wars, Pixar, National Geographic, FX, and decades of Disney classics — all in one place, with 4K UHD streaming included on compatible devices.",
   "rating": 4.4,
   "reviews": 499,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "D",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/disney.webp",
+    "alt": "Disney+ logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "Get $40 Off New Subscription",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney+.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 160,
+      "uses": 200,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney+.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 10,
+      "uses": 18,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +62,9 @@
       "badgeSub": "OFF",
       "title": "Get $25 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney+.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 9,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +74,9 @@
       "badgeSub": "SHIPPING",
       "title": "Disney Plus Coupon: Free Shipping on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney+.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Disney+.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 21,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

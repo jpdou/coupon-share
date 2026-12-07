@@ -1,7 +1,7 @@
 {
   "slug": "donjoy",
   "name": "DonJoy",
-  "category": "Sports & Fitness",
+  "category": "Sports Equipment",
   "tagline": "DonJoy Store is the official source for orthopedic braces, supports, and recovery gear, covering everything from knee braces and ankle braces to back supports and rehab therapy tools.",
   "rating": 4.5,
   "reviews": 470,
@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "D",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/donjoy.webp",
+    "alt": "DonJoy logo"
   },
   "offers": [
-    {
-      "id": "donjoy-7991368",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at DonJoy Store",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DonJoy.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "donjoy-7991370",
       "type": "deal",
@@ -36,10 +25,11 @@
       "badgeSub": "OFF",
       "title": "30% Off Storewide at DonJoy Store",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DonJoy.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "donjoy-8900292",
@@ -48,7 +38,19 @@
       "badgeSub": "OFF",
       "title": "30% Off – Select DonJoy Items Deliver Support, Comfort",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DonJoy.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "donjoy-7991368",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off (Storewide) at DonJoy Store",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for DonJoy.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Select Items at DonJoy Store",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DonJoy.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "20% Off (Storewide) at DonJoy Store",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DonJoy.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -82,9 +84,9 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Storewide at DonJoy Store",
+      "title": "25% Off – Save Across the DonJoy Store",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DonJoy.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at DonJoy Store",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DonJoy.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -106,23 +108,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Storewide at DonJoy Store",
+      "title": "15% Off Storewide for Trusted Support – DonJoy Store",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DonJoy.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "donjoy-8810006",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off the Top-Selling FullStop Knee Brace - Cyber Monday Pick",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DonJoy.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

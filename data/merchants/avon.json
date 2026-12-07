@@ -13,9 +13,24 @@
   "returns": "45-day returns",
   "logo": {
     "text": "A",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/avon.webp",
+    "alt": "Avon logo"
   },
   "offers": [
+    {
+      "id": "avon-8406542",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Enjoy Free Delivery on Your Purchase at Avon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "avon-8559521",
       "type": "deal",
@@ -25,9 +40,8 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "avon-7988022",
@@ -36,21 +50,33 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Avon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "avon-8559525",
+      "id": "avon-8915063",
       "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take 20% Off Sitewide at Avon on $40+ Orders",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "$40+ Orders — Free Shipping, Save on Delivery",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
-      "expires": "2026-12-15",
+      "expires": "2026-12-16",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "avon-8915062",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "20% Off – $75+ Orders with Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
+      "expires": "2026-12-16",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,33 +86,9 @@
       "badgeSub": "OFF",
       "title": "Save 15% on Any Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "avon-8774341",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off With This Avon Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "avon-8406542",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Enjoy Free Delivery on Your Purchase at Avon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +98,9 @@
       "badgeSub": "OFF",
       "title": "Avon Discount Code: Take 10% Off Orders Over $60",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Avon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,21 +122,21 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Avon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "avon-8904463",
+      "id": "avon-8774341",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "$25+ Free Shipping – Save on Everyday Orders",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off With This Avon Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
-      "expires": "2026-12-06",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -145,42 +147,6 @@
       "title": "Claim Avon Free Shipping — Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-31",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "avon-8876746",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "5-Pc Gift with $75+ and Free Shipping for Cyber Monday",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
-      "expires": "2026-12-06",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "avon-8841440",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Receive 10% Off Your Order at Avon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "avon-8841441",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Up to 10% Off Your Purchase w/ Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
-      "expires": "2026-12-28",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -218,7 +184,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "avon-8841440",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Receive 10% Off Your Order at Avon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "avon-8841441",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Up to 10% Off Your Purchase w/ Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -242,7 +232,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +244,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 9,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +256,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,19 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "avon-8741176",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "$40+ - Enjoy A Free 3-Pc Gift And Free Shipping This Black Friday",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
-      "expires": "2026-12-06",
-      "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +412,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "avon-8559525",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Take 20% Off Sitewide at Avon on $40+ Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 44,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Avon.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

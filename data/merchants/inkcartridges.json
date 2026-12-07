@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "I",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/inkcartridges.jpg",
+    "alt": "InkCartridges.com logo"
   },
   "offers": [
     {
@@ -21,48 +23,36 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Ink Cartridges Promo Code: 20% Off Your Order",
+      "title": "20% Off Your Ink Cartridge Order—Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
     {
-      "id": "inkcartridges-8415812",
+      "id": "inkcartridges-8883543",
+      "type": "deal",
+      "badge": "22%",
+      "badgeSub": "OFF",
+      "title": "22% Off – Save on Your Ink Cartridge Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "inkcartridges-8883542",
       "type": "deal",
       "badge": "18%",
       "badgeSub": "OFF",
-      "title": "Ink Cartridges Coupon: 18% Off Your Purchase",
+      "title": "18% Discount Applied at Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "inkcartridges-8415811",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Take 14% Off at Ink Cartridges Plus Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "inkcartridges-8897197",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Compatible Printer Cartridges at InkCartridges.com",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Compatible Printer Cartridges at InkCartridges.com",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,9 +74,33 @@
       "badgeSub": "OFF",
       "title": "Ink Cartridges Coupon: Save 20% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "inkcartridges-8415812",
+      "type": "deal",
+      "badge": "18%",
+      "badgeSub": "OFF",
+      "title": "Ink Cartridges Coupon: 18% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "inkcartridges-8415811",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Take 14% Off at Ink Cartridges Plus Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,7 +110,7 @@
       "badgeSub": "OFF",
       "title": "Take 16% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,21 +122,9 @@
       "badgeSub": "OFF",
       "title": "Ink Cartridges Coupon: 10% Off Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "inkcartridges-8883543",
-      "type": "deal",
-      "badge": "22%",
-      "badgeSub": "OFF",
-      "title": "Ink Cartridges Coupon: 22% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,7 +134,7 @@
       "badgeSub": "SHIPPING",
       "title": "17% Off Compatible Printer Cartridges + Free Shipping At Ink Cartridges",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "18% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,21 +158,9 @@
       "badgeSub": "OFF",
       "title": "Ink Cartridges 10% Off Compatible Printer Cartridges Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "inkcartridges-8883542",
-      "type": "deal",
-      "badge": "18%",
-      "badgeSub": "OFF",
-      "title": "18% Off at Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,9 +170,21 @@
       "badgeSub": "OFF",
       "title": "17% Off Compatible and 5% Off Name-Brand Printer Cartridges at Ink Cartridges",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "inkcartridges-8897197",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Reliable Compatible Printer Cartridges for Cleaner, Longer Prints at InkCartridges.com",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -194,7 +196,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -218,7 +220,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -230,7 +232,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -242,7 +244,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +256,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for InkCartridges.com.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

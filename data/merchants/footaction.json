@@ -1,7 +1,7 @@
 {
   "slug": "footaction",
   "name": "Footaction",
-  "category": "Fashion",
+  "category": "Sneakers",
   "tagline": "Footaction is the No.1 destination for athletically inspired shoes and fitness apparel.",
   "rating": 4.5,
   "reviews": 454,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "F",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/footaction.webp",
+    "alt": "Footaction logo"
   },
   "offers": [
     {

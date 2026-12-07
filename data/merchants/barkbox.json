@@ -1,7 +1,7 @@
 {
   "slug": "barkbox",
   "name": "BarkBox",
-  "category": "Home & Living",
+  "category": "Pets",
   "tagline": "BarkBox delivers monthly themed boxes packed with 2 original toys, 2 all-natural treat bags, and 1 quality chew—worth over $40 in value.",
   "rating": 4.5,
   "reviews": 479,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "B",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/barkbox.webp",
+    "alt": "BarkBox logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 20,
+      "uses": 32,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 11,
+      "uses": 23,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "barkbox-8899876",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – BarkBox Delivers Curated Toys And Treats For Happier Dogs",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,79 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "barkbox-8615532",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off Seasonal BarkBox",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
-      "expires": "2026-12-17",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "barkbox-8615534",
-      "type": "deal",
-      "badge": "$7",
-      "badgeSub": "OFF",
-      "title": "$7 1st Pup Box With Subscription",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
-      "expires": "2026-12-17",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "barkbox-8376499",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off One Box at BarkBox",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "barkbox-8899876",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off (Storewide) at BarkBox",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "barkbox-8899875",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at BarkBox",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "barkbox-8845122",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off One Box at BarkBox",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,19 +76,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "barkbox-8376502",
+      "id": "barkbox-8376499",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off One Box at BarkBox",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "barkbox-8899875",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Select Items at BarkBox",
+      "title": "10% Off – Save on BarkBox for Happier Dogs",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-02",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,93 +110,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at BarkBox",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "barkbox-7988095",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off Select Items at BarkBox",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "barkbox-8479787",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at BarkBox",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "barkbox-8845120",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off Select Items at BarkBox",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "barkbox-8845121",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at BarkBox",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "barkbox-8845123",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Select Items at BarkBox",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "barkbox-8699729",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off - Delight Your Dog with BarkBox Toys",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
-      "expires": "2026-12-25",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "barkbox-8699728",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off - Shop BarkBox Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
-      "expires": "2026-12-25",
-      "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -258,6 +128,54 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "barkbox-8615532",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off Seasonal BarkBox",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
+      "expires": "2026-12-17",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "barkbox-7988095",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off Select Items at BarkBox",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "barkbox-8479787",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide at BarkBox",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "barkbox-8699729",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off - Delight Your Dog with BarkBox Toys",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
+      "expires": "2026-12-25",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "barkbox-8699726",
       "type": "deal",
       "badge": "$10",
@@ -266,7 +184,91 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
       "expires": "2026-12-25",
       "verified": false,
-      "uses": 17,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "barkbox-8615534",
+      "type": "deal",
+      "badge": "$7",
+      "badgeSub": "OFF",
+      "title": "$7 1st Pup Box With Subscription",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
+      "expires": "2026-12-17",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "barkbox-8376502",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Select Items at BarkBox",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "barkbox-8845120",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off Select Items at BarkBox",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "barkbox-8845122",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off One Box at BarkBox",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "barkbox-8845121",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide at BarkBox",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "barkbox-8845123",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Select Items at BarkBox",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "barkbox-8699728",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off - Shop BarkBox Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
+      "expires": "2026-12-25",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for BarkBox.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 6,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

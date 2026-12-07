@@ -1,7 +1,7 @@
 {
   "slug": "hostgator",
   "name": "Hostgator.com",
-  "category": "Hostgator.com",
+  "category": "Other",
   "tagline": "HostGator's making web hosting ridiculously affordable with up to 73% off your first term across their hosting plans.",
   "rating": 4.5,
   "reviews": 484,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "H",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/hostgator.webp",
+    "alt": "Hostgator.com logo"
   },
   "offers": [
     {
@@ -23,23 +25,11 @@
       "badgeSub": "OFF",
       "title": "Save Up to 15% with HostGator Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hostgator.com.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "hostgator-8820175",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "HostGator Up to 15% Off with Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hostgator.com.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "hostgator-8646755",
@@ -61,6 +51,18 @@
       "title": "Up To 70% Off Your Hosting Plan with HostGator Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hostgator.com.",
       "expires": "2026-12-19",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hostgator-8820175",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "HostGator Up to 15% Off with Discount Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hostgator.com.",
+      "expires": "2026-12-27",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

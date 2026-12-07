@@ -1,7 +1,7 @@
 {
   "slug": "audible",
   "name": "Audible",
-  "category": "Entertainment",
+  "category": "Books Magazines",
   "tagline": "Audible is making it very easy to say yes right now.",
   "rating": 4.5,
   "reviews": 456,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "A",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/audible.jpg",
+    "alt": "Audible logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 20,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 12,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "Audible Coupon: 50% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 7,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "Free $10 Audible Audiobook Credit: - enter code The post...",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -70,33 +72,21 @@
       "type": "deal",
       "badge": "$20",
       "badgeSub": "OFF",
-      "title": "3 Months Free + $20 Audible Credit at Audible.com\\r\\n(Code In The Link)",
+      "title": "3 Months Free - $20 Audible Credit to Start Listening at Audible.com",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "audible-8406396",
-      "type": "deal",
-      "badge": "60%",
-      "badgeSub": "OFF",
-      "title": "Save 60% Off With This Audible Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "audible-8815402",
+      "id": "audible-8406395",
       "type": "deal",
       "badge": "60%",
       "badgeSub": "OFF",
       "title": "Take 60% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +98,19 @@
       "badgeSub": "OFF",
       "title": "50% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "audible-8406401",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Audible Coupon Code: Take Extra 10% Off Any Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,17 +122,29 @@
       "badgeSub": "OFFER",
       "title": "Audible Promo Code: Get Audiobook Free Trial",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "audible-8815399",
+      "id": "audible-8815402",
       "type": "deal",
-      "badge": "50%",
+      "badge": "60%",
       "badgeSub": "OFF",
-      "title": "Take 50% Off Your Purchase",
+      "title": "Take 60% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "audible-8815405",
+      "type": "deal",
+      "badge": "$2",
+      "badgeSub": "OFF",
+      "title": "Audible Promo Code: $2 Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
       "expires": "2026-12-27",
       "verified": false,
@@ -142,11 +156,11 @@
       "type": "deal",
       "badge": "$5",
       "badgeSub": "OFF",
-      "title": "$5 Off Use Referral Link and Sign up for an Audible Standard Free Trial or Membership and Get $5 ...",
+      "title": "$5 Off – Referral Link Offer For Audible Standard Free Trial Or Membership",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 3,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,21 +170,9 @@
       "badgeSub": "OFF",
       "title": "$0.99 Per Month with Audible Discount",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "audible-8406401",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Audible Coupon Code: Take Extra 10% Off Any Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,9 +182,9 @@
       "badgeSub": "OFF",
       "title": "$2 Off Using Audible Coupon Code Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 6,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "Membership for $0.50",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "Audible Promo Code: $2 Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,21 +218,21 @@
       "badgeSub": "OFF",
       "title": "Save Up to 10% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "audible-8406395",
+      "id": "audible-8406396",
       "type": "deal",
       "badge": "60%",
       "badgeSub": "OFF",
-      "title": "Take 60% Off Your Purchase",
+      "title": "Save 60% Off With This Audible Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -240,7 +242,7 @@
       "badgeSub": "OFF",
       "title": "Take 5% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -252,7 +254,7 @@
       "badgeSub": "OFF",
       "title": "Take 50% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -264,7 +266,7 @@
       "badgeSub": "OFFER",
       "title": "Audible Coupon Code: Get Free Trial on How to Win Friends and Influence People",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -276,9 +278,21 @@
       "badgeSub": "OFF",
       "title": "Audible Promo Code: Get Up to 25% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "audible-8815399",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Take 50% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -342,18 +356,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "audible-8815405",
-      "type": "deal",
-      "badge": "$2",
-      "badgeSub": "OFF",
-      "title": "Audible Promo Code: $2 Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "audible-8815404",
       "type": "deal",
       "badge": "10%",
@@ -374,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Audible.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 5,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

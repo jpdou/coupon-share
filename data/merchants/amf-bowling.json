@@ -1,7 +1,7 @@
 {
   "slug": "amf-bowling",
   "name": "AMF Bowling Co.",
-  "category": "Attractions",
+  "category": "Bowling",
   "tagline": "AMF Bowling coupons start with 20% off bowling reservations, and the walk-in deals keep rolling.",
   "rating": 4.5,
   "reviews": 451,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "AB",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/amf-bowling.jpg",
+    "alt": "AMF Bowling Co. logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AMF Bowling Co..",
       "expires": "2027-11-29",
       "verified": false,
-      "uses": 5,
+      "uses": 7,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
       "featured": true
     },
@@ -37,18 +39,6 @@
       "title": "Discover a Fall Birthday Party Where the Birthday Star Bowls Free",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AMF Bowling Co..",
       "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "amf-bowling-8851642",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Explore a Holiday Party at AMF Bowling and Save 10% With Cyber Monday Booking",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AMF Bowling Co..",
-      "expires": "2026-12-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -62,19 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AMF Bowling Co..",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "amf-bowling-8851641",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Cyber Monday: Discover 20% Off Bowling Lane Reservations This Thanksgiving Week",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AMF Bowling Co..",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 2,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

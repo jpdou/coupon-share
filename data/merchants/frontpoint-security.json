@@ -1,7 +1,7 @@
 {
   "slug": "frontpoint-security",
   "name": "Frontpoint Security",
-  "category": "Internet",
+  "category": "Electronics",
   "tagline": "Keep what matters most safe and protected with Frontpoint Security.",
   "rating": 4.5,
   "reviews": 474,
@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "FS",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/frontpoint-security.jpg",
+    "alt": "Frontpoint Security logo"
   },
   "offers": [
-    {
-      "id": "frontpoint-security-8900528",
-      "type": "deal",
-      "badge": "$99",
-      "badgeSub": "OFF",
-      "title": "Free 2-Day Shipping - Protect Your Home Faster on Select Items $99+ at Frontpoint Security",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Frontpoint Security.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "frontpoint-security-7352665",
       "type": "deal",
@@ -39,6 +28,19 @@
       "expires": "2026-12-15",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "frontpoint-security-8900528",
+      "type": "deal",
+      "badge": "$99",
+      "badgeSub": "OFF",
+      "title": "Free 2-Day Shipping - Protect Your Home Faster on Select Items $99+ at Frontpoint Security",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Frontpoint Security.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "Free 2day Shipping Select Items (minimum Order $99) at Frontpoint Security",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Frontpoint Security.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

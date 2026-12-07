@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "H",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/hairprint.webp",
+    "alt": "Hairprint logo"
   },
   "offers": [
-    {
-      "id": "hairprint-7992015",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off (Storewide) at Hairprint",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hairprint.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "hairprint-8901346",
       "type": "deal",
@@ -38,20 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hairprint.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hairprint-8332668",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Hairprint Storewide for Fuller-Looking Hair",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hairprint.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "hairprint-8481204",
@@ -60,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "15% Off (Storewide) at Hairprint",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hairprint.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +52,67 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hairprint.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hairprint-7353615",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Storewide at Hairprint",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hairprint.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hairprint-7353613",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Storewide at Hairprint",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hairprint.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hairprint-8649913",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off (Storewide) at Hairprint",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hairprint.",
+      "expires": "2026-12-10",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hairprint-7992015",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off (Storewide) at Hairprint",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hairprint.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "hairprint-8332668",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Hairprint Storewide for Fuller-Looking Hair",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hairprint.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -102,35 +140,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "hairprint-7353615",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Hairprint",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hairprint.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "hairprint-8257804",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Hairprint for Fuller, Natural-Looking Hair",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hairprint.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hairprint-7353613",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Hairprint",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hairprint.",
       "expires": "2026-12-22",
       "verified": false,
@@ -167,18 +181,6 @@
       "badge": "10%",
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Hairprint",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Hairprint.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "hairprint-8649913",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at Hairprint",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Hairprint.",
       "expires": "2026-12-10",
       "verified": false,

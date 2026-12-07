@@ -13,42 +13,44 @@
   "returns": "",
   "logo": {
     "text": "CA",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/covers-and-all.webp",
+    "alt": "Covers & All logo"
   },
   "offers": [
     {
-      "id": "covers-and-all-8883063",
+      "id": "covers-and-all-8853604",
       "type": "deal",
-      "badge": "25%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Receive 25% Off Select Items Sitewide",
+      "title": "Join the Covers & All Newsletter for 20% Off and Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2027-01-03",
+      "expires": "2026-12-27",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
     {
-      "id": "covers-and-all-8883062",
+      "id": "covers-and-all-8560001",
       "type": "deal",
-      "badge": "22%",
+      "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Covers & All Coupon: 22% Off",
+      "title": "Receive 25% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2027-01-03",
+      "expires": "2026-12-15",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "covers-and-all-8896186",
+      "id": "covers-and-all-8560000",
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Covers & All Coupon: 30% Off Your Order",
+      "title": "Up To 30% Off Your Purchase At Covers & All",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2027-01-03",
+      "expires": "2026-12-15",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,9 +62,93 @@
       "badgeSub": "OFF",
       "title": "BFCM Sale! 35% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "covers-and-all-8883063",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Selected Items Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "covers-and-all-8409939",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Take 30% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "covers-and-all-8409937",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Take 15% Off Any Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "covers-and-all-8409936",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Order of $50+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "covers-and-all-8883062",
+      "type": "deal",
+      "badge": "22%",
+      "badgeSub": "OFF",
+      "title": "22% Off Covers & All",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "covers-and-all-8896186",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Shop Covers & All Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "covers-and-all-8409935",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "25% Off + Free Gift on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +158,9 @@
       "badgeSub": "OFF",
       "title": "30% Off Storewide at Covers And All: Refresh Your Home For Less",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "25% Off Storewide at Covers And All",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,9 +182,9 @@
       "badgeSub": "OFF",
       "title": "22% Off Storewide at Covers And All",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +194,9 @@
       "badgeSub": "OFF",
       "title": "30% Off (Storewide) at Covers And All",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +206,9 @@
       "badgeSub": "OFF",
       "title": "22% Off Storewide at Covers And All",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +218,9 @@
       "badgeSub": "OFF",
       "title": "25% Off Storewide at Covers And All",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,7 +230,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Covers And All for Worry-Free Protection",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,9 +242,9 @@
       "badgeSub": "OFF",
       "title": "$20 Off Storewide at Covers And All",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,57 +254,9 @@
       "badgeSub": "OFF",
       "title": "35% Off Storewide at Covers And All",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "covers-and-all-8409939",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Take 30% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "covers-and-all-8409937",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Take 15% Off Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "covers-and-all-8409936",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Order of $50+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "covers-and-all-8409935",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "25% Off + Free Gift on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -230,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -242,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -301,30 +339,6 @@
       "title": "25% Off + Free Gift on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
       "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "covers-and-all-8853604",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Join the Covers & All Newsletter for 20% Off and Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "covers-and-all-8853602",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "Cyber Monday Brings 35% Off Sitewide for Your Covers & All Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2026-12-07",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -362,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -626,7 +640,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -733,30 +747,6 @@
       "title": "Take 25% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
       "expires": "2026-12-19",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "covers-and-all-8560001",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Receive 25% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "covers-and-all-8560000",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Up To 30% Off Your Purchase At Covers & All",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Covers & All.",
-      "expires": "2026-12-15",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

@@ -9,11 +9,13 @@
   "website": "carsondellosa.com",
   "websiteUrl": "https://www.carsondellosa.com",
   "founded": 1977,
-  "shipping": "Free Shipping on Your Purchase",
+  "shipping": "",
   "returns": "30-day returns",
   "logo": {
     "text": "CD",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/carsondellosa.jpg",
+    "alt": "Carson Dellosa Publishing Group logo"
   },
   "offers": [
     {
@@ -30,13 +32,25 @@
       "featured": true
     },
     {
+      "id": "carsondellosa-8895950",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Get Free Shipping on Your Purchase Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "carsondellosa-8408806",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
       "title": "20% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -48,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "Save 15% at Carson-Dellosa",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "Flash Sale! 31% Off Clearance",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,7 +86,7 @@
       "badgeSub": "OFF",
       "title": "20% Off With Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -82,9 +96,9 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "GIFT",
-      "title": "Free Gift On Your Order",
+      "title": "Enjoy a Free Gift with Every Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,7 +110,7 @@
       "badgeSub": "OFF",
       "title": "10% Off at Carson-Dellosa with Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "Save 10% Off $30+ At Carson-Dellosa",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "Carson-Dellosa Coupon: Extra 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "Carson-Dellosa 20% Off Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "50% Off Ebooks at Carson-Dellosa with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +170,7 @@
       "badgeSub": "GIFT",
       "title": "Get Free Gift With Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "Carson-Dellosa Promo Code - Save 10% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "30% Off Using Carson-Dellosa Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "10% Off with Carson-Dellosa Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,7 +218,7 @@
       "badgeSub": "OFF",
       "title": "Grab 10% Off On Chosen Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,7 +230,7 @@
       "badgeSub": "OFF",
       "title": "Carson-Dellosa Coupon- 10% Off Storewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,7 +242,7 @@
       "badgeSub": "OFF",
       "title": "Carson-Dellosa Promo Code: $3 Price on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -238,9 +252,9 @@
       "type": "deal",
       "badge": "$20",
       "badgeSub": "OFF",
-      "title": "Carson-Dellosa Coupon: Up to $20 Off Your Order",
+      "title": "$20 Off – Stretch Your Classroom Budget with Carson-Dellosa",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -252,7 +266,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Order with Carson-Dellosa Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -264,7 +278,7 @@
       "badgeSub": "OFF",
       "title": "Carson-Dellosa Coupon: 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -276,19 +290,7 @@
       "badgeSub": "OFF",
       "title": "Take Up to 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "carsondellosa-8895950",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping on Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -300,7 +302,7 @@
       "badgeSub": "OFF",
       "title": "Spend $1 With Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -310,23 +312,11 @@
       "type": "deal",
       "badge": "$8",
       "badgeSub": "OFF",
-      "title": "Carson-Dellosa Promo Code: Get Bulletin Board Set for $8",
+      "title": "$8 – Grab Carson-Dellosa Bulletin Board Set Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "carsondellosa-8895956",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -334,7 +324,7 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Sitewide",
+      "title": "15% Off – Shop Now and Save",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
       "expires": "2027-01-02",
       "verified": false,
@@ -346,7 +336,7 @@
       "type": "deal",
       "badge": "31%",
       "badgeSub": "OFF",
-      "title": "Flash Sale! 31% Off Clearance",
+      "title": "31% Off – Refresh Your Wardrobe for Less",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
       "expires": "2027-01-02",
       "verified": false,
@@ -354,11 +344,23 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "carsondellosa-8895956",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop Now and Save Big",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "carsondellosa-8895953",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off With Code",
+      "title": "20% Off – Instant Savings on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
       "expires": "2027-01-02",
       "verified": false,
@@ -386,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Carson Dellosa Publishing Group.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

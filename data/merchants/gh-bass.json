@@ -13,9 +13,24 @@
   "returns": "60-day returns",
   "logo": {
     "text": "GB",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/gh-bass.jpg",
+    "alt": "G.H. Bass & Co. logo"
   },
   "offers": [
+    {
+      "id": "gh-bass-8896802",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Claim Your Extra Discount Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "gh-bass-8413556",
       "type": "deal",
@@ -23,46 +38,9 @@
       "badgeSub": "OFF",
       "title": "$20 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "gh-bass-8896802",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 30% Additional Discount On Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "gh-bass-8413543",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Use This Promo Code for 25% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "gh-bass-8715345",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Shop Sale Items Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 2,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,19 +50,31 @@
       "badgeSub": "OFF",
       "title": "30% Off Full Priced Items at G. H. Bass & Co",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "gh-bass-8332525",
+      "id": "gh-bass-8413543",
       "type": "deal",
-      "badge": "15%",
+      "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Take 15% Off Your Order",
+      "title": "Use This Promo Code for 25% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "gh-bass-8413551",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Score Up to 10% Off Your Purchase at G.H. Bass",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -94,21 +84,21 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "G.H. Bass Coupon: 20% Off Your Order",
+      "title": "20% Off – Shop G.H. Bass Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "gh-bass-8896801",
+      "id": "gh-bass-8477124",
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
       "title": "G.H. Bass 25% Off Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -126,15 +116,27 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "gh-bass-8715345",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop Sale Items Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "gh-bass-8413554",
       "type": "deal",
       "badge": "50%",
       "badgeSub": "OFF",
       "title": "Get Up to 50% Off Select Styles with Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,21 +146,21 @@
       "badgeSub": "OFF",
       "title": "Get 25% Discount On Selected Styles",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "gh-bass-8413551",
+      "id": "gh-bass-8477125",
       "type": "deal",
-      "badge": "10%",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Score Up to 10% Off Your Purchase at G.H. Bass",
+      "title": "Enjoy 30% Additional Discount On Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,9 +170,9 @@
       "badgeSub": "OFF",
       "title": "25% Off on Outdoor Gear",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,9 +182,9 @@
       "badgeSub": "OFF",
       "title": "Enjoy 15% Discount Using Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,9 +194,9 @@
       "badgeSub": "OFF",
       "title": "Enjoy 40% Savings With Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,9 +206,9 @@
       "badgeSub": "OFF",
       "title": "Score Up to 5% Off Your Purchase Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,9 +218,9 @@
       "badgeSub": "OFF",
       "title": "Get 35% Off Selected And 20% Off All, Free Us Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -228,9 +230,33 @@
       "badgeSub": "OFF",
       "title": "25% Off Your Order of $50+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "gh-bass-8896801",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – G.H. Bass Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2027-01-02",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "gh-bass-8332525",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Take 15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -242,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 15,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 7,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 10,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 20,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for G.H. Bass & Co..",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

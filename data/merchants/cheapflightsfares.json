@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "C",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/cheapflightsfares.jpg",
+    "alt": "Cheapflightsfares logo"
   },
   "offers": [
-    {
-      "id": "cheapflightsfares-8376880",
-      "type": "deal",
-      "badge": "$80",
-      "badgeSub": "OFF",
-      "title": "$80 Off Group Flights (Scroll Down To Click On Group Flights Gett Offer) at Cheapflightsfares",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheapflightsfares.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "cheapflightsfares-8727479",
       "type": "deal",
@@ -38,8 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheapflightsfares.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "cheapflightsfares-8519081",
@@ -49,6 +39,18 @@
       "title": "Get $30 Off Flights Now - Members Only, Min Order $20 at Cheapflightsfares",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheapflightsfares.",
       "expires": "2026-12-08",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cheapflightsfares-8376880",
+      "type": "deal",
+      "badge": "$80",
+      "badgeSub": "OFF",
+      "title": "$80 Off Group Flights (Scroll Down To Click On Group Flights Gett Offer) at Cheapflightsfares",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheapflightsfares.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -62,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheapflightsfares.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -1,7 +1,7 @@
 {
   "slug": "hertz",
   "name": "Hertz",
-  "category": "Car & Automotive",
+  "category": "Travel",
   "tagline": "Hertz offers top-quality car rentals for every journey, from compact cars to luxury vehicles.",
   "rating": 4.5,
   "reviews": 465,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "H",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/hertz.jpg",
+    "alt": "Hertz logo"
   },
   "offers": [
     {

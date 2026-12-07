@@ -13,34 +13,11 @@
   "returns": "7-day returns",
   "logo": {
     "text": "B",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/banggood.webp",
+    "alt": "Banggood.com logo"
   },
   "offers": [
-    {
-      "id": "banggood-8895572",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Discount on Product ID 2057685 for Instant Savings",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "banggood-8895561",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off Storewide (new Customers Only) at BangGood",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
     {
       "id": "banggood-8895571",
       "type": "deal",
@@ -48,31 +25,20 @@
       "badgeSub": "OFFER",
       "title": "Grab Discount on Product ID 2044833 Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
-      "id": "banggood-8895566",
+      "id": "banggood-8895567",
       "type": "deal",
       "badge": "DEAL",
       "badgeSub": "OFFER",
-      "title": "Discount On Product ID 2049996",
+      "title": "Product ID 2051399 - Discounted Price",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-8895565",
-      "type": "deal",
-      "badge": "80%",
-      "badgeSub": "OFF",
-      "title": "Up To 80% Off AI Smart Speaker Robots",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -82,11 +48,47 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Premium Crafting Supplies",
+      "title": "15% Off - Premium Crafting Supplies for Better, Faster Results",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-8895572",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Discount on Product ID 2057685 for Instant Savings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-8895566",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Grab Discount on Product ID 2049996 Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-8895565",
+      "type": "deal",
+      "badge": "80%",
+      "badgeSub": "OFF",
+      "title": "Up to 80% Off – Save on AI Smart Speaker Robots for Smarter Home Control",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -94,11 +96,11 @@
       "type": "deal",
       "badge": "DEAL",
       "badgeSub": "OFFER",
-      "title": "Save On Product ID 2053273",
+      "title": "Act Fast: Save on Product ID 2053273 Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -106,47 +108,11 @@
       "type": "deal",
       "badge": "DEAL",
       "badgeSub": "OFFER",
-      "title": "Discount On Product ID 2054207",
+      "title": "Product ID 2054207 Discount Offer",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-8895560",
-      "type": "deal",
-      "badge": "8%",
-      "badgeSub": "OFF",
-      "title": "71.8% Off Blitzhome Compact Kitchen Waste Composter 2.5l at BangGood",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-8841477",
-      "type": "deal",
-      "badge": "$36",
-      "badgeSub": "OFF",
-      "title": "$36 Off Select Items at BangGood",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-8895567",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Save On Product ID 2051399",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "$11 Off Select Items at BangGood",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,9 +134,21 @@
       "badgeSub": "OFF",
       "title": "10% Off Hb Toys R1601-r1609 Rc Car at BangGood",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-8895561",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off – New Customers Only, Shop Now at BangGood",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,9 +158,9 @@
       "badgeSub": "OFF",
       "title": "BlitzWolf BW FYE17 TWS Earbuds for $18. 99 at BangGood",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,9 +170,9 @@
       "badgeSub": "OFF",
       "title": "53. 9% Off Gamakay Tk75he V2 8k Rate Keyboard at BangGood",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,9 +182,21 @@
       "badgeSub": "OFF",
       "title": "$42 Off Select Items at BangGood",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-8895560",
+      "type": "deal",
+      "badge": "8%",
+      "badgeSub": "OFF",
+      "title": "71.8% Off Blitzhome Compact Kitchen Waste Composter 2.5l at BangGood",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "$20 Off Select Items at BangGood",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,7 +218,7 @@
       "badgeSub": "OFF",
       "title": "$36 Off Select Items at BangGood",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -240,7 +230,7 @@
       "badgeSub": "OFF",
       "title": "5% Off Select Items at BangGood",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -252,9 +242,21 @@
       "badgeSub": "OFF",
       "title": "Take 57% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-8895559",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "$20 Off – Realme Buds Air 8 TWS bluetooth 5.4 Earbuds for Clear Sound and Comfortable Fit",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -264,7 +266,7 @@
       "badgeSub": "OFF",
       "title": "Receive 6% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -276,21 +278,9 @@
       "badgeSub": "OFF",
       "title": "5% Off Your Purchase w/ Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-8895559",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "$20 Off Realme Buds Air 8 TWS bluetooth 5.4 Earbuds at BangGood",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -306,30 +296,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "banggood-8841478",
-      "type": "deal",
-      "badge": "$42",
-      "badgeSub": "OFF",
-      "title": "$42 Off Transparent Lens Cod 2044708 at BangGood",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-8841476",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off Select Items at BangGood",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "banggood-8815590",
       "type": "deal",
       "badge": "57%",
@@ -338,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +328,43 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 10,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-8841478",
+      "type": "deal",
+      "badge": "$42",
+      "badgeSub": "OFF",
+      "title": "$42 Off Transparent Lens Cod 2044708 at BangGood",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-8841476",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off Select Items at BangGood",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-8841477",
+      "type": "deal",
+      "badge": "$36",
+      "badgeSub": "OFF",
+      "title": "$36 Off Select Items at BangGood",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 18,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -534,35 +536,23 @@
       "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "banggood-5365311",
+      "id": "banggood-5357949",
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "5% off Flashlight",
+      "title": "5% OFF for DIY Electronic Kits",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2199-09-11",
+      "expires": "2050-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "banggood-5365312",
+      "id": "banggood-5357948",
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "5% off Camping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2199-09-11",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-5358002",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% OFF for Flashlight",
+      "title": "5% OFF for Electronic Accessories & Supplies",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
       "expires": "2050-12-31",
       "verified": false,
@@ -606,167 +596,23 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "banggood-5357956",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% OFF for FPV Racing Drone",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2050-12-31",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-5357951",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% OFF for Headphones & Earphones",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2050-12-31",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-5357950",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% OFF for Video Games Controller",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2050-12-31",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-5357953",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% OFF for Car Electronics",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2050-12-31",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-5357952",
-      "type": "deal",
-      "badge": "6%",
-      "badgeSub": "OFF",
-      "title": "6% OFF for Mechanical Gaming Keyboard",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2050-12-31",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-5365276",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% off DIY Electronic Kits",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2199-09-11",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-5365277",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% off Woodworking Tools.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2106-02-07",
-      "verified": false,
-      "uses": 1,
-      "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-5365304",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% off Humidifiers",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2199-09-11",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-5365305",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% off FPV Racing Drone",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2199-09-11",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-5365278",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% off Bike & Bicycle",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2199-09-11",
-      "verified": false,
-      "uses": 1,
-      "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-5365307",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% off Outdoor Recreation",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2199-09-11",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-5357949",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% OFF for DIY Electronic Kits",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2050-12-31",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "banggood-5357948",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% OFF for Electronic Accessories & Supplies",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
-      "expires": "2050-12-31",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "banggood-5357945",
       "type": "deal",
       "badge": "6%",
       "badgeSub": "OFF",
       "title": "6% OFF for Mobile Phone Chargers",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2050-12-31",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-5357956",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% OFF for FPV Racing Drone",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
       "expires": "2050-12-31",
       "verified": false,
@@ -786,11 +632,35 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "banggood-5357951",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% OFF for Headphones & Earphones",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2050-12-31",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "banggood-5357947",
       "type": "deal",
       "badge": "8%",
       "badgeSub": "OFF",
       "title": "8% OFF for Massage Appliance",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2050-12-31",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-5357950",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% OFF for Video Games Controller",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
       "expires": "2050-12-31",
       "verified": false,
@@ -810,11 +680,35 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "banggood-5357953",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% OFF for Car Electronics",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2050-12-31",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "banggood-5357941",
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
       "title": "5% OFF for Measurement & Analysis Instruments",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2050-12-31",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-5357952",
+      "type": "deal",
+      "badge": "6%",
+      "badgeSub": "OFF",
+      "title": "6% OFF for Mechanical Gaming Keyboard",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
       "expires": "2050-12-31",
       "verified": false,
@@ -856,6 +750,114 @@
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-5358002",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% OFF for Flashlight",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2050-12-31",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-5365304",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% off Humidifiers",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2199-09-11",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-5365305",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% off FPV Racing Drone",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2199-09-11",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-5365311",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% off Flashlight",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2199-09-11",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-5365307",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% off Outdoor Recreation",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2199-09-11",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-5365312",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% off Camping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2199-09-11",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-5365276",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% off DIY Electronic Kits",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2199-09-11",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-5365277",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% off Woodworking Tools.",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2106-02-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "banggood-5365278",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% off Bike & Bicycle",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Banggood.com.",
+      "expires": "2199-09-11",
+      "verified": false,
+      "uses": 0,
+      "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]
 }

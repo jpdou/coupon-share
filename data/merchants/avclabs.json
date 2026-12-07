@@ -1,7 +1,7 @@
 {
   "slug": "avclabs",
   "name": "AVCLabs",
-  "category": "Home & Living",
+  "category": "Appliances",
   "tagline": "Ready to transform your photos and videos without breaking the bank?",
   "rating": 4.5,
   "reviews": 441,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "A",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/avclabs.webp",
+    "alt": "AVCLabs logo"
   },
   "offers": [
     {
@@ -54,18 +56,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "avclabs-8716497",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off – Upgrade to AVCLabs Yearly Plan Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AVCLabs.",
-      "expires": "2026-12-14",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "avclabs-8648620",
       "type": "deal",
       "badge": "15%",
@@ -74,7 +64,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AVCLabs.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "avclabs-8716497",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off – Upgrade to AVCLabs Yearly Plan Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AVCLabs.",
+      "expires": "2026-12-14",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

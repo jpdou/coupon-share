@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "ED",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/everyday-dose.jpg",
+    "alt": "Everyday Dose logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2027-01-01",
       "verified": false,
-      "uses": 9,
+      "uses": 25,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 21,
+      "uses": 35,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "45% Off Storewide – Refresh Your Routine With Everyday Dose",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 14,
+      "uses": 21,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,19 +64,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 8,
+      "uses": 13,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "everyday-dose-7988827",
+      "id": "everyday-dose-8884874",
       "type": "deal",
-      "badge": "15%",
+      "badge": "40%",
       "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at Everyday Dose",
+      "title": "40% Off – Save Across Everyday Dose Storewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2026-12-08",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8900393",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 Off – Save Instantly on Everyday Dose Essentials",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,9 +98,69 @@
       "badgeSub": "OFF",
       "title": "45% Off Storewide – Shop Everyday Dose Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8074148",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off (Storewide) at Everyday Dose",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8900386",
+      "type": "deal",
+      "badge": "60%",
+      "badgeSub": "OFF",
+      "title": "60% Off – Refresh Your Skincare Routine with Everyday Dose",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8776204",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off Storewide – Shop Everyday Dose Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8884876",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off – Save on Everything at Everyday Dose",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8900392",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 Off – Grab Storewide Deals at Everyday Dose Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -94,33 +168,45 @@
       "type": "deal",
       "badge": "45%",
       "badgeSub": "OFF",
-      "title": "45% Off Storewide at Everyday Dose",
+      "title": "45% Off – Save on Everything at Everyday Dose",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "everyday-dose-8900384",
+      "id": "everyday-dose-8900391",
       "type": "deal",
       "badge": "45%",
       "badgeSub": "OFF",
-      "title": "45% Off – Shop Everyday Dose Storewide Now",
+      "title": "45% Off – Refresh Your Routine with Everyday Dose Storewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "everyday-dose-8255278",
+      "id": "everyday-dose-8884873",
       "type": "deal",
-      "badge": "60%",
+      "badge": "45%",
       "badgeSub": "OFF",
-      "title": "60% Off Storewide — Shop Everyday Dose Now",
+      "title": "45% Off – Save on Everything at Everyday Dose",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8900390",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off – Refresh Your Routine with Everyday Dose Storewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,19 +218,55 @@
       "badgeSub": "OFF",
       "title": "45% Off – Refresh Your Routine with Everyday Dose Storewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "everyday-dose-8776205",
+      "id": "everyday-dose-8900388",
       "type": "deal",
       "badge": "45%",
       "badgeSub": "OFF",
-      "title": "45% Off Storewide – Refresh Your Routine With Everyday Dose",
+      "title": "45% Off – Refresh Your Routine with Everyday Dose Storewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8900387",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off – All Products at Everyday Dose",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8900384",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off – Shop Everyday Dose Storewide Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8900383",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off – Refresh Your Routine with Everyday Dose Storewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,19 +278,7 @@
       "badgeSub": "OFF",
       "title": "45% Off – Shop Everyday Dose Storewide Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8900386",
-      "type": "deal",
-      "badge": "60%",
-      "badgeSub": "OFF",
-      "title": "60% Off – Refresh Your Skincare Routine with Everyday Dose",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -186,279 +296,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "everyday-dose-8776209",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off Storewide – Shop Everyday Dose Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8776208",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off Storewide – Shop Everyday Dose Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "everyday-dose-8776207",
       "type": "deal",
       "badge": "45%",
       "badgeSub": "OFF",
       "title": "45% Off Storewide – Refresh Your Routine With Everyday Dose",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8776206",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off Storewide – Shop Everyday Dose Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8845486",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off Storewide at Everyday Dose",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8884876",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off Storewide at Everyday Dose",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8900393",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "$5 Off – Save Instantly on Everyday Dose Essentials",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8900392",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "$5 Off – Grab Storewide Deals at Everyday Dose Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8884874",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "40% Off Storewide at Everyday Dose",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8900391",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off – Refresh Your Routine with Everyday Dose Storewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8884873",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off Storewide at Everyday Dose",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8900390",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off – Refresh Your Routine with Everyday Dose Storewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8900388",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off – Refresh Your Routine with Everyday Dose Storewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8900387",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off – All Products at Everyday Dose",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8377371",
-      "type": "deal",
-      "badge": "60%",
-      "badgeSub": "OFF",
-      "title": "60% Off Storewide, Stock Up on Everyday Dose Essentials",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8377372",
-      "type": "deal",
-      "badge": "60%",
-      "badgeSub": "OFF",
-      "title": "60% Off Storewide at Everyday Dose",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8776204",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off Storewide – Shop Everyday Dose Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8900383",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off – Refresh Your Routine with Everyday Dose Storewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8776203",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off Storewide – Refresh Your Routine With Everyday Dose",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8827947",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off Storewide at Everyday Dose",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8738929",
-      "type": "deal",
-      "badge": "12%",
-      "badgeSub": "OFF",
-      "title": "12% Off – Boost Daily Wellness With Everyday Dose",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8738928",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off – Shop Everyday Dose Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 13,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8738927",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off All Products at Everyday Dose",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,35 +316,155 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "everyday-dose-8738925",
+      "id": "everyday-dose-7988827",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off (Storewide) at Everyday Dose",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8255278",
+      "type": "deal",
+      "badge": "60%",
+      "badgeSub": "OFF",
+      "title": "60% Off Storewide — Shop Everyday Dose Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8845486",
       "type": "deal",
       "badge": "45%",
       "badgeSub": "OFF",
-      "title": "45% Off All Products at Everyday Dose",
+      "title": "45% Off Storewide at Everyday Dose",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2026-12-31",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "everyday-dose-8738924",
+      "id": "everyday-dose-8377371",
+      "type": "deal",
+      "badge": "60%",
+      "badgeSub": "OFF",
+      "title": "60% Off Storewide, Stock Up on Everyday Dose Essentials",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8377372",
+      "type": "deal",
+      "badge": "60%",
+      "badgeSub": "OFF",
+      "title": "60% Off Storewide at Everyday Dose",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8827947",
       "type": "deal",
       "badge": "45%",
       "badgeSub": "OFF",
-      "title": "45% Off All Products at Everyday Dose",
+      "title": "45% Off Storewide at Everyday Dose",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2026-12-31",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "everyday-dose-8738923",
+      "id": "everyday-dose-8776209",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off Storewide – Shop Everyday Dose Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8776208",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off Storewide – Shop Everyday Dose Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8776206",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off Storewide – Shop Everyday Dose Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8776205",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off Storewide – Refresh Your Routine With Everyday Dose",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8776203",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off Storewide – Refresh Your Routine With Everyday Dose",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8738929",
+      "type": "deal",
+      "badge": "12%",
+      "badgeSub": "OFF",
+      "title": "12% Off – Boost Daily Wellness With Everyday Dose",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8738928",
       "type": "deal",
       "badge": "45%",
       "badgeSub": "OFF",
@@ -510,6 +476,54 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "everyday-dose-8738927",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off All Products at Everyday Dose",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8738925",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off All Products at Everyday Dose",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8738924",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off All Products at Everyday Dose",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8738923",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off – Shop Everyday Dose Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "everyday-dose-8727529",
       "type": "deal",
       "badge": "10%",
@@ -518,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +568,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,7 +592,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -590,7 +604,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -602,7 +616,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -614,7 +628,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -626,7 +640,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -638,7 +652,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -650,19 +664,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8727522",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Keep Your Routine Affordable at Everyday Dose",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2026-12-17",
-      "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -674,7 +676,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "everyday-dose-8727522",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Keep Your Routine Affordable at Everyday Dose",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
+      "expires": "2026-12-17",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -686,7 +700,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -698,7 +712,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -710,7 +724,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -722,7 +736,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -734,7 +748,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 8,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -746,7 +760,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -758,7 +772,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -770,7 +784,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -782,7 +796,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -794,7 +808,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -806,7 +820,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -818,7 +832,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -830,7 +844,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -842,7 +856,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -854,7 +868,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -866,7 +880,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -878,7 +892,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -890,7 +904,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -902,7 +916,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -914,19 +928,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "everyday-dose-8074148",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off (Storewide) at Everyday Dose",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Everyday Dose.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 11,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

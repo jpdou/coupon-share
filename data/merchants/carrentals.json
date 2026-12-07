@@ -1,7 +1,7 @@
 {
   "slug": "carrentals",
   "name": "CarRentals",
-  "category": "Car & Automotive",
+  "category": "Travel",
   "tagline": "As part of the Expedia travel company, CarRentals.com offers a huge inventory of rental cars at discounted rates in the United States and around the world.",
   "rating": 4.5,
   "reviews": 460,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "C",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/carrentals.webp",
+    "alt": "CarRentals logo"
   },
   "offers": [
     {

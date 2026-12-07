@@ -1,7 +1,7 @@
 {
   "slug": "cheryls-cookies",
   "name": "Cheryl's",
-  "category": "Beauty",
+  "category": "Vitamins Supplements",
   "tagline": "Cheryl's is the go-to bakery for gourmet buttercream-frosted cookies, brownies, and cupcakes, and right now, the savings are as good as the treats.",
   "rating": 4.5,
   "reviews": 472,
@@ -9,13 +9,28 @@
   "website": "cheryls.com",
   "websiteUrl": "https://www.cheryls.com",
   "founded": 0,
-  "shipping": "Free Shipping on Select items.",
+  "shipping": "",
   "returns": "",
   "logo": {
     "text": "C",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/cheryls-cookies.webp",
+    "alt": "Cheryl's logo"
   },
   "offers": [
+    {
+      "id": "cheryls-cookies-8476482",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Cheryl's Cookies Coupon: 25% Off Your Entire Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "cheryls-cookies-8409191",
       "type": "deal",
@@ -23,22 +38,33 @@
       "badgeSub": "OFF",
       "title": "50% Off Entire Order of $50+ at Cheryl's Cookies",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "cheryls-cookies-8896029",
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Get 25% Off Your Purchase",
+      "title": "25% Off - Keep More Money on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
       "expires": "2027-01-02",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cheryls-cookies-8882984",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Enjoy Cheryl's Cookies for Less",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Select Items at Cheryl's Cookies",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,19 +86,7 @@
       "badgeSub": "OFF",
       "title": "Enjoy 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cheryls-cookies-8476482",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Cheryl's Cookies Coupon: 25% Off Your Entire Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "Cheryl's Cookies Coupon: 20% Off on $40+, 30% Off on $60+, and 40% Off on $80+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -94,9 +108,9 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Cheryl's Cookies Promo Code: 20% Off Your Order",
+      "title": "20% Off – Order From Cheryl's Cookies Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "Cheryl's Cookies Coupon: 25% Off Your Order of $75+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,19 +134,7 @@
       "badgeSub": "OFF",
       "title": "Cheryl's Cookies Coupon: 30% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cheryls-cookies-8882984",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Cheryl's Cookies Coupon: Get 30% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -142,9 +144,9 @@
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Take 30% Off on New Collections",
+      "title": "30% Off – Shop New Collections Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +158,7 @@
       "badgeSub": "DEAL",
       "title": "Cheryl's Cookies Coupon Code: Buy 1 Get 1 Free",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "Get 25% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,9 +182,21 @@
       "badgeSub": "OFF",
       "title": "Enjoy 10% Off Your Orders With Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "cheryls-cookies-8896030",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off - Fresh-Baked Cheryl's Cookies Delivered to Your Door",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -191,18 +205,6 @@
       "badge": "25%",
       "badgeSub": "OFF",
       "title": "Up to 25% Off Your Order at Cheryl's Cookies",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cheryls-cookies-8896030",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Cheryl's Cookies Coupon: 25% Off Your Entire Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
       "expires": "2027-01-02",
       "verified": false,
@@ -231,18 +233,6 @@
       "expires": "2026-12-08",
       "verified": false,
       "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "cheryls-cookies-8872034",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping on Select items.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
-      "expires": "2026-12-06",
-      "verified": false,
-      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 28,
+      "uses": 22,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Cheryl's.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 5,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

@@ -1,7 +1,7 @@
 {
   "slug": "cosabella",
   "name": "Cosabella",
-  "category": "Fashion",
+  "category": "Lingerie",
   "tagline": "Cosabella's current seasonal sale offers up to 50% off Italian intimates, while their Bellissima Rewards program puts cash right back in your pocket with 5-10% cashback on every purchase.",
   "rating": 4.5,
   "reviews": 439,
@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "C",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/cosabella.webp",
+    "alt": "Cosabella logo"
   },
   "offers": [
     {

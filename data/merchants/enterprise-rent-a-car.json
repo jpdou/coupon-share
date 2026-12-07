@@ -1,7 +1,7 @@
 {
   "slug": "enterprise-rent-a-car",
   "name": "Enterprise Rent-a-Car",
-  "category": "Car & Automotive",
+  "category": "Travel",
   "tagline": "Enterprise Rent-A-Car is running a strong multi-day rental deal right now — up to 15% off the base rate when you book three or more days at participating locations across the U.S.",
   "rating": 4.4,
   "reviews": 489,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "ER",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/enterprise-rent-a-car.webp",
+    "alt": "Enterprise Rent-a-Car logo"
   },
   "offers": [
     {

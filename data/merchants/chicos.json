@@ -13,7 +13,9 @@
   "returns": "60-day returns",
   "logo": {
     "text": "C",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/chicos.webp",
+    "alt": "Chico's logo"
   },
   "offers": [
     {
@@ -25,21 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chico's.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 6,
+      "uses": 16,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "chicos-8902716",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "20% Off – Save on Everything Sitewide with Free Shipping on Qualifying Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chico's.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "chicos-8902715",
@@ -48,9 +38,45 @@
       "badgeSub": "SHIPPING",
       "title": "20% Off – Enjoy Sitewide Savings and Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chico's.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chicos-8902716",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "20% Off – Save on Everything Sitewide with Free Shipping on Qualifying Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chico's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chicos-8605156",
+      "type": "deal",
+      "badge": "$30",
+      "badgeSub": "OFF",
+      "title": "$30 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chico's.",
+      "expires": "2026-12-17",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chicos-8726353",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Refresh Your Wardrobe at Chico's",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chico's.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -59,6 +85,42 @@
       "badge": "15%",
       "badgeSub": "OFF",
       "title": "Enjoy 15% Off Your Purchase at Chico's",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chico's.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chicos-8559899",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off For VIP Member",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chico's.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chicos-8737996",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Shop Qualifying Products Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chico's.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "chicos-8613658",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Get 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chico's.",
       "expires": "2026-12-19",
       "verified": false,
@@ -78,66 +140,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "chicos-8737996",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off – Shop Qualifying Products Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chico's.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chicos-8726353",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Refresh Your Wardrobe at Chico's",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chico's.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chicos-8613658",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chico's.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chicos-8605156",
-      "type": "deal",
-      "badge": "$30",
-      "badgeSub": "OFF",
-      "title": "$30 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chico's.",
-      "expires": "2026-12-17",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chicos-8559899",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off For VIP Member",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chico's.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "chicos-8559898",
       "type": "deal",
       "badge": "25%",
@@ -146,7 +148,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chico's.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

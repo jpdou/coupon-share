@@ -1,7 +1,7 @@
 {
   "slug": "bowlero",
   "name": "Bowlero",
-  "category": "Attractions",
+  "category": "Bowling",
   "tagline": "Bowlero is North America's go-to spot for modern bowling, arcade games, and seriously good food, with over 350 centers across the country.",
   "rating": 4.6,
   "reviews": 13,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "B",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/bowlero.webp",
+    "alt": "Bowlero logo"
   },
   "offers": [
     {
@@ -23,70 +25,22 @@
       "badgeSub": "OFF",
       "title": "25% Off Lane Reservations at Bowlero with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 7,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
     {
-      "id": "bowlero-8882895",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Bowlero Promo Code: 15% Off At Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "bowlero-8774508",
+      "id": "bowlero-8559751",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Bowlero Promo Code: Get 20% Off Lane Reservations & Events",
+      "title": "Get 20% Off Events With Bowlero Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "bowlero-8407908",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Receive 20% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "bowlero-8895779",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Parties and Events at Bowlero with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "bowlero-8476294",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Score 20% Off for Halloween",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +50,69 @@
       "badgeSub": "OFF",
       "title": "20% Off Lane Reservations & Events",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "bowlero-8774508",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Bowlero Promo Code: Get 20% Off Lane Reservations & Events",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "bowlero-8516883",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Bowlero Purchase — Redeem Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "bowlero-8882895",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Book Bowlero Now and Save at Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 15,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "bowlero-8476294",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Score 20% Off for Halloween",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "bowlero-8407908",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Receive 20% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "Take 20% Off Your Purchase with Bowlero Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +134,9 @@
       "badgeSub": "OFF",
       "title": "Get 20% Off Your Purchase at Bowlero",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +146,9 @@
       "badgeSub": "OFF",
       "title": "Take 15% Off at Bowlero With Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +158,9 @@
       "badgeSub": "OFF",
       "title": "Save 25% with Bowler Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,9 +170,9 @@
       "badgeSub": "GIFT",
       "title": "Free Gift on Your Purchase w/ Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,9 +182,9 @@
       "badgeSub": "OFF",
       "title": "Save 15% Off at Bowlero With Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -178,9 +192,9 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Lane Reservations & Events With Coupon Code",
+      "title": "25% Off – Book Lane Reservations and Events Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,9 +206,9 @@
       "badgeSub": "OFF",
       "title": "Black Friday Sale: Get 20% off Lane Reservations and Events",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,9 +218,9 @@
       "badgeSub": "OFF",
       "title": "Score 20% Off at Bowlero",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,9 +230,21 @@
       "badgeSub": "OFF",
       "title": "Save 10% Off Lane Reservations at Bowlero",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "bowlero-8895779",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Save on Memorable Bowlero Parties",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -226,7 +252,7 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Score 20% Off for Halloween",
+      "title": "20% Off – Halloween Sale on Costumes and Decor",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
       "expires": "2027-01-02",
       "verified": false,
@@ -242,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,19 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "bowlero-8816217",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Save 15% Off at Bowlero With Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +340,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "bowlero-8816217",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Save 15% Off at Bowlero With Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,19 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "bowlero-8559751",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off Events With Bowlero Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,19 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "bowlero-8516883",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Bowlero Purchase — Redeem Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bowlero.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

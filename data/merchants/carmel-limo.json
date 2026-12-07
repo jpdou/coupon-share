@@ -1,7 +1,7 @@
 {
   "slug": "carmel-limo",
   "name": "CarmelLimo.com",
-  "category": "Travel",
+  "category": "Transportation",
   "tagline": "Carmel Limousine turns your rides into rewards with their Carmel Points program that literally pays you back.",
   "rating": 4.5,
   "reviews": 446,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "C",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/carmel-limo.png",
+    "alt": "CarmelLimo.com logo"
   },
   "offers": [
     {

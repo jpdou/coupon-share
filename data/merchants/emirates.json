@@ -13,9 +13,24 @@
   "returns": "",
   "logo": {
     "text": "E",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/emirates.jpg",
+    "alt": "Emirates logo"
   },
   "offers": [
+    {
+      "id": "emirates-8896469",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Book Emirates Flights Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 22,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "emirates-8560186",
       "type": "deal",
@@ -25,9 +40,44 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 72,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "uses": 48,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "emirates-8896468",
+      "type": "deal",
+      "badge": "$150",
+      "badgeSub": "OFF",
+      "title": "$150 Off – Make Emirates Travel More Affordable",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 10,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "emirates-7987662",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Bookings at Emirates",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 11,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "emirates-7987663",
+      "type": "deal",
+      "badge": "$100",
+      "badgeSub": "OFF",
+      "title": "$100 Off International Flight at Emirates",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "emirates-7987661",
@@ -38,7 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 48,
+      "uses": 28,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,19 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 36,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "emirates-8560185",
-      "type": "deal",
-      "badge": "$80",
-      "badgeSub": "OFF",
-      "title": "Get $80 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 5,
+      "uses": 26,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +112,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 18,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +124,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 7,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,19 +136,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 7,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "emirates-7987662",
+      "id": "emirates-8560185",
+      "type": "deal",
+      "badge": "$80",
+      "badgeSub": "OFF",
+      "title": "Get $80 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "emirates-8411770",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Bookings at Emirates",
+      "title": "Take 10% Off Select Products",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 6,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -122,55 +172,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "emirates-7987663",
-      "type": "deal",
-      "badge": "$100",
-      "badgeSub": "OFF",
-      "title": "$100 Off International Flight at Emirates",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "emirates-8896469",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Bookings at Emirates",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
-      "expires": "2027-01-02",
-      "verified": false,
       "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "emirates-8896468",
-      "type": "deal",
-      "badge": "$150",
-      "badgeSub": "OFF",
-      "title": "$150 Off Emirates Flights at Emirates",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "emirates-8613862",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Economy Class Flights (members Only) at Emirates",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
-      "expires": "2026-12-06",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -178,35 +180,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Select Items at Emirates",
+      "title": "10% Off – Save on Select Emirates Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "emirates-8411770",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take 10% Off Select Products",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "emirates-8818328",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take 10% Off Select Products",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -218,7 +196,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -228,9 +206,9 @@
       "badgeSub": "OFFER",
       "title": "Save With Special Athens Fares",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -239,6 +217,18 @@
       "badge": "DEAL",
       "badgeSub": "OFFER",
       "title": "Save With Special Athens Fares",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "emirates-8818328",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Take 10% Off Select Products",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Emirates.",
       "expires": "2026-12-27",
       "verified": false,

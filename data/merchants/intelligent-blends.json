@@ -1,7 +1,7 @@
 {
   "slug": "intelligent-blends",
   "name": "Intelligent Blends",
-  "category": "Food & Drink",
+  "category": "Coffee Tea",
   "tagline": "Auto-Delivery takes 20% off every Intelligent Blends order, and that's the closest thing to an always-on Intelligent Blends coupon you'll find.",
   "rating": 4.5,
   "reviews": 481,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "IB",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/intelligent-blends.jpg",
+    "alt": "Intelligent Blends logo"
   },
   "offers": [
     {

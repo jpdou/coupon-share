@@ -1,7 +1,7 @@
 {
   "slug": "bodi",
   "name": "Bodi",
-  "category": "Beauty",
+  "category": "Diet Fitness",
   "tagline": "Bodi brings over 225 step-by-step fitness programs — think HIIT, strength training, and yoga — straight to your living room, and right now the savings are serious.",
   "rating": 4.5,
   "reviews": 472,
@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "B",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/bodi.jpg",
+    "alt": "Bodi logo"
   },
   "offers": [
-    {
-      "id": "bodi-8879606",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off - All Items Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Bodi.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 6,
-      "terms": "Terms and Exclusions Apply,See Site for Details,Cannot be Combined. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "bodi-8891700",
       "type": "deal",
@@ -39,7 +28,8 @@
       "expires": "2027-01-01",
       "verified": false,
       "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     }
   ]
 }

@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "DC",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/doordash-ca.jpg",
+    "alt": "DoorDash CA logo"
   },
   "offers": [
     {
@@ -36,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "40% Off Storewide at DoorDash Dasher",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DoorDash CA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 11,
+      "uses": 13,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DoorDash CA.",
       "expires": "2026-12-25",
       "verified": false,
-      "uses": 8,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +64,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DoorDash CA.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "doordash-ca-8684749",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your First Order - New Customer Offer",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for DoorDash CA.",
+      "expires": "2027-01-01",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,7 +86,7 @@
       "badgeSub": "OFF",
       "title": "$5 Off – Grab Storewide Savings on DoorDash Dasher Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DoorDash CA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -90,18 +104,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "doordash-ca-8684749",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your First Order - New Customer Offer",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DoorDash CA.",
-      "expires": "2027-01-01",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "doordash-ca-8699812",
       "type": "deal",
       "badge": "30%",
@@ -110,7 +112,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DoorDash CA.",
       "expires": "2026-12-13",
       "verified": false,
-      "uses": 7,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

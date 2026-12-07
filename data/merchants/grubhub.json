@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "G",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/grubhub.webp",
+    "alt": "Grubhub logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2100-01-01",
       "verified": false,
-      "uses": 724,
+      "uses": 782,
       "terms": "Max Discount $5. Code valid for New Diners only. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2074-06-12",
       "verified": false,
-      "uses": 117,
+      "uses": 148,
       "terms": "New diners only. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 578,
+      "uses": 618,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 260,
+      "uses": 246,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 211,
+      "uses": 243,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 113,
+      "uses": 166,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,31 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 88,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "grubhub-8636348",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Up to 50% Off Your Order — Use Promo Code Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 56,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "grubhub-8517518",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Up To 40% Off Your Next Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 47,
+      "uses": 112,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,19 +112,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 38,
+      "uses": 67,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "grubhub-8715449",
+      "id": "grubhub-8636348",
       "type": "deal",
-      "badge": "$10",
+      "badge": "50%",
       "badgeSub": "OFF",
-      "title": "$10 Off – Prime Members Enjoy Instant Savings",
+      "title": "Up to 50% Off Your Order — Use Promo Code Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
-      "expires": "2026-12-24",
+      "expires": "2026-12-19",
       "verified": false,
-      "uses": 37,
+      "uses": 52,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -158,7 +136,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 24,
+      "uses": 46,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "grubhub-8517518",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "Up To 40% Off Your Next Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 42,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -170,79 +160,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 23,
+      "uses": 40,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "grubhub-8715448",
+      "id": "grubhub-8715449",
       "type": "deal",
       "badge": "$10",
       "badgeSub": "OFF",
-      "title": "$10 Off - Make Every Order $10 Cheaper",
+      "title": "$10 Off – Prime Members Enjoy Instant Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 21,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "grubhub-8715451",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off – Enjoy Half-Price on Your First Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
-      "expires": "2026-12-24",
-      "verified": false,
-      "uses": 19,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "grubhub-8517517",
-      "type": "deal",
-      "badge": "$3",
-      "badgeSub": "OFF",
-      "title": "$3 Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 16,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "grubhub-8517516",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "Save $15 Off Sitewide with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 13,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "grubhub-8715440",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off – Save Big on Your First $10+ Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
-      "expires": "2026-12-24",
-      "verified": false,
-      "uses": 11,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "grubhub-8754114",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off – Sitewide Discount with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
-      "expires": "2026-12-24",
-      "verified": false,
-      "uses": 11,
+      "uses": 32,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,19 +184,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 10,
+      "uses": 25,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "grubhub-8715446",
+      "id": "grubhub-8715448",
       "type": "deal",
       "badge": "$10",
       "badgeSub": "OFF",
-      "title": "$10 Off - Save $10 on Delivery When You Spend $20+",
+      "title": "$10 Off - Make Every Order $10 Cheaper",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 9,
+      "uses": 22,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "grubhub-8517516",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "Save $15 Off Sitewide with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 22,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,19 +220,43 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 9,
+      "uses": 18,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "grubhub-8715444",
+      "id": "grubhub-8517517",
+      "type": "deal",
+      "badge": "$3",
+      "badgeSub": "OFF",
+      "title": "$3 Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 17,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "grubhub-8715451",
       "type": "deal",
       "badge": "50%",
       "badgeSub": "OFF",
-      "title": "50% Off – New Diners Enjoy Half-Price Meals on $20 or More Orders",
+      "title": "50% Off – Enjoy Half-Price on Your First Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 8,
+      "uses": 15,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "grubhub-8754114",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Sitewide Discount with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,43 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "grubhub-8715445",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Grubhub Coupon: 10% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
-      "expires": "2026-12-24",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "grubhub-8726657",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Eligible Orders for a Limited Time",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
-      "expires": "2026-12-24",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "grubhub-8715439",
-      "type": "deal",
-      "badge": "$7",
-      "badgeSub": "OFF",
-      "title": "$7 Off $15 – Save $7 on Your First 7Eleven Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
-      "expires": "2026-12-24",
-      "verified": false,
-      "uses": 4,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +280,43 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 3,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "grubhub-8715440",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Save Big on Your First $10+ Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "grubhub-8715446",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off - Save $10 on Delivery When You Spend $20+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "grubhub-8715445",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Grubhub Coupon: 10% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +328,43 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "grubhub-8726657",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Eligible Orders for a Limited Time",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "grubhub-8715444",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off – New Diners Enjoy Half-Price Meals on $20 or More Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "grubhub-8715439",
+      "type": "deal",
+      "badge": "$7",
+      "badgeSub": "OFF",
+      "title": "$7 Off $15 – Save $7 on Your First 7Eleven Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Grubhub.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

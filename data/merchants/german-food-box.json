@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "GF",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/german-food-box.webp",
+    "alt": "German Food Box logo"
   },
   "offers": [
-    {
-      "id": "german-food-box-2561775",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Food Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for German Food Box.",
-      "expires": "2027-02-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available while stocks last. All brands reserve the right to remove any offer without giving vouchercloud and its selected partners prior notice.",
-      "featured": true
-    },
     {
       "id": "german-food-box-7352725",
       "type": "deal",
@@ -38,8 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for German Food Box.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "german-food-box-8649240",
@@ -52,6 +42,18 @@
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "german-food-box-2561775",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Food Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for German Food Box.",
+      "expires": "2027-02-04",
+      "verified": false,
+      "uses": 2,
+      "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available while stocks last. All brands reserve the right to remove any offer without giving vouchercloud and its selected partners prior notice."
     }
   ]
 }

@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "I",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/ikea.jpg",
+    "alt": "IKEA logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 518,
+      "uses": 590,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 319,
+      "uses": 404,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 231,
+      "uses": 259,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 97,
+      "uses": 106,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,19 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 77,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ikea-8614251",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take Up to 10% Off Your Purchase with IKEA Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 41,
+      "uses": 73,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,19 +88,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 30,
+      "uses": 69,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "ikea-8415642",
+      "id": "ikea-8614251",
       "type": "deal",
-      "badge": "50%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Up to 50% Off — Grab Your IKEA Coupon Now",
+      "title": "Take Up to 10% Off Your Purchase with IKEA Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2027-01-03",
+      "expires": "2026-12-19",
       "verified": false,
-      "uses": 17,
+      "uses": 40,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "Take 23% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 12,
+      "uses": 16,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,7 +124,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 9,
+      "uses": 16,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -146,7 +136,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 8,
+      "uses": 16,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ikea-8415642",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Up to 50% Off — Grab Your IKEA Coupon Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -154,23 +156,47 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Get Up to 10% Off Any Order",
+      "title": "Up to 10% Off Available on Any Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 10,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ikea-8726713",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Keep More Money on Every Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
+      "expires": "2026-12-29",
       "verified": false,
       "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "ikea-8517659",
+      "id": "ikea-8842820",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "IKEA Promo Code: 5% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ikea-8415633",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Stylish Furniture And Home Essentials",
+      "title": "10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2026-12-08",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 7,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -182,29 +208,29 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 6,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "ikea-8415645",
+      "id": "ikea-8517659",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off IKEA Orders - Redeem Now",
+      "title": "10% Off Stylish Furniture And Home Essentials",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2027-01-03",
+      "expires": "2026-12-08",
       "verified": false,
-      "uses": 4,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "ikea-8415633",
+      "id": "ikea-8415632",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Your Order",
+      "title": "10% Off with IKEA Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -218,19 +244,67 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "ikea-8842819",
+      "id": "ikea-8820411",
       "type": "deal",
-      "badge": "$10",
+      "badge": "5%",
       "badgeSub": "OFF",
-      "title": "Ikea Promo Code: Take $10 Off Your Order",
+      "title": "Enjoy 5% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2027-01-03",
+      "expires": "2026-12-27",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ikea-8415645",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off IKEA Orders - Redeem Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ikea-8415635",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Enjoy 5% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ikea-8842818",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 Off with IKEA Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ikea-8415637",
+      "type": "deal",
+      "badge": "9%",
+      "badgeSub": "OFF",
+      "title": "Save 9% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -242,41 +316,17 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "ikea-8726713",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Keep More Money on Every Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ikea-8614250",
+      "id": "ikea-8820413",
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "Up to 5% Off Your Purchase Instantly",
+      "title": "Score Up to 5% Off Your Order at IKEA",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ikea-8842820",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "IKEA Promo Code: 5% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2027-01-03",
+      "expires": "2026-12-27",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -306,6 +356,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "ikea-8614250",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Up to 5% Off Your Purchase Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "ikea-8636421",
       "type": "deal",
       "badge": "10%",
@@ -324,9 +386,21 @@
       "badgeSub": "OFF",
       "title": "Save Up to 5% on IKEA Orders for Instant Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 7,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ikea-8842819",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "Ikea Promo Code: Take $10 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 25,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -336,21 +410,9 @@
       "badgeSub": "OFF",
       "title": "5% Off Your Order w/ Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 28,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ikea-8415635",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 5% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 7,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -360,33 +422,9 @@
       "badgeSub": "OFF",
       "title": "Get 5% Off Your Order with IKEA Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 10,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ikea-8415632",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off with IKEA Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ikea-8842818",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "$5 Off with IKEA Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -396,21 +434,9 @@
       "badgeSub": "OFF",
       "title": "Take $5 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ikea-8415637",
-      "type": "deal",
-      "badge": "9%",
-      "badgeSub": "OFF",
-      "title": "Save 9% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 22,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -418,11 +444,11 @@
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "5% Off Your Order w/ Coupon",
+      "title": "5% Off Your Order – Save Instantly At Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 3,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,31 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ikea-8820413",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Score Up to 5% Off Your Order at IKEA",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 11,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ikea-8820411",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 5% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 15,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for IKEA.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 16,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

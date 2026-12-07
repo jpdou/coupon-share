@@ -1,7 +1,7 @@
 {
   "slug": "caterpillar-boots",
   "name": "CAT Footwear",
-  "category": "Fashion",
+  "category": "Boots",
   "tagline": "Cat Footwear delivers work boots engineered with the same mindset that builds heavy machinery.",
   "rating": 4.5,
   "reviews": 445,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "CF",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/caterpillar-boots.webp",
+    "alt": "CAT Footwear logo"
   },
   "offers": [
     {
@@ -21,25 +23,13 @@
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Save 30% on Full-Price and 20% on Sale Items at Cat Footwear",
+      "title": "30% Off - Protect Your Feet With Cat Footwear, 20% Off Sale Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "caterpillar-boots-8895972",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Cat Footwear Select Full-Price Merchandise 30% Off, Sale 20% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "caterpillar-boots-8408888",
@@ -48,21 +38,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "caterpillar-boots-8408886",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +50,33 @@
       "badgeSub": "OFF",
       "title": "15% Off Full-Priced Orders Over $100",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "caterpillar-boots-8895972",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Save on Rugged Cat Footwear for All-Day Comfort; 20% Off Sale Styles",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "caterpillar-boots-8408886",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,9 +86,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Orders Over $100",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Select Items (minimum Order $100) at Cat Footwear US",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +110,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Men's Second Shift Work Boot at Cat Footwear US",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Winter Ready Sale at Cat Footwear US",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,9 +134,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Clearance Items at Cat Footwear US",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +146,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Full Priced Items at Cat Footwear US",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "25% Off Storewide at Cat Footwear US",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "Save 54% on Mens Estimate Chukka Boot for Durable Comfort — Cat Footwear US",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,9 +182,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Select Items at Cat Footwear US",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Select Boots: Shop Cat Footwear US Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -202,23 +204,11 @@
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Cat Footwear 30% Off Full-Price, Extra 20% Off Sale Promo Code",
+      "title": "30% Off – Save on Cat Footwear Full-Price, Plus Extra 20% Off Sale",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "caterpillar-boots-8774565",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off On Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -226,9 +216,9 @@
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
-      "title": "Cat Footwear Discount Code: Save 40% on Original Priced Items",
+      "title": "40% Off – Shop Original-Priced Cat Footwear Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -240,7 +230,7 @@
       "badgeSub": "OFF",
       "title": "Cat Footwear Coupon Code: Enjoy Up To 25% Off Any Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -252,7 +242,7 @@
       "badgeSub": "OFF",
       "title": "Cat Footwear Coupon: 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -264,33 +254,9 @@
       "badgeSub": "OFF",
       "title": "Cat Footwear Coupon: 60 Styles for $60",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "caterpillar-boots-8895977",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Winter Ready Sale at Cat Footwear US",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "caterpillar-boots-8895976",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Storewide at Cat Footwear US",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -298,11 +264,23 @@
       "type": "deal",
       "badge": "54%",
       "badgeSub": "OFF",
-      "title": "54% Off Mens Estimate Chukka Boot at Cat Footwear US",
+      "title": "54% Off – Mens Estimate Chukka Boot for All-Day Comfort at Cat Footwear US",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
       "expires": "2027-01-02",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "caterpillar-boots-8895977",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Grab Winter-Ready Boots at Cat Footwear US Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -310,7 +288,7 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Select Boots Styles at Cat Footwear US",
+      "title": "15% Off – Select Cat Footwear US Boots for All-Day Comfort",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
       "expires": "2027-01-02",
       "verified": false,
@@ -318,16 +296,28 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "caterpillar-boots-8871664",
+      "id": "caterpillar-boots-8895976",
       "type": "deal",
-      "badge": "20%",
+      "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Save 30% on Full-Price Styles Plus Extra 20% Off Sale Styles at CAT Footwear",
+      "title": "25% Off – Save on Rugged Cat Footwear US Styles",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
-      "expires": "2026-12-06",
+      "expires": "2027-01-02",
       "verified": false,
-      "uses": 12,
-      "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "caterpillar-boots-8774565",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off On Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "caterpillar-boots-8841799",
@@ -338,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 16,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 17,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -662,7 +652,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
       "expires": "2026-12-13",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -746,7 +736,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 19,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -794,7 +784,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for CAT Footwear.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 18,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

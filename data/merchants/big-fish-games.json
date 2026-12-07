@@ -1,7 +1,7 @@
 {
   "slug": "big-fish-games",
   "name": "Big Fish Games",
-  "category": "Entertainment",
+  "category": "Toys Games",
   "tagline": "Tackle the latest magical mysteries, become a detective, take on puzzles and more, all at Big Fish Games.",
   "rating": 4.5,
   "reviews": 456,
@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "BF",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/big-fish-games.webp",
+    "alt": "Big Fish Games logo"
   },
   "offers": [
-    {
-      "id": "big-fish-games-7991055",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Collectors Edition Games (members Only) at Big Fish Games",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Big Fish Games.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "big-fish-games-7991054",
       "type": "deal",
@@ -36,9 +25,22 @@
       "badgeSub": "OFF",
       "title": "70% Off Storewide (Members Only) at Big Fish Games",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Big Fish Games.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "big-fish-games-7991055",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Collectors Edition Games (members Only) at Big Fish Games",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Big Fish Games.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

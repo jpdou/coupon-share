@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "EM",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/ethelm.webp",
+    "alt": "Ethel M. Chocolates logo"
   },
   "offers": [
-    {
-      "id": "ethelm-8411925",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Ethel M Chocolates",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "ethelm-8411910",
       "type": "deal",
@@ -36,9 +25,46 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at Ethel M Chocolates",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "ethelm-8411924",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Receive 20% Off Your Order at ethelm.com",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ethelm-8896500",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "$75+ Orders - Enjoy Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ethelm-8411925",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Storewide at Ethel M Chocolates",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,67 +74,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Ethel M Chocolates",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ethelm-8411924",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Receive 20% Off Your Order at ethelm.com",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ethelm-8411922",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ethelm-8411919",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Ethel M. Chocolates Coupon: 15% Off Your Orders over $50",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ethelm-8883199",
-      "type": "deal",
-      "badge": "$75",
-      "badgeSub": "OFF",
-      "title": "Get Free Standard Shipping On Orders Over $75",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ethelm-8809191",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Save 20% on Orders Over $50 During Cyber Monday",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2026-12-07",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,9 +86,21 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Ethel M Chocolates",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ethelm-8411922",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +110,9 @@
       "badgeSub": "SHIPPING",
       "title": "Free Shipping on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,7 +122,19 @@
       "badgeSub": "OFF",
       "title": "Get Free Standard Shipping On Orders $70+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ethelm-8411919",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Ethel M. Chocolates Coupon: 15% Off Your Orders over $50",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,9 +146,9 @@
       "badgeSub": "SHIPPING",
       "title": "Ethelm.com Discount Code: Free Shipping on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,9 +158,9 @@
       "badgeSub": "OFF",
       "title": "Ethel M Coupon: 25% Off Your Order of $75+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,21 +170,9 @@
       "badgeSub": "OFF",
       "title": "25% Off Orders $65+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ethelm-8896500",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Get Free Shipping on Orders $75+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,9 +182,21 @@
       "badgeSub": "SHIPPING",
       "title": "Free Shipping on Orders $48",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ethelm-8883199",
+      "type": "deal",
+      "badge": "$75",
+      "badgeSub": "OFF",
+      "title": "Shop Now for Free Standard Shipping on Orders Over $75",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,9 +206,9 @@
       "badgeSub": "OFF",
       "title": "ethelm.com Promo Code: 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -228,105 +218,21 @@
       "badgeSub": "OFF",
       "title": "Get Free Classic And Lemon Samplers On $55+ Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "ethelm-8818411",
+      "id": "ethelm-8818406",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ethelm-8818410",
-      "type": "deal",
-      "badge": "$70",
+      "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Get Free Standard Shipping On Orders $70+",
+      "title": "25% Off Orders $65+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ethelm-8818413",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Receive 20% Off Your Order at ethelm.com",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ethelm-8818412",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ethelm-8818415",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at Ethel M Chocolates",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ethelm-8818414",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Storewide at Ethel M Chocolates",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ethelm-8818417",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Ethel M Chocolates",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ethelm-8818416",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Ethel M Chocolates",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +244,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +256,67 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ethelm-8818411",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ethelm-8818410",
+      "type": "deal",
+      "badge": "$70",
+      "badgeSub": "OFF",
+      "title": "Get Free Standard Shipping On Orders $70+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ethelm-8818413",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Receive 20% Off Your Order at ethelm.com",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ethelm-8818412",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ethelm-8818415",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide at Ethel M Chocolates",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +328,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ethelm-8818414",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Storewide at Ethel M Chocolates",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ethelm-8818417",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Storewide at Ethel M Chocolates",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +364,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ethelm-8818416",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Storewide at Ethel M Chocolates",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -395,18 +397,6 @@
       "badge": "25%",
       "badgeSub": "OFF",
       "title": "Ethel M Coupon: 25% Off Your Order of $75+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ethelm-8818406",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Orders $65+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
       "expires": "2026-12-27",
       "verified": false,
@@ -422,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ethel M. Chocolates.",
       "expires": "2036-01-01",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

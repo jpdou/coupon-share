@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "B",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/bedsure.webp",
+    "alt": "Bedsure logo"
   },
   "offers": [
-    {
-      "id": "bedsure-8669745",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Bedsure Black Friday Sale Up to 50% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Bedsure.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 24,
-      "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
-      "featured": true
-    },
     {
       "id": "bedsure-8809120",
       "type": "deal",
@@ -38,20 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bedsure.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "bedsure-8809117",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Stock Up on Cozy Bedding Savings This Cyber Monday - Up to 30% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Bedsure.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 10,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     }
   ]
 }

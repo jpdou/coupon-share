@@ -1,7 +1,7 @@
 {
   "slug": "bark-food",
   "name": "Bark Food",
-  "category": "Home & Living",
+  "category": "Pets",
   "tagline": "Bark Food offers premium, tail-wagging treats for your canine companion.",
   "rating": 4.5,
   "reviews": 509,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "BF",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/bark-food.webp",
+    "alt": "Bark Food logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Bark Food.",
       "expires": "2036-01-01",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     }

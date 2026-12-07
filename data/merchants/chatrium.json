@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "CH",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/chatrium.jpg",
+    "alt": "Chatrium Hotels logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chatrium Hotels.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -35,18 +37,6 @@
       "badge": "15%",
       "badgeSub": "OFF",
       "title": "15% Off Select Items at Chatrium Hotels & Residences",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chatrium Hotels.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "chatrium-8562413",
-      "type": "deal",
-      "badge": "4%",
-      "badgeSub": "OFF",
-      "title": "4% Off Book Now at Chatrium Hotels & Residences",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chatrium Hotels.",
       "expires": "2026-12-15",
       "verified": false,
@@ -66,6 +56,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "chatrium-8562413",
+      "type": "deal",
+      "badge": "4%",
+      "badgeSub": "OFF",
+      "title": "4% Off Book Now at Chatrium Hotels & Residences",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Chatrium Hotels.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "chatrium-8562412",
       "type": "deal",
       "badge": "20%",
@@ -74,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Chatrium Hotels.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

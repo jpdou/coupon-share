@@ -1,7 +1,7 @@
 {
   "slug": "carls-golfland",
   "name": "Carl's Golfland",
-  "category": "Sports & Fitness",
+  "category": "Sports Equipment",
   "tagline": "Carl's Golfland turns golf shopping into serious savings with their legendary Titleist loyalty program — buy 3 dozen premium golf balls and get the 4th dozen absolutely free.",
   "rating": 4.5,
   "reviews": 482,
@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "CG",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/carls-golfland.webp",
+    "alt": "Carl's Golfland logo"
   },
   "offers": [
     {

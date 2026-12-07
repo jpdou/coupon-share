@@ -1,7 +1,7 @@
 {
   "slug": "arkivmusic",
   "name": "Arkiv Music",
-  "category": "Electronics",
+  "category": "Music",
   "tagline": "ArkivMusic is an online haven for classical music fans.",
   "rating": 4.5,
   "reviews": 446,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "AM",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/arkivmusic.gif",
+    "alt": "Arkiv Music logo"
   },
   "offers": [
     {

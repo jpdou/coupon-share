@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "BC",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/benefit-cosmetics.jpg",
+    "alt": "Benefit Cosmetics logo"
   },
   "offers": [
     {
@@ -21,22 +23,34 @@
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
-      "title": "40% Off Almost Everything at Benefit Cosmetics",
+      "title": "40% Off – Shop Almost Everything at Benefit Cosmetics Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
     {
-      "id": "benefit-cosmetics-8911438",
+      "id": "benefit-cosmetics-8899914",
+      "type": "deal",
+      "badge": "$30",
+      "badgeSub": "OFF",
+      "title": "$30 Off – Storewide at Benefit Cosmetics on Orders of $100 or More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "benefit-cosmetics-8915283",
       "type": "deal",
       "badge": "50%",
       "badgeSub": "OFF",
-      "title": "50% Off - Keep Makeup Flawless All Day with Primers & Setting Spray",
+      "title": "50% Off Tints for Your Holiday Look",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
-      "expires": "2026-12-07",
+      "expires": "2026-12-10",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -48,7 +62,7 @@
       "badgeSub": "GIFT",
       "title": "Free Gift Storewide at Benefit Cosmetics",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Benefit Cosmetics",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,19 +86,7 @@
       "badgeSub": "OFF",
       "title": "$20 Off - Refresh Your Makeup with Select Benefit Cosmetics",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "benefit-cosmetics-8899914",
-      "type": "deal",
-      "badge": "$30",
-      "badgeSub": "OFF",
-      "title": "$30 Off – Storewide at Benefit Cosmetics on Orders of $100 or More",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,7 +98,7 @@
       "badgeSub": "GIFT",
       "title": "$55 Minimum - Claim Your Free Gift Now at Benefit Cosmetics",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +110,7 @@
       "badgeSub": "SHIPPING",
       "title": "Get Free Shipping Storewide — Shop Benefit Cosmetics Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,7 +122,7 @@
       "badgeSub": "GIFT",
       "title": "$85 Minimum Order – Enjoy a Free Gift from Benefit Cosmetics",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -130,9 +132,9 @@
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "30% Off Storewide at Benefit Cosmetics",
+      "title": "30% Off – Shop Benefit Cosmetics Storewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "30% Off – Shop Benefit Cosmetics Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +158,7 @@
       "badgeSub": "GIFT",
       "title": "$80+ — Claim Free Gift Storewide at Benefit Cosmetics",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +170,7 @@
       "badgeSub": "GIFT",
       "title": "Enjoy a Free Gift with Every Storewide Purchase — Benefit Cosmetics",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +182,7 @@
       "badgeSub": "SHIPPING",
       "title": "$65 Min – Get Free Shipping at Benefit Cosmetics Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -218,7 +220,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Benefit Cosmetics.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

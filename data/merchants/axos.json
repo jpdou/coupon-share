@@ -1,7 +1,7 @@
 {
   "slug": "axos",
   "name": "Axos Bank",
-  "category": "Financial",
+  "category": "Banking",
   "tagline": "Axos Bank is a fully online bank that turns the traditional fee-heavy model on its head.",
   "rating": 4.5,
   "reviews": 480,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "AB",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/axos.png",
+    "alt": "Axos Bank logo"
   },
   "offers": [
     {
@@ -21,7 +23,7 @@
       "type": "deal",
       "badge": "DEAL",
       "badgeSub": "OFFER",
-      "title": "Welcome Bonus Open a Basic Business Checking Account (by January 31st 2027) at Axos Bank",
+      "title": "Claim Welcome Bonus — Open a Basic Business Checking Account by January 31, 2027 at Axos Bank",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Axos Bank.",
       "expires": "2027-01-02",
       "verified": false,
@@ -40,6 +42,18 @@
       "verified": false,
       "uses": 1,
       "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "axos-8076014",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Welcome Bonus Open a Basic Business Checking Account (by January 31st 2027) at Axos Bank",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Axos Bank.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "slug": "buybackworld",
   "name": "BuyBackWorld",
-  "category": "Electronics",
+  "category": "Laptops",
   "tagline": "BuyBackWorld makes premium tech affordable with their dual marketplace for buying and selling devices.",
   "rating": 4.5,
   "reviews": 454,
@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "B",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/buybackworld.jpg",
+    "alt": "BuyBackWorld logo"
   },
   "offers": [
-    {
-      "id": "buybackworld-8900034",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Extra Credit – Sell Now at BuyBackWorld",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for BuyBackWorld.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "buybackworld-8376769",
       "type": "deal",
@@ -36,10 +25,11 @@
       "badgeSub": "OFF",
       "title": "$10 Off Storewide at BuyBackWorld",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for BuyBackWorld.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "buybackworld-8900035",
@@ -48,7 +38,19 @@
       "badgeSub": "OFF",
       "title": "$20 Credit on Sell Orders at BuyBackWorld",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for BuyBackWorld.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "buybackworld-8900034",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Extra Credit – Sell Now at BuyBackWorld",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for BuyBackWorld.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -62,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for BuyBackWorld.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for BuyBackWorld.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

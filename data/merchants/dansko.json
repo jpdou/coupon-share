@@ -9,11 +9,13 @@
   "website": "grouponcareers.com",
   "websiteUrl": "https://grouponcareers.com",
   "founded": 0,
-  "shipping": "Free Shipping with Dansko Promo Code",
+  "shipping": "Free Shipping On (Storewide)",
   "returns": "60-day returns",
   "logo": {
     "text": "D",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/dansko.webp",
+    "alt": "Dansko logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 33,
+      "uses": 29,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 10,
+      "uses": 15,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 4,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dansko-8726413",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Free Tote Bag Included with Footwear Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +76,67 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dansko-8726415",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Grab Your Free Reusable Tote Bag with Any Footwear Purchase Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dansko-8726414",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Free Tote with Any Order — Perfect for Everyday Carry",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dansko-8635981",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Dansko Sale Sandals for All-Day Comfort",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dansko-8646058",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping On (Storewide) at Dansko",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
+      "expires": "2026-12-10",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "dansko-8562946",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "Free $25 Mystery Box On $200+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,7 +146,7 @@
       "badgeSub": "SHIPPING",
       "title": "Get Free Shipping on Your Dansko Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -87,42 +161,6 @@
       "expires": "2026-12-27",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dansko-8726415",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Grab Your Free Reusable Tote Bag with Any Footwear Purchase Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 14,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dansko-8726414",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Tote with Any Order — Perfect for Everyday Carry",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dansko-8726413",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Tote Bag Included with Footwear Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -182,31 +220,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dansko-8635981",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Dansko Sale Sandals for All-Day Comfort",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dansko-8646058",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping On (Storewide) at Dansko",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 0,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -243,18 +257,6 @@
       "expires": "2026-12-10",
       "verified": false,
       "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "dansko-8562946",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "Free $25 Mystery Box On $200+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Dansko.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

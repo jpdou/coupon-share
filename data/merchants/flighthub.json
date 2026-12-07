@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "F",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/flighthub.webp",
+    "alt": "FlightHub logo"
   },
   "offers": [
     {
@@ -25,21 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 56,
+      "uses": 67,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "flighthub-8818724",
-      "type": "deal",
-      "badge": "75%",
-      "badgeSub": "OFF",
-      "title": "75% Off FlightHub Bookings with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 24,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "flighthub-8818718",
@@ -50,7 +40,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 15,
+      "uses": 38,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "flighthub-8818724",
+      "type": "deal",
+      "badge": "75%",
+      "badgeSub": "OFF",
+      "title": "75% Off FlightHub Bookings with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 28,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 12,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 8,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -90,25 +92,49 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "flighthub-8412651",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off With This FlightHub Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "flighthub-8412652",
       "type": "deal",
       "badge": "75%",
       "badgeSub": "OFF",
       "title": "75% Off FlightHub Bookings with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "flighthub-8412651",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off With This FlightHub Discount Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "flighthub-8412653",
+      "type": "deal",
+      "badge": "$40",
+      "badgeSub": "OFF",
+      "title": "FlightHub $40 Off Coupon Code for Bookings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "flighthub-8818719",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Save 5% at FlightHub with Discount Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
+      "expires": "2026-12-27",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,33 +146,9 @@
       "badgeSub": "OFF",
       "title": "FlightHub Booking Discount Code for Up to 5% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "flighthub-8412644",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Take 5% Off Your Booking at FlightHub",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "flighthub-8818722",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "Get $15 Off Your FlightHub Booking with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,17 +158,17 @@
       "badgeSub": "OFF",
       "title": "Cut $105 Off Your FlightHub Booking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "flighthub-8818719",
+      "id": "flighthub-8818722",
       "type": "deal",
-      "badge": "5%",
+      "badge": "$15",
       "badgeSub": "OFF",
-      "title": "Save 5% at FlightHub with Discount Code",
+      "title": "Get $15 Off Your FlightHub Booking with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
       "expires": "2026-12-27",
       "verified": false,
@@ -186,15 +188,75 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "flighthub-8818717",
+      "id": "flighthub-8412648",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 Off On Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "flighthub-8412645",
       "type": "deal",
       "badge": "$5",
       "badgeSub": "OFF",
       "title": "$5 Off Bookings at FlightHub with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "flighthub-8412650",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "Get $15 Off Your FlightHub Booking with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 12,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "flighthub-8412647",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Save 5% at FlightHub with Discount Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "flighthub-8412644",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Take 5% Off Your Booking at FlightHub",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 12,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "flighthub-8818721",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "FlightHub Booking Discount Code for Up to 5% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -210,87 +272,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "flighthub-8616002",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Up To $10 Off Eligible Bookings",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "flighthub-8412653",
-      "type": "deal",
-      "badge": "$40",
-      "badgeSub": "OFF",
-      "title": "FlightHub $40 Off Coupon Code for Bookings",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 16,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "flighthub-8412650",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "Get $15 Off Your FlightHub Booking with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 13,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "flighthub-8412648",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "$5 Off On Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "flighthub-8412647",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Save 5% at FlightHub with Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "flighthub-8412645",
+      "id": "flighthub-8818717",
       "type": "deal",
       "badge": "$5",
       "badgeSub": "OFF",
       "title": "$5 Off Bookings at FlightHub with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "flighthub-8818721",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "FlightHub Booking Discount Code for Up to 5% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 22,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +292,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 8,
+      "uses": 9,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "flighthub-8616002",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "Up To $10 Off Eligible Bookings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FlightHub.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

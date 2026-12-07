@@ -1,7 +1,7 @@
 {
   "slug": "eyeconic",
   "name": "Eyeconic",
-  "category": "Beauty",
+  "category": "Contacts & Glasses",
   "tagline": "Eyeconic makes it genuinely easy to save on frames and contacts from brands like Nike, Lacoste, Calvin Klein, and Ferragamo.",
   "rating": 4.5,
   "reviews": 470,
@@ -13,7 +13,9 @@
   "returns": "Free returns",
   "logo": {
     "text": "E",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/eyeconic.webp",
+    "alt": "Eyeconic logo"
   },
   "offers": [
     {
@@ -25,20 +27,20 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 39,
+      "uses": 27,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
     {
-      "id": "eyeconic-8560235",
+      "id": "eyeconic-8896558",
       "type": "deal",
-      "badge": "$50",
+      "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Score $50 Off Your Order at Eyeconic",
+      "title": "25% Off – Grab Extra Savings at Eyeconic Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
-      "expires": "2026-12-15",
+      "expires": "2027-01-02",
       "verified": false,
-      "uses": 24,
+      "uses": 15,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,43 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 21,
+      "uses": 17,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8560235",
+      "type": "deal",
+      "badge": "$50",
+      "badgeSub": "OFF",
+      "title": "Score $50 Off Your Order at Eyeconic",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 15,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8412119",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Eyeconic Coupon Code: Take 15% Off Any Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8753998",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Valid on Any Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -66,30 +104,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "eyeconic-8896558",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Extra 25% Off Your Order at Eyeconic",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "eyeconic-8753998",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Valid on Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "eyeconic-8560234",
       "type": "deal",
       "badge": "10%",
@@ -98,41 +112,29 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
       "expires": "2026-12-15",
       "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8636221",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "Get $20 Off Now Using Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2026-12-19",
+      "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "eyeconic-8896559",
+      "id": "eyeconic-8726526",
       "type": "deal",
-      "badge": "$20",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Save $20 on Sunglasses",
+      "title": "10% Off – All Eyeglasses",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "eyeconic-8896555",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Take 25% Off with Eyeconic Coupon Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "eyeconic-8412119",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Eyeconic Coupon Code: Take 15% Off Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
-      "expires": "2027-01-02",
+      "expires": "2026-12-29",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -150,6 +152,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "eyeconic-8753995",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off – Cut Your Order Total in Half",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "eyeconic-8636220",
       "type": "deal",
       "badge": "15%",
@@ -162,11 +176,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "eyeconic-8896557",
+      "id": "eyeconic-8896556",
       "type": "deal",
-      "badge": "10%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Take 10% Off Your Order",
+      "title": "Up to 15% Off – Shop Eyeconic Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
       "expires": "2027-01-02",
       "verified": false,
@@ -174,11 +188,71 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "eyeconic-8896556",
+      "id": "eyeconic-8896557",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Save Instantly on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8896559",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "$20 Off – Shop Sunglasses Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8896555",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Save on Eyeconic Eyewear, Upgrade Your Look",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8412126",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Up to 15% Off with Eyeconic Coupon",
+      "title": "Eyeconic Promo Code: 15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8412124",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping at Eyeconic",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8412123",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Save 10% with Eyeconic Discount",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
       "expires": "2027-01-02",
       "verified": false,
@@ -193,6 +267,66 @@
       "title": "Save 10% on Everything at Eyeconic.",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
       "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8715099",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Grab Your Contacts with $250+ Purchase Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8715098",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Order Contact Lenses Today with Free 2nd Day Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8715097",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "$20 Off – Shop Eyewear on Orders of $100+ Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8715096",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "$20 Off – Order Your Complete Pair of Glasses Plus Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8715095",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Purchases for Students and Teachers",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2026-12-26",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -222,138 +356,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "eyeconic-8753995",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off – Cut Your Order Total in Half",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "eyeconic-8636222",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off Your Order — Claim Eyeconic Promo Code Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "eyeconic-8412126",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Eyeconic Promo Code: 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "eyeconic-8412124",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping at Eyeconic",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "eyeconic-8412123",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Save 10% with Eyeconic Discount",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "eyeconic-8726526",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – All Eyeglasses",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 19,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "eyeconic-8715099",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Grab Your Contacts with $250+ Purchase Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "eyeconic-8715098",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Order Contact Lenses Today with Free 2nd Day Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "eyeconic-8715097",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "$20 Off – Shop Eyewear on Orders of $100+ Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "eyeconic-8715096",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "$20 Off – Order Your Complete Pair of Glasses Plus Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "eyeconic-8715095",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Purchases for Students and Teachers",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "eyeconic-8754000",
       "type": "deal",
       "badge": "FREE",
@@ -374,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 8,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -402,15 +404,75 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "eyeconic-8636221",
+      "id": "eyeconic-8636222",
       "type": "deal",
-      "badge": "$20",
+      "badge": "5%",
       "badgeSub": "OFF",
-      "title": "Get $20 Off Now Using Promo Code",
+      "title": "5% Off Your Order — Claim Eyeconic Promo Code Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8476946",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "Save $20 on Sunglasses",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8476945",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Extra 25% Off Your Order at Eyeconic",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 35,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8476944",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Take 10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8476943",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Up to 15% Off with Eyeconic Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "eyeconic-8476942",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Take 25% Off with Eyeconic Coupon Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Eyeconic.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 71,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

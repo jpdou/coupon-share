@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "HA",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/harrahs-ac.webp",
+    "alt": "Harrah's Atlantic City logo"
   },
   "offers": [
     {
@@ -25,21 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Harrah's Atlantic City.",
       "expires": "2027-02-23",
       "verified": false,
-      "uses": 5,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "harrahs-ac-8519724",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Book Now: 20% Off Select Vegas Rooms",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Harrah's Atlantic City.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "harrahs-ac-8519718",
@@ -50,15 +40,27 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Harrah's Atlantic City.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "harrahs-ac-8519715",
+      "id": "harrahs-ac-8519724",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Room - Book Your Stay Now",
+      "title": "Book Now: 20% Off Select Vegas Rooms",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Harrah's Atlantic City.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "harrahs-ac-8519719",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Stays + $75 Dining Credit for a Relaxing Getaway",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Harrah's Atlantic City.",
       "expires": "2026-12-08",
       "verified": false,
@@ -102,18 +104,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "harrahs-ac-8519719",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Stays + $75 Dining Credit for a Relaxing Getaway",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Harrah's Atlantic City.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "harrahs-ac-8519717",
       "type": "deal",
       "badge": "25%",
@@ -135,6 +125,18 @@
       "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "harrahs-ac-8519715",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Room - Book Your Stay Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Harrah's Atlantic City.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]
