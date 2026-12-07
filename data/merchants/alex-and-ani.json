@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "AA",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/alex-and-ani.webp",
+    "alt": "Alex and Ani logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2100-01-02",
       "verified": false,
-      "uses": 129,
+      "uses": 69,
       "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available whilst stocks last. \"All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 77,
+      "uses": 52,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 40,
+      "uses": 33,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,33 +62,9 @@
       "badgeSub": "SHIPPING",
       "title": "Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 24,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "alex-and-ani-8405551",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Alex And Ani Coupon: Take 40% Off Any Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 14,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "alex-and-ani-8753733",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off – Shop Alex And Ani Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 11,
+      "uses": 20,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +76,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 7,
+      "uses": 14,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "alex-and-ani-8405551",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "Alex And Ani Coupon: Take 40% Off Any Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -106,33 +96,69 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Free Shipping Storewide at Alex and Ani",
+      "title": "Get Free Shipping Storewide - Shop Alex and Ani Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2027-01-02",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "alex-and-ani-8753733",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Shop Alex And Ani Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "alex-and-ani-8895233",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Elevate Your Look With Select Alex and Ani Pieces",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "alex-and-ani-8882711",
+      "id": "alex-and-ani-8405543",
       "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Alex & Ani Discount Code: 20% Off Your Order",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping Storewide at Alex and Ani",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "alex-and-ani-8814980",
+      "id": "alex-and-ani-8841296",
       "type": "deal",
-      "badge": "20%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "20% Off Your Order w/ Promo Code",
+      "title": "Enjoy 10% Off Your Order at Alex And Ani",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "alex-and-ani-8332362",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,31 +170,79 @@
       "badgeSub": "OFF",
       "title": "Sale On Sale! Extra 30% Off Sale Styles",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "alex-and-ani-8405543",
+      "id": "alex-and-ani-8405553",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping Storewide at Alex and Ani",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Alex and Ani Coupon: 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "alex-and-ani-8895233",
+      "id": "alex-and-ani-8405552",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Enjoy 15% Discount Using The Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "alex-and-ani-8405546",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Select Items at Alex and Ani",
+      "title": "Alex and Ani Code: Receive Up to 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "alex-and-ani-8405545",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Enjoy 20% Savings With Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "alex-and-ani-8405542",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Your Order w/ Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "alex-and-ani-8882711",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Alex & Ani Discount Code: 20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -186,90 +260,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "alex-and-ani-8405553",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Alex and Ani Coupon: 20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "alex-and-ani-8405552",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 15% Discount Using The Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 10,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "alex-and-ani-8841296",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 10% Off Your Order at Alex And Ani",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 12,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "alex-and-ani-8405546",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Alex and Ani Code: Receive Up to 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "alex-and-ani-8405545",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 20% Savings With Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "alex-and-ani-8405542",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Order w/ Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 10,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "alex-and-ani-8332362",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 11,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "alex-and-ani-8332363",
       "type": "deal",
       "badge": "10%",
@@ -278,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 10,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 10,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,19 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 10,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "alex-and-ani-8841297",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Sale On Sale! Extra 30% Off Sale Styles",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 15,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +304,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 47,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "alex-and-ani-8841297",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Sale On Sale! Extra 30% Off Sale Styles",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 14,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 12,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +352,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 12,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "alex-and-ani-8814980",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Your Order w/ Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 13,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 24,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 11,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 11,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 9,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 9,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 9,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 10,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 10,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 10,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 9,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 9,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 10,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 10,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 10,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 15,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +568,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 9,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Alex and Ani.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 48,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

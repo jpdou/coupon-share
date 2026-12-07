@@ -7,9 +7,11 @@ import { copyText } from "@/lib/clipboard";
 export function ShareStoreButton({
   slug,
   name,
+  className,
 }: {
   slug: string;
   name: string;
+  className?: string;
 }) {
   const { notify } = useSaved();
 
@@ -32,7 +34,11 @@ export function ShareStoreButton({
   }
 
   return (
-    <button type="button" onClick={() => void share()} className="btn btn-ghost">
+    <button
+      type="button"
+      onClick={() => void share()}
+      className={`btn btn-ghost ${className ?? ""}`}
+    >
       <Icon name="share" className="h-[15px] w-[15px]" />
       Share
     </button>

@@ -70,6 +70,16 @@ NEXT_PUBLIC_SITE_URL="https://www.example.com" npm run build
 npm run build
 ```
 
+### 数据索引与构建
+
+`npm run build` 会先执行 `scripts/build-catalog.mjs`，读取 `data/merchants/*.json` 并生成：
+
+- `data/generated/catalog.json`：商户摘要、分类、精选优惠等构建期数据
+- `public/data/stores.json`：供浏览器按需加载的商户列表
+- `public/data/offers/*.json`：按首字母分片的优惠索引，供搜索/联想按需加载
+
+这些文件属于构建产物，已在 `.gitignore` 中忽略。`scripts/build-next.mjs` 会为 Next.js 构建设置 4GB 堆内存，避免大量商户页面构建时内存不足。
+
 ### 构建产物
 
 构建完成后，静态文件输出到 `out/` 目录，主要包括：

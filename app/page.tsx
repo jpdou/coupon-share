@@ -6,7 +6,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { Newsletter } from "@/components/Newsletter";
 import { SearchForm } from "@/components/SearchForm";
 import { StoreBrowser } from "@/components/StoreBrowser";
-import { ALL_OFFERS, FEATURED_OFFERS, STORES } from "@/lib/stores";
+import { getFeaturedOffers, getPopularStores, getStats } from "@/lib/catalog";
 import { SITE_DESCRIPTION, SITE_URL, storesItemListJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -57,8 +57,10 @@ function FloatCard({
 }
 
 export default function HomePage() {
-  const featured = FEATURED_OFFERS.slice(0, 6);
-  const verifiedCount = ALL_OFFERS.filter((offer) => offer.verified).length;
+  const popularStores = getPopularStores(12);
+  const featured = getFeaturedOffers(6);
+  const stats = getStats();
+  const verifiedCount = stats.verified;
 
   const homeJsonLd = {
     "@context": "https://schema.org",
@@ -75,23 +77,23 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={homeJsonLd} />
-      <JsonLd data={storesItemListJsonLd(STORES)} />
+      <JsonLd data={storesItemListJsonLd(popularStores)} />
 
       <section className="hero-surface">
-        <div className="container-page relative z-[1] grid grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] items-center gap-[42px] py-[66px] pb-[74px] max-[940px]:grid-cols-1 max-[940px]:gap-7 max-[940px]:pb-[58px] max-[940px]:pt-[52px]">
+        <div className="container-page relative z-[1] grid grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] items-center gap-[42px] py-9 pb-12 max-[940px]:grid-cols-1 max-[940px]:gap-7 min-[940px]:py-[66px] min-[940px]:pb-[74px]">
           <div>
             <span className="inline-flex items-center gap-1.5 rounded-full border border-[rgba(63,143,47,0.25)] bg-white/70 px-3 py-1.5 text-xs font-bold tracking-[0.2px] text-brand-dark">
               <Icon name="sparkles" className="h-3.5 w-3.5" />
               Trusted by 2M+ smart shoppers
             </span>
-            <h1 className="mt-[18px] text-[clamp(38px,4.9vw,60px)] font-extrabold leading-[1.03] tracking-[-2.6px] text-ink">
+            <h1 className="mt-4 text-[clamp(34px,7.4vw,60px)] font-extrabold leading-[1.06] tracking-[-1.5px] text-ink sm:leading-[1.03] sm:tracking-[-2.6px]">
               Coupon codes that <em className="hero-em">actually work.</em>
             </h1>
-            <p className="mt-[18px] max-w-[550px] text-[16.5px] leading-[1.6] text-[#4b5545]">
+            <p className="mt-4 max-w-[550px] text-[15.5px] leading-[1.6] text-[#4b5545] sm:mt-[18px] sm:text-[16.5px]">
               Search thousands of verified promo codes and exclusive deals from
               the stores you already love. No sign-up, no spam, just savings.
             </p>
-            <div className="mt-[26px] max-w-[570px]">
+            <div className="mt-5 max-w-[570px] sm:mt-[26px]">
               <SearchForm
                 large
                 placeholder="Search Jeulia, Nike, Sephora and more"
@@ -108,34 +110,34 @@ export default function HomePage() {
                 <Link
                   key={slug}
                   href={`/coupons/${slug}/`}
-                  className="rounded-full border border-[rgba(63,143,47,0.25)] bg-white/60 px-2.5 py-1 font-semibold text-[#35502b] transition-colors hover:border-brand hover:bg-white"
+                  className="rounded-full border border-[rgba(63,143,47,0.25)] bg-white/60 px-3 py-1.5 font-semibold text-[#35502b] transition-colors hover:border-brand hover:bg-white"
                 >
                   {name}
                 </Link>
               ))}
             </div>
-            <div className="mt-8 flex gap-[38px] max-[640px]:gap-[26px]">
+            <div className="mt-7 grid grid-cols-3 gap-3 sm:mt-8 sm:flex sm:gap-[38px]">
               <div className="flex flex-col">
-                <strong className="text-[25px] font-extrabold leading-[1.1] tracking-[-0.8px] text-ink">
-                  {STORES.length}
+                <strong className="text-[22px] font-extrabold leading-[1.1] tracking-[-0.8px] text-ink sm:text-[25px]">
+                  {stats.stores}
                 </strong>
-                <span className="text-[11.5px] font-semibold tracking-[0.3px] text-[#71806a]">
+                <span className="text-[11px] font-semibold leading-snug tracking-[0.3px] text-[#71806a] sm:text-[11.5px]">
                   stores covered
                 </span>
               </div>
               <div className="flex flex-col">
-                <strong className="text-[25px] font-extrabold leading-[1.1] tracking-[-0.8px] text-ink">
-                  {ALL_OFFERS.length}
+                <strong className="text-[22px] font-extrabold leading-[1.1] tracking-[-0.8px] text-ink sm:text-[25px]">
+                  {stats.offers}
                 </strong>
-                <span className="text-[11.5px] font-semibold tracking-[0.3px] text-[#71806a]">
+                <span className="text-[11px] font-semibold leading-snug tracking-[0.3px] text-[#71806a] sm:text-[11.5px]">
                   live offers
                 </span>
               </div>
               <div className="flex flex-col">
-                <strong className="text-[25px] font-extrabold leading-[1.1] tracking-[-0.8px] text-ink">
+                <strong className="text-[22px] font-extrabold leading-[1.1] tracking-[-0.8px] text-ink sm:text-[25px]">
                   {verifiedCount}
                 </strong>
-                <span className="text-[11.5px] font-semibold tracking-[0.3px] text-[#71806a]">
+                <span className="text-[11px] font-semibold leading-snug tracking-[0.3px] text-[#71806a] sm:text-[11.5px]">
                   verified codes
                 </span>
               </div>
@@ -170,7 +172,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="py-[58px]">
+      <section className="py-10 sm:py-[58px]">
         <div className="container-page">
           <div className="section-head">
             <div>
@@ -181,11 +183,11 @@ export default function HomePage() {
               View all stores <Icon name="arrowRight" />
             </Link>
           </div>
-          <StoreBrowser stores={STORES} />
+          <StoreBrowser stores={popularStores} />
         </div>
       </section>
 
-      <section className="border-y border-[#e9eee4] bg-bg-alt py-[58px]">
+      <section className="border-y border-[#e9eee4] bg-bg-alt py-10 sm:py-[58px]">
         <div className="container-narrow">
           <div className="section-head">
             <div>
@@ -204,7 +206,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="py-[58px]">
+      <section className="py-10 sm:py-[58px]">
         <div className="container-page">
           <div className="section-head justify-center text-center">
             <div>
@@ -212,7 +214,7 @@ export default function HomePage() {
               <p>Three steps between you and a better price.</p>
             </div>
           </div>
-          <div className="mt-[30px] grid grid-cols-1 gap-[18px] sm:grid-cols-3">
+          <div className="mt-6 grid grid-cols-1 gap-[14px] sm:mt-[30px] sm:grid-cols-3 sm:gap-[18px]">
             {[
               {
                 icon: "search" as const,

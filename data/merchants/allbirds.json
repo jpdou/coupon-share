@@ -1,7 +1,7 @@
 {
   "slug": "allbirds",
   "name": "Allbirds",
-  "category": "Fashion",
+  "category": "Sneakers",
   "tagline": "Allbirds makes sustainable shopping rewarding for newcomers.",
   "rating": 4.3,
   "reviews": 18,
@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "A",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/allbirds.webp",
+    "alt": "Allbirds logo"
   },
   "offers": [
     {
@@ -21,13 +23,25 @@
       "type": "deal",
       "badge": "$100",
       "badgeSub": "OFF",
-      "title": "Free Socks With Orders Over $100",
+      "title": "$100+ Orders — Free Socks for Extra Comfort",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "allbirds-8882722",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Black Friday Sale! Extra 10% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "allbirds-8405635",
@@ -42,63 +56,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "allbirds-8882722",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Black Friday Sale! Extra 10% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "allbirds-8895253",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Mens Varsity Mushroom at Allbirds",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "allbirds-8405634",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Sitewide for Instant Savings",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "allbirds-8895252",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at Allbirds",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "allbirds-7987836",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
       "title": "15% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,7 +74,19 @@
       "badgeSub": "OFF",
       "title": "10% Off (Storewide) at Allbirds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "allbirds-8895253",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Grab Mens Varsity Mushroom at Allbirds Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,9 +98,9 @@
       "badgeSub": "OFF",
       "title": "10% Off (Storewide) at Allbirds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,7 +110,7 @@
       "badgeSub": "OFF",
       "title": "All Birds Coupon: 30% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "Take 30% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,9 +134,9 @@
       "badgeSub": "SHIPPING",
       "title": "Allbirds Coupon: Receive Free Shipping with $50 Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 10,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "Score 30% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +158,19 @@
       "badgeSub": "OFF",
       "title": "Receive $5 Off With Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "allbirds-8895252",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off - Shop Allbirds Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -234,6 +224,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "allbirds-8405634",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Sitewide for Instant Savings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 18,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "allbirds-8405633",
       "type": "deal",
       "badge": "15%",
@@ -266,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 9,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 23,
+      "uses": 16,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 8,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 25,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Allbirds.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

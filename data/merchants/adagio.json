@@ -1,7 +1,7 @@
 {
   "slug": "adagio",
   "name": "Adagio Teas",
-  "category": "Food & Drink",
+  "category": "Coffee Tea",
   "tagline": "Adagio Teas is your gourmet loose-leaf tea destination, serving up hundreds of blends — from everyday black and green to rare pu-erh and custom Fandom Blends — plus teaware, pantry goodies, and gift sets that'll make any tea lover smile.",
   "rating": 4.4,
   "reviews": 19,
@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "AT",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/adagio.webp",
+    "alt": "Adagio Teas logo"
   },
   "offers": [
-    {
-      "id": "adagio-8405199",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "Enjoy $5 Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adagio Teas.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "adagio-8405197",
       "type": "deal",
@@ -36,9 +25,22 @@
       "badgeSub": "OFF",
       "title": "$5 Off Your First Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adagio Teas.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "adagio-8405199",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "Enjoy $5 Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adagio Teas.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 16,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +50,21 @@
       "badgeSub": "GIFT",
       "title": "Adagio Teas Promo Code: Get Free Gift on Orders $59+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adagio Teas.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 10,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adagio-8841248",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "Enjoy $5 Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adagio Teas.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,19 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adagio Teas.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 10,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adagio-8841248",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "Enjoy $5 Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adagio Teas.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 10,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

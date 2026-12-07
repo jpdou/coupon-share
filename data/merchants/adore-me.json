@@ -1,7 +1,7 @@
 {
   "slug": "adore-me",
   "name": "Adore Me",
-  "category": "Fashion",
+  "category": "Lingerie",
   "tagline": "Adore Me offers premium lingerie, sleepwear, and swimwear at affordable prices.",
   "rating": 4.5,
   "reviews": 436,
@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "AM",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/adore-me.webp",
+    "alt": "Adore Me logo"
   },
   "offers": [
     {
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 7,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -54,49 +56,25 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "adore-me-8405261",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "adore-me-8895183",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Storewide at Adore Me",
+      "title": "10% Off – Grab Adore Me Lingerie Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "adore-me-8405255",
+      "id": "adore-me-8405258",
       "type": "deal",
       "badge": "60%",
       "badgeSub": "OFF",
-      "title": "Adore Me Coupon: 60% Off All Orders",
+      "title": "Take 60% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adore-me-8895181",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "Get $15 Off All Orders With This Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -106,11 +84,11 @@
       "type": "deal",
       "badge": "50%",
       "badgeSub": "OFF",
-      "title": "50% Off Storewide at Adore Me",
+      "title": "50% Off – Shop Adore Me Storewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -122,7 +100,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adore-me-8895181",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "$15 Off – Claim Now on All Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adore-me-8405261",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 13,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +134,9 @@
       "badgeSub": "OFF",
       "title": "$15 Off Selected Products at Adore Me",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +146,9 @@
       "badgeSub": "OFF",
       "title": "50% Off Storewide at Adore Me",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,21 +158,9 @@
       "badgeSub": "OFF",
       "title": "55% Off Your Order with Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adore-me-8405258",
-      "type": "deal",
-      "badge": "60%",
-      "badgeSub": "OFF",
-      "title": "Take 60% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 6,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,9 +170,9 @@
       "badgeSub": "OFF",
       "title": "Adore Me Coupon: Up to 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,9 +182,21 @@
       "badgeSub": "OFF",
       "title": "Get 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 6,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adore-me-8405255",
+      "type": "deal",
+      "badge": "60%",
+      "badgeSub": "OFF",
+      "title": "Adore Me Coupon: 60% Off All Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,9 +206,9 @@
       "badgeSub": "OFF",
       "title": "Adore Me Coupon: 50% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 6,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,9 +218,9 @@
       "badgeSub": "OFF",
       "title": "Up to 55% Off Your Order with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -228,9 +230,9 @@
       "badgeSub": "OFF",
       "title": "Take Up to 40% Off First Vip Set",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -240,9 +242,9 @@
       "badgeSub": "OFF",
       "title": "Adore Me Promo Code: Receive $15 Off Select Purchases",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 7,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -252,9 +254,9 @@
       "badgeSub": "OFF",
       "title": "Save 60% Off With This Adore Me Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 10,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 9,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 11,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 21,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 8,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 17,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 25,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 11,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +568,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adore Me.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

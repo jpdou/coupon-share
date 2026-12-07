@@ -1,4 +1,4 @@
-import type { Offer, Store } from "./data";
+import type { Offer, Store, StoreSummary } from "./data";
 import { bestPercent } from "./utils";
 
 export const SITE_URL = (
@@ -18,7 +18,7 @@ export function storePath(slug: string): string {
   return `/coupons/${slug}/`;
 }
 
-export function topOfferOf(store: Store): Offer {
+export function topOfferOf(store: Store): Offer | undefined {
   return [...store.offers].sort(
     (a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured))
   )[0];
@@ -40,9 +40,11 @@ export function getStoreFaqs(store: Store): { question: string; answer: string }
     },
     {
       question: `What is the best ${store.name} discount right now?`,
-      answer: percent
-        ? `Our strongest current offer is ${topOffer.title} — up to ${percent}% off. It is updated daily, so bookmark this page before your next order.`
-        : `Our strongest current offer is ${topOffer.title}. It is updated daily, so bookmark this page before your next order.`,
+      answer: topOffer
+        ? percent
+          ? `Our strongest current offer is ${topOffer.title} — up to ${percent}% off. It is updated daily, so bookmark this page before your next order.`
+          : `Our strongest current offer is ${topOffer.title}. It is updated daily, so bookmark this page before your next order.`
+        : `We don't have a live ${store.name} offer right now. New codes are checked every day, so check back soon or browse similar stores.`,
     },
     {
       question: `Can I combine multiple ${store.name} coupons?`,
@@ -166,7 +168,7 @@ export function faqJsonLd(faqs: { question: string; answer: string }[]) {
   };
 }
 
-export function storesCollectionJsonLd(stores: Store[]) {
+export function storesCollectionJsonLd(stores: StoreSummary[]) {
   return {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -190,7 +192,7 @@ export function storesCollectionJsonLd(stores: Store[]) {
   };
 }
 
-export function storesItemListJsonLd(stores: Store[]) {
+export function storesItemListJsonLd(stores: StoreSummary[]) {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",

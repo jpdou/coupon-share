@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "AC",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/accessoryconcierge.webp",
+    "alt": "Accessory Concierge logo"
   },
   "offers": [
-    {
-      "id": "accessoryconcierge-8899683",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Select Items at Accessory Concierge",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Accessory Concierge.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "accessoryconcierge-7990862",
       "type": "deal",
@@ -36,9 +25,22 @@
       "badgeSub": "OFF",
       "title": "50% Off (Storewide) at Accessory Concierge",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Accessory Concierge.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-04",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "accessoryconcierge-8899683",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Refresh Your Style with Select Accessories from Accessory Concierge",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Accessory Concierge.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Select Items at Accessory Concierge",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Accessory Concierge.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-04",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Accessory Concierge.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

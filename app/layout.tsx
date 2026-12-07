@@ -4,8 +4,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
 import { SavedProvider } from "@/components/SavedProvider";
-import { StoreDataProvider } from "@/components/StoreDataProvider";
-import { CATEGORIES, STORES } from "@/lib/stores";
+import { getCategories, getPopularStores } from "@/lib/catalog";
 import {
   SITE_DESCRIPTION,
   SITE_NAME,
@@ -50,25 +49,27 @@ export const viewport: Viewport = {
   themeColor: "#3f8f2f",
   width: "device-width",
   initialScale: 1,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
+  const categories = getCategories();
+  const popularStores = getPopularStores(6);
+
   return (
     <html lang="en">
       <body>
         <JsonLd data={websiteJsonLd()} />
         <JsonLd data={organizationJsonLd()} />
-        <StoreDataProvider stores={STORES} categories={CATEGORIES}>
-          <SavedProvider>
-            <div className="flex min-h-screen flex-col">
-              <Header />
-              <main className="flex-1">{children}</main>
-              <Footer />
-            </div>
-          </SavedProvider>
-        </StoreDataProvider>
+        <SavedProvider>
+          <div className="flex min-h-screen flex-col">
+            <Header categories={categories} />
+            <main className="flex-1">{children}</main>
+            <Footer popularStores={popularStores} categories={categories} />
+          </div>
+        </SavedProvider>
       </body>
     </html>
   );

@@ -5,16 +5,14 @@ import { CouponCard } from "@/components/CouponCard";
 import { Icon } from "@/components/Icons";
 import { EmptyState, PageHero } from "@/components/PageHero";
 import { useSaved } from "@/components/SavedProvider";
-import { useStoreData } from "@/components/StoreDataProvider";
 
 export function SavedList() {
   const { saved, ready, clear } = useSaved();
-  const { allOffers } = useStoreData();
-  const offers = allOffers.filter((offer) => saved.includes(offer.id));
+  const offers = saved;
 
   if (!ready) {
     return (
-      <section className="py-[58px]">
+      <section className="py-8 sm:py-[58px]">
         <div className="container-page text-sm text-muted">
           Loading your saved coupons…
         </div>
@@ -34,13 +32,13 @@ export function SavedList() {
         crumbs={[{ label: "Home", href: "/" }, { label: "Saved coupons" }]}
         extra={
           offers.length ? (
-            <button type="button" onClick={clear} className="btn btn-ghost">
+            <button type="button" onClick={clear} className="btn btn-ghost w-full sm:w-auto">
               Clear all
             </button>
           ) : undefined
         }
       />
-      <section className="py-[58px]">
+      <section className="py-8 sm:py-[58px]">
         <div className="container-page">
           {offers.length ? (
             <div className="flex flex-col gap-3.5">

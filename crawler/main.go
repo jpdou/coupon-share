@@ -4,6 +4,7 @@ import (
 	"errors"
 	"flag"
 	"log"
+	"net/http"
 	"os"
 	"path/filepath"
 	"strings"
@@ -14,6 +15,7 @@ func main() {
 	log.SetFlags(0)
 
 	outDir := flag.String("out", defaultOutDir(), "directory for one <slug>.json file per merchant")
+	logoDir := flag.String("logo-dir", defaultLogoDir(), "directory for downloaded merchant logos (served from /logos)")
 	queuePath := flag.String("queue", defaultQueuePath(), "merchant queue file consumed by default (one slug per line)")
 	brand := flag.String("brand", "", "comma-separated merchant slugs or Groupon coupon URLs to crawl instead of the queue")
 	limit := flag.Int("limit", 0, "maximum number of pending merchants to crawl this run (0 = all pending)")
@@ -101,6 +103,7 @@ func main() {
 	}
 
 	crawler := newCrawler(*timeout, browser)
+	logoClient := &http.Client{Timeout: *timeout}
 
 	var done, empty, failed, skipped, pending, processed int
 	for _, slug := range slugs {
@@ -130,6 +133,19 @@ func main() {
 			log.Printf("Cloudflare blocked Groupon for merchant %q; stopping this run. Finished progress and output files were kept.", slug)
 			browser.Close()
 			os.Exit(1)
+		}
+		if err == nil {
+			if store.Logo.SourceURL != "" {
+				logoPath, logoErr := downloadLogo(logoClient, store.Logo.SourceURL, slug, *logoDir)
+				if logoErr != nil {
+					log.Printf("LOGO  %-32s download failed: %v", slug, logoErr)
+				} else {
+					store.Logo.ImageURL = logoPath
+					log.Printf("LOGO  %-32s %s", slug, logoPath)
+				}
+			} else {
+				log.Printf("LOGO  %-32s not found; keeping text/bg fallback", slug)
+			}
 		}
 		switch {
 		case err == nil:
@@ -179,6 +195,13 @@ func defaultQueuePath() string {
 		return "brands.txt"
 	}
 	return filepath.Join("crawler", "brands.txt")
+}
+
+func defaultLogoDir() string {
+	if wd, err := os.Getwd(); err == nil && strings.EqualFold(filepath.Base(wd), "crawler") {
+		return filepath.Join("..", "public", "logos")
+	}
+	return filepath.Join("public", "logos")
 }
 
 func normalizeSlug(raw string) string {

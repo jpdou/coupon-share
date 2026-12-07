@@ -9,36 +9,38 @@
   "website": "afflictionclothing.com",
   "websiteUrl": "https://www.afflictionclothing.com",
   "founded": 0,
-  "shipping": "Free Shipping On (Storewide) at Affliction Clothing",
+  "shipping": "Free Shipping Storewide at Affliction Clothing",
   "returns": "30-day returns",
   "logo": {
     "text": "A",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/afflictionclothing.webp",
+    "alt": "Affliction logo"
   },
   "offers": [
-    {
-      "id": "afflictionclothing-8884726",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "afflictionclothing-8884725",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Sitewide No Minimum Spend",
+      "title": "20% Off – Shop Sitewide Now, No Minimum Spend",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 5,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "afflictionclothing-8884726",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Get 20% Off Your Order Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,19 +50,7 @@
       "badgeSub": "OFF",
       "title": "30% Off All Sale Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "afflictionclothing-8884720",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "$20 Off Orders Over $99",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2026-12-31",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,9 +74,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Sitewide No Minimum Spend",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,7 +86,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Sitewide With No Minimum Spend",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "Extra 10% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "$20 Off Orders Over $99",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,9 +134,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,9 +158,9 @@
       "badgeSub": "OFF",
       "title": "7% Off (Storewide) at Affliction Clothing",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,57 +170,45 @@
       "badgeSub": "OFF",
       "title": "10% Off (Storewide) at Affliction Clothing",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "afflictionclothing-8899721",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping On (Storewide) at Affliction Clothing",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Skip Shipping Costs on Every Affliction Clothing Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "afflictionclothing-8899720",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping On (Storewide) at Affliction Clothing",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Skip Shipping Costs on Every Affliction Clothing Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "afflictionclothing-8884724",
+      "id": "afflictionclothing-7351804",
       "type": "deal",
-      "badge": "20%",
+      "badge": "$10",
       "badgeSub": "OFF",
-      "title": "20% Off Sitewide With No Minimum Spend",
+      "title": "$10 Off Storewide at Affliction Clothing",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2026-12-31",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "afflictionclothing-8884723",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off All Sale Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -238,35 +216,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Your Order",
+      "title": "Get 20% Off Your Order Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "afflictionclothing-8884721",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Extra 10% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "afflictionclothing-8884719",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -274,9 +228,129 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Your Order",
+      "title": "10% Off – Save on Your Entire Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
       "expires": "2026-12-31",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "afflictionclothing-8884720",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "$20 Off – Shop Orders Over $99 Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "afflictionclothing-8884723",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Shop All Sale Items Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "afflictionclothing-8884719",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Shop Sitewide Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "afflictionclothing-8884721",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Extra 10% Off All Sitewide Purchases",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "afflictionclothing-8884724",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Sitewide With No Minimum Purchase Required",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "afflictionclothing-8844958",
+      "type": "deal",
+      "badge": "7%",
+      "badgeSub": "OFF",
+      "title": "7% Off (Storewide) at Affliction Clothing",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "afflictionclothing-8844957",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off (Storewide) at Affliction Clothing",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "afflictionclothing-8844952",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off (Storewide) at Affliction Clothing",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "afflictionclothing-8827837",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off Storewide at Affliction Clothing",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "afflictionclothing-8844960",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off (Storewide) at Affliction Clothing",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
+      "expires": "2026-12-28",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -290,79 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "afflictionclothing-7351804",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off Storewide at Affliction Clothing",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "afflictionclothing-8827837",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off Storewide at Affliction Clothing",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "afflictionclothing-8844952",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at Affliction Clothing",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "afflictionclothing-8844958",
-      "type": "deal",
-      "badge": "7%",
-      "badgeSub": "OFF",
-      "title": "7% Off (Storewide) at Affliction Clothing",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "afflictionclothing-8844957",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at Affliction Clothing",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "afflictionclothing-8844960",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at Affliction Clothing",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 3,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 24,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 9,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 9,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,19 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "afflictionclothing-8648559",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "$15 Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -455,42 +445,6 @@
       "badge": "$5",
       "badgeSub": "OFF",
       "title": "$5 Off Storewide (Minimum Order: $50) at Affliction Clothing",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "afflictionclothing-8648556",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at Affliction Clothing",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "afflictionclothing-8648555",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping Storewide at Affliction Clothing",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "afflictionclothing-8648552",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at Affliction Clothing",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
       "expires": "2026-12-10",
       "verified": false,
@@ -506,7 +460,43 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "afflictionclothing-8648556",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off (Storewide) at Affliction Clothing",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
+      "expires": "2026-12-10",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "afflictionclothing-8648555",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping Storewide at Affliction Clothing",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
+      "expires": "2026-12-10",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "afflictionclothing-8648552",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide at Affliction Clothing",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
+      "expires": "2026-12-10",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +508,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "afflictionclothing-8648559",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "$15 Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Affliction.",
+      "expires": "2026-12-10",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

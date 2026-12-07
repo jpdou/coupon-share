@@ -84,6 +84,11 @@ func parseMerchant(slug string, body []byte) (*Merchant, error) {
 		store.Category = mapCategory(findCategoryLink(doc))
 	}
 	if store.Category == "" {
+		if nameCategory := mapCategory(store.Name); canonicalCategories[nameCategory] {
+			store.Category = nameCategory
+		}
+	}
+	if store.Category == "" {
 		store.Category = "Other"
 	}
 
@@ -99,6 +104,10 @@ func parseMerchant(slug string, body []byte) (*Merchant, error) {
 	}
 	store.Website, store.WebsiteURL = findWebsite(doc)
 	store.Logo = makeLogo(slug, store.Name)
+	if src, alt := findLogo(doc, store.Name); src != "" {
+		store.Logo.SourceURL = src
+		store.Logo.Alt = alt
+	}
 
 	astroOffers := parseAstroOffers(doc, slug, store.Name, store.Category)
 	if len(astroOffers) > 0 {
@@ -165,17 +174,46 @@ func parseStructuredData(doc *html.Node) pageMeta {
 
 func breadcrumbCategory(breadcrumb map[string]any) string {
 	items, _ := breadcrumb["itemListElement"].([]any)
-	if len(items) < 2 {
+	if len(items) < 3 {
+		// Pages without a category crumb look like "Coupons > ExpressVPN";
+		// the second item is the merchant, not a category.
 		return ""
 	}
-	entry, ok := items[1].(map[string]any)
-	if !ok {
+
+	type crumb struct {
+		name string
+		id   string
+	}
+	crumbs := make([]crumb, 0, len(items))
+	for _, raw := range items {
+		entry, ok := raw.(map[string]any)
+		if !ok {
+			continue
+		}
+		item := crumb{name: asString(entry["name"])}
+		switch value := entry["item"].(type) {
+		case map[string]any:
+			if item.name == "" {
+				item.name = asString(value["name"])
+			}
+			item.id = asString(value["@id"])
+		case string:
+			item.id = value
+		}
+		crumbs = append(crumbs, item)
+	}
+	if len(crumbs) < 3 {
 		return ""
 	}
-	if item, ok := entry["item"].(map[string]any); ok {
-		return asString(item["name"])
+
+	// Prefer an explicit category crumb when Groupon provides one.
+	for i := len(crumbs) - 2; i >= 0; i-- {
+		if strings.Contains(crumbs[i].id, "/coupons/categories/") {
+			return crumbs[i].name
+		}
 	}
-	return asString(entry["item"])
+	// Otherwise the last crumb is the merchant and the one before it is the category.
+	return crumbs[len(crumbs)-2].name
 }
 
 func parseEmbeddedOffers(doc *html.Node) (string, []embeddedOffer) {
@@ -511,8 +549,21 @@ func findStoreName(doc *html.Node) string {
 }
 
 func findCategoryLink(doc *html.Node) string {
-	var name string
+	var breadcrumb *html.Node
 	walk(doc, func(node *html.Node) {
+		if breadcrumb != nil || node.Type != html.ElementNode || node.Data != "nav" {
+			return
+		}
+		if strings.EqualFold(attr(node, "aria-label"), "Breadcrumb") {
+			breadcrumb = node
+		}
+	})
+	if breadcrumb == nil {
+		return ""
+	}
+
+	var name string
+	walk(breadcrumb, func(node *html.Node) {
 		if name != "" || node.Type != html.ElementNode || node.Data != "a" {
 			return
 		}

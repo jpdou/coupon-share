@@ -4,7 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "predev": "node scripts/build-catalog.mjs",
+    "build": "node scripts/build-next.mjs",
+    "prebuild": "node scripts/build-catalog.mjs",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

@@ -7,12 +7,10 @@ import { cn } from "@/lib/utils";
 import { Icon } from "./Icons";
 import { useSaved } from "./SavedProvider";
 import { SearchForm } from "./SearchForm";
-import { useStoreData } from "./StoreDataProvider";
 
-export function Header() {
+export function Header({ categories }: { categories: string[] }) {
   const pathname = usePathname();
-  const { saved, notify } = useSaved();
-  const { categories } = useStoreData();
+  const { saved } = useSaved();
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeCategory, setActiveCategory] = useState<string | null>(null);
 
@@ -35,7 +33,7 @@ export function Header() {
 
   return (
     <>
-      <div className="bg-brand-deep text-[12.5px] text-[#d7e8cd]">
+      <div className="bg-brand-deep text-[11.5px] text-[#d7e8cd] sm:text-[12.5px]">
         <div className="container-page flex min-h-9 items-center justify-between gap-5">
           <span className="inline-flex items-center gap-[7px]">
             <Icon name="shield" className="h-3.5 w-3.5 text-[#9fd08a]" />
@@ -45,46 +43,34 @@ export function Header() {
             <Link href="/coupons/" className="transition-colors hover:text-white">
               Browse coupons
             </Link>
-            <button
-              type="button"
-              onClick={() => notify("This is a static demo — this section is not connected yet.")}
-              className="transition-colors hover:text-white"
-            >
-              Get the app
-            </button>
           </div>
         </div>
       </div>
 
       <header className="sticky top-0 z-[60] border-b border-line bg-white shadow-header">
-        <div className="container-page flex flex-wrap items-center gap-[22px] py-[13px] max-[860px]:gap-3 max-[860px]:py-3">
+        <div className="container-page flex flex-wrap items-center justify-between gap-[22px] py-[13px] max-[860px]:gap-x-3 max-[860px]:gap-y-2.5 max-[860px]:py-3 max-[400px]:gap-x-2">
           <Link
             href="/"
             aria-label="CouponShare home"
-            className="order-1 inline-flex shrink-0 items-center gap-[9px] text-[21px] font-extrabold tracking-[-0.6px] text-ink"
+            className="order-1 inline-flex shrink-0 items-center gap-2 text-[19px] font-extrabold tracking-[-0.6px] text-ink sm:gap-[9px] sm:text-[21px]"
           >
-            <span className="grid h-[38px] w-[38px] -rotate-6 place-items-center rounded-[11px] bg-brand text-white shadow-[0_5px_12px_rgba(63,143,47,0.24)]">
-              <Icon name="ticket" className="h-[21px] w-[21px]" />
+            <span className="grid h-9 w-9 -rotate-6 place-items-center rounded-[10px] bg-brand text-white shadow-[0_5px_12px_rgba(63,143,47,0.24)] sm:h-[38px] sm:w-[38px] sm:rounded-[11px]">
+              <Icon name="ticket" className="h-5 w-5 sm:h-[21px] sm:w-[21px]" />
             </span>
             <span>
               Coupon<span className="text-brand">Share</span>
             </span>
           </Link>
 
-          <span className="inline-flex items-center gap-[5px] whitespace-nowrap text-[12.5px] font-semibold text-muted max-[1080px]:hidden">
-            <Icon name="pin" className="h-[15px] w-[15px] text-brand" />
-            <span>New York, NY</span>
-          </span>
-
-          <div className="order-3 max-w-[560px] flex-1 max-[860px]:basis-full max-[860px]:max-w-none">
+          <div className="order-3 max-w-[560px] flex-1 max-[860px]:basis-full max-[860px]:max-w-none min-[861px]:order-2">
             <SearchForm />
           </div>
 
-          <div className="order-2 ml-auto flex items-center gap-2">
+          <div className="order-2 flex items-center gap-2 min-[861px]:order-3">
             <Link
               href="/saved/"
               aria-label="Saved coupons"
-              className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-2 text-[13px] font-bold text-ink transition-colors hover:bg-bg-alt"
+              className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-2 text-[13px] font-bold text-ink transition-colors hover:bg-bg-alt max-[860px]:min-h-11 max-[860px]:min-w-11 max-[860px]:justify-center max-[400px]:px-1.5"
             >
               <Icon name="bookmark" className="h-[17px] w-[17px]" />
               <span className="max-[860px]:hidden">Saved</span>
@@ -94,19 +80,10 @@ export function Header() {
             </Link>
             <button
               type="button"
-              onClick={() =>
-                notify("This static demo does not include accounts yet.")
-              }
-              className="btn btn-outline btn-sm max-[860px]:hidden"
-            >
-              Sign in
-            </button>
-            <button
-              type="button"
               onClick={() => setMenuOpen((open) => !open)}
               aria-label={menuOpen ? "Close menu" : "Open menu"}
               aria-expanded={menuOpen}
-              className="hidden h-[38px] w-[38px] place-items-center rounded-[10px] border border-line bg-white text-ink max-[860px]:grid"
+              className="hidden h-11 w-11 place-items-center rounded-[10px] border border-line bg-white text-ink max-[860px]:grid"
             >
               <Icon name={menuOpen ? "close" : "menu"} />
             </button>
@@ -151,21 +128,22 @@ export function Header() {
         </nav>
 
         {menuOpen ? (
-          <div className="absolute left-0 right-0 top-full z-[70] flex max-h-[calc(100vh-90px)] flex-col overflow-y-auto border-t border-line bg-white px-6 pb-6 pt-3.5 shadow-[0_22px_40px_rgba(18,38,14,0.16)]">
+          <div className="absolute left-0 right-0 top-full z-[70] flex max-h-[calc(100dvh-120px)] flex-col overflow-y-auto overscroll-contain border-t border-line bg-white px-5 pb-5 pt-3.5 shadow-[0_22px_40px_rgba(18,38,14,0.16)]">
             <div className="flex items-center justify-between pb-1.5 text-ink">
               <strong>Menu</strong>
               <button
                 type="button"
                 onClick={() => setMenuOpen(false)}
                 aria-label="Close menu"
-                className="grid h-[34px] w-[34px] place-items-center rounded-lg bg-bg-alt text-muted"
+                className="grid h-10 w-10 place-items-center rounded-lg bg-bg-alt text-muted"
               >
                 <Icon name="close" />
               </button>
             </div>
             <Link
               href="/coupons/"
-              className="flex items-center gap-2 border-b border-[#f1f4ec] py-3 text-[14.5px] font-semibold text-ink"
+              onClick={() => setMenuOpen(false)}
+              className="flex min-h-[48px] items-center gap-2 border-b border-[#f1f4ec] py-3 text-[14.5px] font-semibold text-ink"
             >
               All coupons
             </Link>
@@ -173,14 +151,16 @@ export function Header() {
               <Link
                 key={category}
                 href={`/coupons/?category=${encodeURIComponent(category)}`}
-                className="flex items-center gap-2 border-b border-[#f1f4ec] py-3 text-[14.5px] font-semibold text-ink"
+                onClick={() => setMenuOpen(false)}
+                className="flex min-h-[48px] items-center gap-2 border-b border-[#f1f4ec] py-3 text-[14.5px] font-semibold text-ink"
               >
                 {category}
               </Link>
             ))}
             <Link
               href="/saved/"
-              className="flex items-center gap-2 border-b border-[#f1f4ec] py-3 text-[14.5px] font-semibold text-ink"
+              onClick={() => setMenuOpen(false)}
+              className="flex min-h-[48px] items-center gap-2 border-b border-[#f1f4ec] py-3 text-[14.5px] font-semibold text-ink"
             >
               <Icon name="bookmark" className="h-4 w-4 text-brand" />
               Saved coupons
@@ -188,15 +168,6 @@ export function Header() {
                 {saved.length}
               </span>
             </Link>
-            <button
-              type="button"
-              onClick={() =>
-                notify("This static demo does not include accounts yet.")
-              }
-              className="btn btn-primary mt-3.5"
-            >
-              Sign in
-            </button>
           </div>
         ) : null}
       </header>

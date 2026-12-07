@@ -13,32 +13,34 @@
   "returns": "",
   "logo": {
     "text": "A",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/agoda.jpg",
+    "alt": "Agoda logo"
   },
   "offers": [
     {
-      "id": "agoda-8559389",
+      "id": "agoda-8405378",
       "type": "deal",
-      "badge": "8%",
+      "badge": "52%",
       "badgeSub": "OFF",
-      "title": "Up To 8% Off + Up To $50 Off Hotels With Spend $120",
+      "title": "Agoda Coupon: 52% Off All Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2026-12-15",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 28,
+      "uses": 65,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
     {
-      "id": "agoda-8814886",
+      "id": "agoda-8405364",
       "type": "deal",
-      "badge": "10%",
+      "badge": "35%",
       "badgeSub": "OFF",
-      "title": "10% Off Hotel Bookings",
+      "title": "Get 35% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 43,
+      "uses": 35,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,19 +52,55 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 5,
+      "uses": 22,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "agoda-8635640",
+      "id": "agoda-8405365",
       "type": "deal",
-      "badge": "8%",
+      "badge": "$40",
       "badgeSub": "OFF",
-      "title": "8% Off Worldwide Hotel Bookings — Book Now",
+      "title": "Save $40 off With Hotel Booking Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2026-12-19",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 9,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "agoda-8405377",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "Agoda Discount Code: Extra $20 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "agoda-8475912",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Take 10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "agoda-8814886",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Hotel Bookings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,53 +112,77 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 9,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "agoda-8405364",
+      "id": "agoda-8559389",
       "type": "deal",
-      "badge": "35%",
+      "badge": "8%",
       "badgeSub": "OFF",
-      "title": "Get 35% Off Your Purchase",
+      "title": "Up To 8% Off + Up To $50 Off Hotels With Spend $120",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-15",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "agoda-8405380",
+      "id": "agoda-8882707",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
       "title": "10% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "agoda-8405378",
+      "id": "agoda-8405368",
       "type": "deal",
-      "badge": "52%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Agoda Coupon: 52% Off All Orders",
+      "title": "Agoda Coupon: 10% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "agoda-8882704",
+      "id": "agoda-8895200",
       "type": "deal",
-      "badge": "8%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Agoda Coupon: 8% Off Your Purchase",
+      "title": "Up to 10% Off – Save on Agoda Hotel Bookings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "agoda-8882705",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Agoda Special Deal: Up to 5% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "agoda-8814873",
+      "type": "deal",
+      "badge": "$40",
+      "badgeSub": "OFF",
+      "title": "Save $40 off With Hotel Booking Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
+      "expires": "2026-12-27",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -131,6 +193,18 @@
       "badge": "30%",
       "badgeSub": "OFF",
       "title": "฿1,600 + 30% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "agoda-8635640",
+      "type": "deal",
+      "badge": "8%",
+      "badgeSub": "OFF",
+      "title": "8% Off Worldwide Hotel Bookings — Book Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
       "expires": "2026-12-19",
       "verified": false,
@@ -150,27 +224,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "agoda-8882707",
+      "id": "agoda-8405380",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
       "title": "10% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "agoda-8405368",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Agoda Coupon: 10% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -178,21 +240,9 @@
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "5% Off Select Items (Must Order No Have Limited Of Artic) No Have Restrictions at Agoda",
+      "title": "5% Off – Book Select Agoda Stays Now, No Restrictions",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "agoda-8895200",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get Up to 10% Off Booking with Code at Agoda",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -202,11 +252,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Storewide at Agoda",
+      "title": "10% Off - Save on Every Agoda Hotel Booking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,33 +266,9 @@
       "badgeSub": "OFF",
       "title": "Get 5% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "agoda-8882705",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Agoda Special Deal: Up to 5% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "agoda-8405377",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "Agoda Discount Code: Extra $20 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -252,9 +278,9 @@
       "badgeSub": "OFF",
       "title": "Save Up to 5% on Any Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -264,9 +290,9 @@
       "badgeSub": "OFF",
       "title": "Up to 5% Off Your Order with Agoda Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -276,9 +302,9 @@
       "badgeSub": "OFF",
       "title": "Take 5% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -288,9 +314,21 @@
       "badgeSub": "OFF",
       "title": "Agoda Offer: Enjoy 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 10,
+      "uses": 9,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "agoda-8882704",
+      "type": "deal",
+      "badge": "8%",
+      "badgeSub": "OFF",
+      "title": "Agoda Coupon: 8% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -300,9 +338,9 @@
       "badgeSub": "OFF",
       "title": "7% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -312,9 +350,9 @@
       "badgeSub": "OFF",
       "title": "Agoda Discount Code: Up to 5% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -324,9 +362,9 @@
       "badgeSub": "OFF",
       "title": "Get 8% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -336,45 +374,9 @@
       "badgeSub": "OFF",
       "title": "Get Up To 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "agoda-8475912",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 72,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "agoda-8405365",
-      "type": "deal",
-      "badge": "$40",
-      "badgeSub": "OFF",
-      "title": "Save $40 off With Hotel Booking Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "agoda-8895198",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -390,39 +392,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "agoda-8814881",
+      "id": "agoda-8895198",
       "type": "deal",
-      "badge": "5%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Save Up to 5% on Any Purchase",
+      "title": "10% Off - Immediate Savings on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-02",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "agoda-8814880",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Up to 5% Off Your Order with Agoda Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "agoda-8814882",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "Agoda Discount Code: Extra $20 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 27,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,19 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "agoda-8814873",
-      "type": "deal",
-      "badge": "$40",
-      "badgeSub": "OFF",
-      "title": "Save $40 off With Hotel Booking Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 9,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 8,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +496,43 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "agoda-8814881",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Save Up to 5% on Any Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "agoda-8814880",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Up to 5% Off Your Order with Agoda Discount Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "agoda-8814882",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "Agoda Discount Code: Extra $20 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 22,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +568,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -590,7 +592,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Agoda.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -1,7 +1,7 @@
 {
   "slug": "airdoctor",
   "name": "AirDoctor",
-  "category": "Home & Living",
+  "category": "Cleaning",
   "tagline": "AirDoctor builds professional-grade air purifiers that capture contaminants as small as 0.003 microns, and right now, smart shoppers can stretch their budget further than you'd expect.",
   "rating": 4.5,
   "reviews": 338,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "A",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/airdoctor.jpg",
+    "alt": "AirDoctor logo"
   },
   "offers": [
     {

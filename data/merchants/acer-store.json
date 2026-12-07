@@ -1,7 +1,7 @@
 {
   "slug": "acer-store",
   "name": "Acer",
-  "category": "Electronics",
+  "category": "Laptops",
   "tagline": "Acer's delivering serious savings right now, with gaming monitors slashed up to 56% off and their popular Nitro laptops starting at $999.",
   "rating": 4.5,
   "reviews": 491,
@@ -13,22 +13,11 @@
   "returns": "15-day returns",
   "logo": {
     "text": "A",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/acer-store.webp",
+    "alt": "Acer logo"
   },
   "offers": [
-    {
-      "id": "acer-store-8774250",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Save 10% at Acer with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "acer-store-8405145",
       "type": "deal",
@@ -36,70 +25,11 @@
       "badgeSub": "OFF",
       "title": "10% Off For New Customers",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "acer-store-8405146",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Acer Offer: 30% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "acer-store-8814744",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Take 5% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "acer-store-8882678",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Save 5% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "acer-store-8737810",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off – Lower Your Order Total Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "acer-store-8814749",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Get 5% Off Any Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "acer-store-8405141",
@@ -108,21 +38,21 @@
       "badgeSub": "OFF",
       "title": "10% Off Full-Price Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "acer-store-8814748",
+      "id": "acer-store-8774250",
       "type": "deal",
-      "badge": "5%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Acer Coupon: 5% Off Your Order",
+      "title": "Save 10% at Acer with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Certified Refurbished Products",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,21 +74,21 @@
       "badgeSub": "OFF",
       "title": "Save 5% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "acer-store-8814747",
+      "id": "acer-store-8405146",
       "type": "deal",
-      "badge": "10%",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Save Up to 10% Off Of Acer",
+      "title": "Acer Offer: 30% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,21 +98,9 @@
       "badgeSub": "OFF",
       "title": "Score 5% Off With Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "acer-store-8814745",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,9 +110,21 @@
       "badgeSub": "OFF",
       "title": "Take 5% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "acer-store-8882678",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Save 5% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -202,35 +132,11 @@
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "Acer Promo Code: Get Up to 5% on Any Experience",
+      "title": "Up to 5% - Save on Any Acer Experience",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "acer-store-8814753",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Save 5% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "acer-store-8814751",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Take 5% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -240,21 +146,9 @@
       "badgeSub": "OFF",
       "title": "Enjoy 5% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "acer-store-8814752",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Acer Offer: 30% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -264,21 +158,9 @@
       "badgeSub": "OFF",
       "title": "Get Up to 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "acer-store-8814750",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get Up to 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -288,21 +170,9 @@
       "badgeSub": "OFF",
       "title": "Get 5% Off Any Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "acer-store-8814755",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Full-Price Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -312,21 +182,9 @@
       "badgeSub": "OFF",
       "title": "Acer Coupon: 5% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "acer-store-8814756",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off For New Customers",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -336,21 +194,9 @@
       "badgeSub": "OFF",
       "title": "Save Up to 10% Off Of Acer",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "acer-store-8814754",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Certified Refurbished Products",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -360,19 +206,7 @@
       "badgeSub": "OFF",
       "title": "5% Off Your Order at Acer With Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "acer-store-8726146",
-      "type": "deal",
-      "badge": "$200",
-      "badgeSub": "OFF",
-      "title": "$200 Off - Save Instantly on Acer Orders of $1,000+ for High-End Upgrades",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2026-12-29",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -384,9 +218,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -394,45 +228,21 @@
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "Acer Promo Code: 5% Off",
+      "title": "5% Off – Shop Acer Deals Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "acer-store-8697889",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Grab Acer Care Plus Today Only",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "acer-store-8882679",
+      "id": "acer-store-8814744",
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "Score 5% Off With Coupon Code",
+      "title": "Take 5% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "acer-store-8697887",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Reveal Your Mystery Discount — Shop Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2026-12-26",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -450,15 +260,75 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "acer-store-8697886",
+      "id": "acer-store-8882679",
       "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Reveal Your Mystery Discount — Shop Now",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Score 5% Off With Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
-      "expires": "2026-12-26",
+      "expires": "2026-12-31",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "acer-store-8737810",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off – Lower Your Order Total Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "acer-store-8814749",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Get 5% Off Any Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "acer-store-8814748",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Acer Coupon: 5% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "acer-store-8814747",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Save Up to 10% Off Of Acer",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "acer-store-8814745",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +340,139 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "acer-store-8814753",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Save 5% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "acer-store-8814751",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Take 5% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "acer-store-8814752",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Acer Offer: 30% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "acer-store-8814750",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Get Up to 10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "acer-store-8814755",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Full-Price Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "acer-store-8814756",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off For New Customers",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "acer-store-8814754",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Certified Refurbished Products",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "acer-store-8726146",
+      "type": "deal",
+      "badge": "$200",
+      "badgeSub": "OFF",
+      "title": "$200 Off - Save Instantly on Acer Orders of $1,000+ for High-End Upgrades",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "acer-store-8697889",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Grab Acer Care Plus Today Only",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "acer-store-8697887",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Reveal Your Mystery Discount — Shop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "acer-store-8697886",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Reveal Your Mystery Discount — Shop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Acer.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

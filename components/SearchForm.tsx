@@ -3,9 +3,14 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
+import type { CouponOffer, StoreSummary } from "@/lib/data";
+import {
+  fetchOfferShard,
+  fetchStoreSummaries,
+  shardKey,
+} from "@/lib/client-data";
 import { cn } from "@/lib/utils";
 import { Icon } from "./Icons";
-import { useStoreData } from "./StoreDataProvider";
 
 export function SearchForm({
   placeholder = "Search stores or coupons",
@@ -17,10 +22,23 @@ export function SearchForm({
   className?: string;
 }) {
   const router = useRouter();
-  const { stores, allOffers } = useStoreData();
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
+  const [stores, setStores] = useState<StoreSummary[] | null>(null);
+  const [offers, setOffers] = useState<CouponOffer[]>([]);
+  const [loading, setLoading] = useState(false);
   const wrapperRef = useRef<HTMLDivElement>(null);
+  const storesRequested = useRef(false);
+
+  function ensureStores() {
+    if (storesRequested.current) return;
+    storesRequested.current = true;
+    setLoading(true);
+    void fetchStoreSummaries().then((data) => {
+      setStores(data);
+      setLoading(false);
+    });
+  }
 
   useEffect(() => {
     function onPointerDown(event: PointerEvent) {
@@ -34,25 +52,46 @@ export function SearchForm({
 
   const needle = query.trim().toLowerCase();
 
-  const suggestions = useMemo(() => {
-    if (!needle) return { stores: [], offers: [] };
-    return {
-      stores: stores
-        .filter(
-          (store) =>
-            store.name.toLowerCase().includes(needle) ||
-            store.category.toLowerCase().includes(needle)
-        )
-        .slice(0, 4),
-      offers: allOffers
-        .filter(
-          (offer) =>
-            offer.title.toLowerCase().includes(needle) ||
-            (offer.code ? offer.code.toLowerCase().includes(needle) : false)
-        )
-        .slice(0, 3),
+  useEffect(() => {
+    if (!needle) {
+      setOffers([]);
+      return;
+    }
+
+    let active = true;
+    setLoading(true);
+    const timer = setTimeout(() => {
+      void fetchOfferShard(shardKey(needle)).then((data) => {
+        if (!active) return;
+        setOffers(
+          data
+            .filter(
+              (offer) =>
+                offer.title.toLowerCase().includes(needle) ||
+                (offer.code ? offer.code.toLowerCase().includes(needle) : false)
+            )
+            .slice(0, 3)
+        );
+        setLoading(false);
+      });
+    }, 150);
+
+    return () => {
+      active = false;
+      clearTimeout(timer);
     };
-  }, [needle, stores, allOffers]);
+  }, [needle]);
+
+  const storeMatches = useMemo(() => {
+    if (!needle || !stores) return [];
+    return stores
+      .filter(
+        (store) =>
+          store.name.toLowerCase().includes(needle) ||
+          store.category.toLowerCase().includes(needle)
+      )
+      .slice(0, 4);
+  }, [needle, stores]);
 
   function submit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -63,8 +102,7 @@ export function SearchForm({
     );
   }
 
-  const hasSuggestions =
-    suggestions.stores.length > 0 || suggestions.offers.length > 0;
+  const hasSuggestions = storeMatches.length > 0 || offers.length > 0;
 
   return (
     <div ref={wrapperRef} className={cn("relative flex-1", className)}>
@@ -84,10 +122,14 @@ export function SearchForm({
           name="q"
           value={query}
           onChange={(event) => {
+            ensureStores();
             setQuery(event.target.value);
             setOpen(true);
           }}
-          onFocus={() => query.trim() && setOpen(true)}
+          onFocus={() => {
+            ensureStores();
+            if (query.trim()) setOpen(true);
+          }}
           onKeyDown={(event) => {
             if (event.key === "Escape") setOpen(false);
           }}
@@ -95,15 +137,17 @@ export function SearchForm({
           aria-label="Search stores and coupons"
           autoComplete="off"
           className={cn(
-            "min-w-0 flex-1 bg-transparent py-[7px] text-sm text-ink outline-none placeholder:text-[#909a88]",
-            large && "py-[11px] text-[15px]"
+            "min-w-0 flex-1 bg-transparent text-[16px] text-ink outline-none placeholder:text-[#909a88]",
+            large ? "py-[11px] sm:text-[15px]" : "py-[7px] sm:text-sm"
           )}
         />
         <button
           type="submit"
           className={cn(
-            "btn btn-primary",
-            large ? "px-6 py-3 text-sm" : "px-[18px] py-[9px] text-[13px]"
+            "btn btn-primary shrink-0",
+            large
+              ? "px-4 py-3 text-sm sm:px-6"
+              : "px-4 py-[9px] text-[13px] sm:px-[18px]"
           )}
         >
           Search
@@ -111,20 +155,20 @@ export function SearchForm({
       </form>
 
       {open && needle ? (
-        <div className="absolute left-0 right-0 top-[calc(100%+8px)] z-[80] max-h-[420px] overflow-y-auto rounded-[14px] border border-line bg-white shadow-lift">
+        <div className="absolute left-0 right-0 top-[calc(100%+8px)] z-[80] max-h-[min(420px,62vh)] overflow-y-auto overscroll-contain rounded-[14px] border border-line bg-white shadow-lift">
           {hasSuggestions ? (
             <>
-              {suggestions.stores.length ? (
+              {storeMatches.length ? (
                 <div className="px-2 pb-1 pt-[10px]">
                   <span className="block px-[10px] pb-[6px] pt-[2px] text-[10.5px] font-extrabold uppercase tracking-[1.2px] text-[#8a9382]">
                     Stores
                   </span>
-                  {suggestions.stores.map((store) => (
+                  {storeMatches.map((store) => (
                     <Link
                       key={store.slug}
                       href={`/coupons/${store.slug}/`}
                       onClick={() => setOpen(false)}
-                      className="flex items-center gap-[10px] rounded-[10px] px-[10px] py-[9px] transition-colors hover:bg-bg-alt"
+                      className="flex min-h-[48px] items-center gap-[10px] rounded-[10px] px-[10px] py-[10px] transition-colors hover:bg-bg-alt"
                     >
                       <span
                         className="grid h-[34px] w-[34px] shrink-0 place-items-center rounded-[9px] text-[13px] font-extrabold text-white"
@@ -137,7 +181,7 @@ export function SearchForm({
                           {store.name}
                         </strong>
                         <small className="text-[11.5px] text-muted">
-                          {store.category} · {store.offers.length} offers
+                          {store.category} · {store.offerCount} offers
                         </small>
                       </span>
                       <Icon
@@ -149,17 +193,17 @@ export function SearchForm({
                 </div>
               ) : null}
 
-              {suggestions.offers.length ? (
+              {offers.length ? (
                 <div className="border-t border-[#f0f3ec] px-2 pb-1 pt-[10px]">
                   <span className="block px-[10px] pb-[6px] pt-[2px] text-[10.5px] font-extrabold uppercase tracking-[1.2px] text-[#8a9382]">
                     Coupons
                   </span>
-                  {suggestions.offers.map((offer) => (
+                  {offers.map((offer) => (
                     <Link
                       key={offer.id}
                       href={`/coupons/${offer.store.slug}/`}
                       onClick={() => setOpen(false)}
-                      className="flex items-center gap-[10px] rounded-[10px] px-[10px] py-[9px] transition-colors hover:bg-bg-alt"
+                      className="flex min-h-[48px] items-center gap-[10px] rounded-[10px] px-[10px] py-[10px] transition-colors hover:bg-bg-alt"
                     >
                       <span className="tag-pill min-w-[58px] justify-center bg-brand-soft text-brand-dark">
                         {offer.badge} {offer.badgeSub}
@@ -183,7 +227,9 @@ export function SearchForm({
             </>
           ) : (
             <div className="px-[18px] py-4 text-[13px] text-muted">
-              No matches for “{query.trim()}”. Try another store.
+              {loading || stores === null
+                ? "Searching…"
+                : `No matches for “${query.trim()}”. Try another store.`}
             </div>
           )}
         </div>

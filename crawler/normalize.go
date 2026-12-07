@@ -91,7 +91,8 @@ func mapCategory(raw string) string {
 		return "Beauty"
 	case containsAny(value, "travel", "hotel", "flight", "vacation", "cruise", "car rental"):
 		return "Travel"
-	case containsAny(value, "electronic", "tech", "computer", "phone", "audio", "camera"):
+	case containsAny(value, "electronic", "tech", "computer", "phone", "audio", "camera",
+		"software", "vpn", "internet", "security", "streaming", "hosting"):
 		return "Electronics"
 	case containsAny(value, "home", "furniture", "garden", "kitchen", "living", "decor"):
 		return "Home & Living"
@@ -99,6 +100,16 @@ func mapCategory(raw string) string {
 		return "Food & Drink"
 	}
 	return cleanText(raw)
+}
+
+var canonicalCategories = map[string]bool{
+	"Jewelry":       true,
+	"Fashion":       true,
+	"Beauty":        true,
+	"Travel":        true,
+	"Electronics":   true,
+	"Home & Living": true,
+	"Food & Drink":  true,
 }
 
 func containsAny(value string, needles ...string) bool {

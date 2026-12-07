@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "A",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/aarp.webp",
+    "alt": "AARP logo"
   },
   "offers": [
     {
@@ -30,6 +32,18 @@
       "featured": true
     },
     {
+      "id": "aarp-8899669",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off – Make Your AARP Membership Go Further",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AARP.",
+      "expires": "2027-01-04",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "aarp-8430497",
       "type": "deal",
       "badge": "30%",
@@ -38,19 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AARP.",
       "expires": "2027-01-04",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "aarp-8899669",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off (Storewide) at AARP",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AARP.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -59,18 +61,6 @@
       "badge": "GIFT",
       "badgeSub": "CARD",
       "title": "Chance To Win $2,000 In Gas Gift Cards Sweepstakes From Rewards For Good",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AARP.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "aarp-8899672",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "AARP Rewards Promo Select Items at AARP",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AARP.",
       "expires": "2027-01-04",
       "verified": false,
@@ -106,7 +96,7 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at AARP",
+      "title": "15% Off – Stretch Your Budget with AARP Storewide Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AARP.",
       "expires": "2027-01-04",
       "verified": false,
@@ -117,8 +107,8 @@
       "id": "aarp-8899673",
       "type": "deal",
       "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Shippin On Storewide at AARP",
+      "badgeSub": "SHIPPING",
+      "title": "Claim Free Shipping Storewide at AARP Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AARP.",
       "expires": "2027-01-04",
       "verified": false,
@@ -126,11 +116,23 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "aarp-8899672",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Claim AARP Rewards Promo on Select Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AARP.",
+      "expires": "2027-01-04",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "aarp-8899671",
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "GIFT",
-      "title": "Free Gift Storewide at AARP",
+      "title": "Storewide Free Gift Offer at AARP",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AARP.",
       "expires": "2027-01-04",
       "verified": false,
@@ -142,7 +144,7 @@
       "type": "deal",
       "badge": "DEAL",
       "badgeSub": "OFFER",
-      "title": "AARP Rewards Promo Select Items at AARP",
+      "title": "Claim AARP Rewards Promo on Select Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AARP.",
       "expires": "2027-01-04",
       "verified": false,
@@ -154,7 +156,7 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Flowers at AARP",
+      "title": "25% Off – Send Fresh Flowers and Save with AARP",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AARP.",
       "expires": "2027-01-04",
       "verified": false,
@@ -166,7 +168,7 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "OFFER",
-      "title": "Free Month of Service for All Lines Select Items (members Only) at AARP",
+      "title": "Claim Your Free Month of Service for All Lines on Select Items — AARP Members Only",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AARP.",
       "expires": "2027-01-04",
       "verified": false,
@@ -198,6 +200,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "aarp-8828260",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Today Only! 150 Points",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AARP.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "aarp-8828256",
       "type": "deal",
       "badge": "30%",
@@ -215,18 +229,6 @@
       "badge": "25%",
       "badgeSub": "OFF",
       "title": "Members Save 25% At 1-800-Flowers On Mother's Day Flowers & Gifts",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AARP.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "aarp-8828260",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Today Only! 150 Points",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AARP.",
       "expires": "2026-12-27",
       "verified": false,

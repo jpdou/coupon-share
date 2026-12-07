@@ -54,6 +54,7 @@ go run . -brand https://www.groupon.com/coupons/jeulia
 | `-progress` | `crawl-progress.json`（输出目录的上一级） | 断点续抓的进度文件 |
 | `-force` | `false` | 忽略进度和已存在的输出文件，强制重新抓取 |
 | `-out` | `../data/merchants`（在 crawler 目录运行时） | 输出目录，每个商户写一个 `<slug>.json` |
+| `-logo-dir` | `../public/logos`（在 crawler 目录运行时） | 真实商户 logo 的下载目录；JSON 中记录为 `/logos/<slug>.<ext>` |
 | `-timeout` | `45s` | 单个页面（浏览器或 HTTP 请求）的超时时间 |
 | `-delay` | `1.5s` | 两次实际抓取之间的间隔，用于限速 |
 | `-headless` | `false` | 无头模式运行 Chrome。默认有头更稳定，无头更容易被 Cloudflare 拦截 |
@@ -98,13 +99,13 @@ go run . -brand https://www.groupon.com/coupons/jeulia
   - `CouponTileFooter`：标题、过期时间、使用量等信号。
 
   两者按 `offerPosition` 合并，按 offer id 去重，再用 `props` 中的 `MerchantSlug` 丢弃插入的跨品牌广告。
-- **商户元信息**：从商户侧栏链接的 `aria-label` 提取商户名与官网域名，从侧栏 `aside` 的段落提取 `about`；`rating` / `reviews` 优先取页面标注，缺失时从 `(461 reviews)` 之类文本兜底；分类由面包屑映射到前端使用的枚举（Jewelry / Fashion / Beauty / …）。
+- **商户元信息**：从商户侧栏链接的 `aria-label` 提取商户名与官网域名，从侧栏 `aside` 的段落提取 `about`；`rating` / `reviews` 优先取页面标注，缺失时从 `(461 reviews)` 之类文本兜底；`category` 优先取面包屑里的 `/coupons/categories/` 分类，没有分类面包屑时不再把商户名当分类，改为按商户名关键词映射（如 vpn/software → Electronics），最后兜底 `Other`。
 - **字段派生**：
   - `id`：`<slug>-<offerId>`；
   - `badge` / `badgeSub`：从“20% Off”“$15 Off”“Free Shipping”等标题或 callout 提取；
   - `expires`：解析 ISO 时间或 `M/D/YYYY` 等格式，统一为 `YYYY-MM-DD`；
   - `shipping` / `returns` / `founded`：优先从以 “Free Shipping” 开头的优惠标题和页面/FAQ 文本中提取，`returns` 形如 `30-day returns`；
-  - `logo`：按 slug 稳定生成首字母与渐变色；
+  - `logo`：从商户页解析真实 logo 图片并下载到 `public/logos/<slug>.<ext>`，写入 `logo.imageUrl` / `logo.alt`；原有 `logo.text` / `logo.bg` 保留作为下载失败或无 logo 时的兜底；
   - `title` / `description` / `terms`：清洗多余空白、去掉句尾追踪编号。
 - **旧结构兜底（仅解析层面）**：Astro 解析不到优惠时，回退到旧版 `coupon-offer-tile` / 内嵌 coupons 的解析逻辑，用于兼容旧版页面结构；这不涉及网络回退，也不会掩盖 Cloudflare 拦截。
 - **优惠码策略**：Groupon 的 code 由浏览器内的 redemption API 动态返回，调用一次就会产生一条真实 redemption 记录。因此爬虫默认**不批量取码**：需要 code 的优惠输出 `type: "deal"`，描述提示用户到 Groupon 页面揭示。
@@ -125,7 +126,12 @@ go run . -brand https://www.groupon.com/coupons/jeulia
   "founded": 0,
   "shipping": "Free shipping on orders over $119",
   "returns": "30-day returns",
-  "logo": { "text": "JJ", "bg": "linear-gradient(135deg,#b91c1c,#ef4444)" },
+  "logo": {
+    "text": "JJ",
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/jeulia.webp",
+    "alt": "Jeulia Jewelry logo"
+  },
   "offers": [
     {
       "id": "jeulia-8897266",

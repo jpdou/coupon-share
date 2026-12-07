@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
+import { AllStoresBrowser } from "@/components/AllStoresBrowser";
 import { Icon } from "@/components/Icons";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
-import { StoreBrowser } from "@/components/StoreBrowser";
-import { ALL_OFFERS, STORES } from "@/lib/stores";
+import { getAllStoreSummaries, getCategories, getStats } from "@/lib/catalog";
 import {
   breadcrumbJsonLd,
   storesCollectionJsonLd,
@@ -18,6 +18,11 @@ export const metadata: Metadata = {
 };
 
 export default function CouponsPage() {
+  const summaries = getAllStoreSummaries();
+  const initialStores = summaries.slice(0, 60);
+  const stats = getStats();
+  const categories = getCategories();
+
   return (
     <>
       <JsonLd
@@ -26,18 +31,18 @@ export default function CouponsPage() {
           { name: "All coupon stores", path: "/coupons/" },
         ])}
       />
-      <JsonLd data={storesCollectionJsonLd(STORES)} />
-      <JsonLd data={storesItemListJsonLd(STORES)} />
+      <JsonLd data={storesCollectionJsonLd(initialStores)} />
+      <JsonLd data={storesItemListJsonLd(initialStores)} />
 
       <PageHero
         title="All coupon stores"
         description="Browse every store on CouponShare and find verified codes for your next order."
         crumbs={[{ label: "Home", href: "/" }, { label: "All coupon stores" }]}
         extra={
-          <div className="flex min-w-[132px] flex-col items-center gap-0.5 rounded-2xl border border-[#dfe8d6] bg-white px-5 py-4 text-center">
-            <Icon name="ticket" className="h-5 w-5 text-brand" />
-            <strong className="text-2xl font-extrabold leading-[1.1] text-ink">
-              {ALL_OFFERS.length}
+          <div className="flex w-full items-center justify-center gap-2 rounded-2xl border border-[#dfe8d6] bg-white px-4 py-3 text-center sm:w-auto sm:min-w-[132px] sm:flex-col sm:gap-0.5 sm:px-5 sm:py-4">
+            <Icon name="ticket" className="h-4 w-4 text-brand sm:h-5 sm:w-5" />
+            <strong className="text-xl font-extrabold leading-[1.1] text-ink sm:text-2xl">
+              {stats.offers}
             </strong>
             <span className="text-[11px] font-semibold text-muted">
               live offers
@@ -46,9 +51,13 @@ export default function CouponsPage() {
         }
       />
 
-      <section className="py-[58px]">
+      <section className="py-8 sm:py-[58px]">
         <div className="container-page">
-          <StoreBrowser stores={STORES} syncUrl showCount />
+          <AllStoresBrowser
+            initialStores={initialStores}
+            total={summaries.length}
+            categories={categories}
+          />
         </div>
       </section>
     </>

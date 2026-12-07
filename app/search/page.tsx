@@ -14,7 +14,7 @@ export default function SearchPage() {
   return (
     <Suspense
       fallback={
-        <section className="py-[58px]">
+        <section className="py-8 sm:py-[58px]">
           <div className="container-page text-sm text-muted">
             Loading search results…
           </div>

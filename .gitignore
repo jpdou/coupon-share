@@ -7,6 +7,10 @@
 
 # production
 /build
+
+# generated catalog indexes (rebuilt by predev/prebuild)
+/data/generated/
+/public/data/
 /.vercel
 
 # typescript

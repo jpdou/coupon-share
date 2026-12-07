@@ -1,7 +1,7 @@
 {
   "slug": "adam-and-eve",
   "name": "Adam & Eve",
-  "category": "Gifts",
+  "category": "Adult",
   "tagline": "Adam & Eve's current promotions are seriously impressive — we're talking up to 78% off Mystery Boxes and 50% off hundreds of popular products.",
   "rating": 4.4,
   "reviews": 484,
@@ -13,9 +13,23 @@
   "returns": "90-day returns",
   "logo": {
     "text": "AE",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/adam-and-eve.webp",
+    "alt": "Adam & Eve logo"
   },
   "offers": [
+    {
+      "id": "adam-and-eve-8405218",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "50% Off Sitewide + Free Gifts & More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 10,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
     {
       "id": "adam-and-eve-8516613",
       "type": "deal",
@@ -29,6 +43,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "adam-and-eve-8814789",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "adam-and-eve-4570519",
       "type": "deal",
       "badge": "50%",
@@ -37,20 +63,392 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2029-01-01",
       "verified": true,
-      "uses": 1,
+      "uses": 17,
       "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
     {
-      "id": "adam-and-eve-8814789",
+      "id": "adam-and-eve-8405201",
       "type": "deal",
-      "badge": "45%",
+      "badge": "50%",
       "badgeSub": "OFF",
-      "title": "45% Off Your Order",
+      "title": "Take 50% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 21,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8405231",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Ends Soon! 50% Off 2 Items + 50% Off Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8516604",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Get 11 Free Gifts and 50% Off One Item at Adam & Eve",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8516607",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "50% Off One Item at Adam & Eve Plus 3 Free Gifts",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8841254",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "50% Off 1 Item + Free Gift + More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8405225",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "50% Off 2 Items + Free Gift On $95+ & More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8405222",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "$25 Off $75+ & Free Gift On $39+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8882696",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Free Gift On $17+ & Free Standard Shipping On $17+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8895172",
+      "type": "deal",
+      "badge": "$49",
+      "badgeSub": "OFF",
+      "title": "$49.95 Value – Claim Your Free Item at Adam & Eve Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8841251",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "50% Off Sitewide + Free Gifts & More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8516611",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Buy 2 Get 50% Off + Free Gift + More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8405230",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "50% Off Any 2 Items + Free Gift + More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8405226",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Up To 60% Off Plus A Free Gift With Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8882697",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Free Gifts With $17+ Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8405208",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Adam & Eve Promo Code: Get 50% Off Any 1 Item",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8405206",
+      "type": "deal",
+      "badge": "35%",
+      "badgeSub": "OFF",
+      "title": "Adam & Eve Discount Code - Get 35% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8405204",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Adam & Eve Promo Code: 20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8841252",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Cozy Deals! 50% Off 2 Regular Price Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-7987794",
+      "type": "deal",
+      "badge": "$30",
+      "badgeSub": "OFF",
+      "title": "$30 Off Select Items (minimum Order $100) at Adam & Eve",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8405203",
+      "type": "deal",
+      "badge": "$40",
+      "badgeSub": "OFF",
+      "title": "Enjoy $40 Off Orders $100 or More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8405217",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off 1 Item",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8405200",
+      "type": "deal",
+      "badge": "$99",
+      "badgeSub": "OFF",
+      "title": "Get Free Expedited Shipping on Orders $99+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-7987786",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "$20 Off Storewide (minimum Order $40) at Adam & Eve",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-7987788",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide at Adam & Eve",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8882693",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Get 50% Off Two Items at Adam & Eve Plus Free Gifts",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8895173",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off Two Items – Shop Adam & Eve Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8895171",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "$17+ Orders - Free Gifts With Every Adam & Eve Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8895170",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – Instant Discreet Savings on Adam & Eve Favorites",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8895169",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Upgrade Your Intimacy with Adam & Eve",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-7987792",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off Select Items at Adam & Eve",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8841249",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Save 10% on Phone Orders at Adam & Eve",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8814786",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Claim 10% Off by Phone at Adam & Eve with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,91 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-08",
       "verified": true,
-      "uses": 10,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8814787",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "Adam & Eve Discount Code - Get 35% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 10,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8697896",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off – Save Big on Every Adam & Eve Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8895173",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Take 50% Off Two Items at Adam & Eve with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8895169",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Save 25% With Adam & Eve Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8895170",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Adam & Eve Promo Code: Get $10 Off Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8895171",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Get free gifts when you spend $17 or more at Adam & Eve.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8895172",
-      "type": "deal",
-      "badge": "$49",
-      "badgeSub": "OFF",
-      "title": "Free Item Worth up to $49.95 at Adam & Eve with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -154,23 +468,11 @@
       "type": "deal",
       "badge": "50%",
       "badgeSub": "OFF",
-      "title": "Adam & Eve Coupon: 50% Off One Item",
+      "title": "50% Off - Shop One Adam & Eve Item Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8814791",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "Adam & Eve Coupon: $20 Off Your Orders of $40+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -198,294 +500,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "adam-and-eve-8882696",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift On $17+ & Free Standard Shipping On $17+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8882697",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gifts With $17+ Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8882693",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Get 50% Off Two Items at Adam & Eve Plus Free Gifts",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8405231",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Ends Soon! 50% Off 2 Items + 50% Off Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8405230",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "50% Off Any 2 Items + Free Gift + More",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8405226",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Up To 60% Off Plus A Free Gift With Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8405225",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "50% Off 2 Items + Free Gift On $95+ & More",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8405208",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Adam & Eve Promo Code: Get 50% Off Any 1 Item",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8841254",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "50% Off 1 Item + Free Gift + More",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 11,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8405206",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "Adam & Eve Discount Code - Get 35% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8405222",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "$25 Off $75+ & Free Gift On $39+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8405204",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Adam & Eve Promo Code: 20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8841252",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Cozy Deals! 50% Off 2 Regular Price Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-7987794",
-      "type": "deal",
-      "badge": "$30",
-      "badgeSub": "OFF",
-      "title": "$30 Off Select Items (minimum Order $100) at Adam & Eve",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8405203",
-      "type": "deal",
-      "badge": "$40",
-      "badgeSub": "OFF",
-      "title": "Enjoy $40 Off Orders $100 or More",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8405218",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "50% Off Sitewide + Free Gifts & More",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8405217",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off 1 Item",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8405201",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Take 50% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8405200",
-      "type": "deal",
-      "badge": "$99",
-      "badgeSub": "OFF",
-      "title": "Get Free Expedited Shipping on Orders $99+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-7987786",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "$20 Off Storewide (minimum Order $40) at Adam & Eve",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-7987788",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at Adam & Eve",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-7987792",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off Select Items at Adam & Eve",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8841249",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Save 10% on Phone Orders at Adam & Eve",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8814786",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Claim 10% Off by Phone at Adam & Eve with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "adam-and-eve-8405202",
       "type": "deal",
       "badge": "$30",
@@ -494,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,79 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8841255",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "50% Off 2 Items + Free Gift On $95+ & More",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 10,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8841251",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "50% Off Sitewide + Free Gifts & More",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 14,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8841256",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Up To 60% Off Plus A Free Gift With Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 14,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8841257",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "50% Off Any 2 Items + Free Gift + More",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 18,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8841253",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "$25 Off $75+ & Free Gift On $39+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 10,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8841250",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off 1 Item",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 6,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -590,7 +532,67 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 7,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8841253",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "$25 Off $75+ & Free Gift On $39+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8841250",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off 1 Item",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8841256",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Up To 60% Off Plus A Free Gift With Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8841257",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "50% Off Any 2 Items + Free Gift + More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 9,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8841255",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "50% Off 2 Items + Free Gift On $95+ & More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -602,7 +604,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 8,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -614,7 +616,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -626,7 +628,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8814787",
+      "type": "deal",
+      "badge": "35%",
+      "badgeSub": "OFF",
+      "title": "Adam & Eve Discount Code - Get 35% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -638,7 +652,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -650,7 +664,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 6,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8814791",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "Adam & Eve Coupon: $20 Off Your Orders of $40+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8697896",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Save Big on Every Adam & Eve Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -662,19 +700,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8753718",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Up to 20% Off – Shop Adam & Eve Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 5,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -686,7 +712,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "adam-and-eve-8753718",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Up to 20% Off – Shop Adam & Eve Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -698,7 +736,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 10,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -710,7 +748,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 6,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -722,7 +760,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 7,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -734,7 +772,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 10,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -746,7 +784,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 8,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -758,19 +796,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8613283",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Adam & Eve Coupon: 25% Off Your Entire Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2026-12-06",
-      "verified": false,
-      "uses": 7,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -782,19 +808,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8516611",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Buy 2 Get 50% Off + Free Gift + More",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 8,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -806,7 +820,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 8,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -818,19 +832,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8516607",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "50% Off One Item at Adam & Eve Plus 3 Free Gifts",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 13,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -842,7 +844,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 8,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -854,19 +856,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "adam-and-eve-8516604",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Get 11 Free Gifts and 50% Off One Item at Adam & Eve",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 10,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -878,7 +868,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 8,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -890,7 +880,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Adam & Eve.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 6,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

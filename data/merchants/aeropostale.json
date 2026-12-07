@@ -1,7 +1,7 @@
 {
   "slug": "aeropostale",
   "name": "Aeropostale",
-  "category": "Fashion",
+  "category": "Lingerie",
   "tagline": "Aeropostale's current bundle promotions are honestly wild — you can snag three graphic tees for the price of one with their Buy 1, Get 2 Free deal, plus score BOGO jeans with free shipping.",
   "rating": 4.5,
   "reviews": 441,
@@ -13,9 +13,24 @@
   "returns": "60-day returns",
   "logo": {
     "text": "A",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/aeropostale.webp",
+    "alt": "Aeropostale logo"
   },
   "offers": [
+    {
+      "id": "aeropostale-8405341",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "AERO Code: 20% Off At Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 102,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "aeropostale-8635630",
       "type": "deal",
@@ -25,20 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 56,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "aeropostale-8405341",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "AERO Code: 20% Off At Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 44,
+      "uses": 39,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "AERO Coupon: Get 15% Off Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 16,
+      "uses": 27,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,31 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 16,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "aeropostale-8814860",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Using AERO Coupon Code Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "aeropostale-8405350",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take 20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 3,
+      "uses": 17,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,17 +76,65 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
       "expires": "2026-12-27",
       "verified": false,
+      "uses": 11,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "aeropostale-8405340",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Take 20% off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "aeropostale-8405347",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Aeropostale Extra 20% Off $100+ Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "aeropostale-8405350",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Take 20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "aeropostale-8895194",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Storewide – Refresh Your Aeropostale Wardrobe (Min Order $75)",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
+      "expires": "2027-01-06",
+      "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "aeropostale-8405342",
+      "id": "aeropostale-8405346",
       "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "On Sale! using Coupon Code",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Take 20% Off Your Order w/ Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -130,57 +156,9 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Storewide (minimum Order $100) at Aeropostale",
+      "title": "20% Off – Refresh Your Wardrobe Storewide, Minimum Order $100 at Aeropostale",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "aeropostale-8895194",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Storewide (minimum Order $75) ( ) at Aeropostale",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "aeropostale-8405347",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Aeropostale Extra 20% Off $100+ Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "aeropostale-8405343",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "AERO Promo Code: 20% Off At Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "aeropostale-8405340",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take 20% off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,33 +170,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Using AERO Coupon Code Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "aeropostale-8405349",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "AERO Promo Code: 20% Off At Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 17,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "aeropostale-8405346",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take 20% Off Your Order w/ Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -228,33 +182,21 @@
       "badgeSub": "OFF",
       "title": "AERO Discount Code: Save Extra $5 on Pair of Jeans 2+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "aeropostale-8405344",
+      "id": "aeropostale-8405342",
       "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Any Purchase of $100 or More",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "On Sale! using Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "aeropostale-8814855",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "AERO Discount Code: Save Extra $5 on Pair of Jeans 2+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 12,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,43 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "aeropostale-8814857",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Aeropostale Extra 20% Off $100+ Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 33,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "aeropostale-8814851",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "AERO Code: 20% Off At Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 26,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "aeropostale-8814850",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take 20% off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 15,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +220,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 11,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +232,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 18,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +244,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 49,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +256,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 14,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +268,103 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 125,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "aeropostale-8405349",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "AERO Promo Code: 20% Off At Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 12,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "aeropostale-8405344",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Any Purchase of $100 or More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "aeropostale-8405343",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "AERO Promo Code: 20% Off At Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 12,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "aeropostale-8814855",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "AERO Discount Code: Save Extra $5 on Pair of Jeans 2+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "aeropostale-8814857",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Aeropostale Extra 20% Off $100+ Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "aeropostale-8814851",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "AERO Code: 20% Off At Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "aeropostale-8814850",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Take 20% off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "aeropostale-8814860",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Using AERO Coupon Code Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Aeropostale.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 61,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import type { OfferWithStore } from "@/lib/data";
+import type { CouponOffer } from "@/lib/data";
 import { copyText } from "@/lib/clipboard";
 import { cn, formatDate } from "@/lib/utils";
 import { Icon } from "./Icons";
@@ -12,7 +12,7 @@ export function CouponCard({
   offer,
   showStore = false,
 }: {
-  offer: OfferWithStore;
+  offer: CouponOffer;
   showStore?: boolean;
 }) {
   const { isSaved, toggle, notify } = useSaved();
@@ -24,23 +24,24 @@ export function CouponCard({
   return (
     <article
       id={offer.id}
-      className="grid scroll-mt-28 grid-cols-[118px_minmax(0,1fr)_auto] overflow-hidden rounded-2xl border border-line bg-white transition duration-150 hover:border-[#d2dfc8] hover:shadow-[0_14px_30px_rgba(24,52,16,0.07)] max-[860px]:grid-cols-[104px_minmax(0,1fr)]"
+      className="grid scroll-mt-[120px] grid-cols-1 overflow-hidden rounded-2xl border border-line bg-white transition duration-150 hover:border-[#d2dfc8] hover:shadow-[0_14px_30px_rgba(24,52,16,0.07)] md:scroll-mt-28 md:grid-cols-[118px_minmax(0,1fr)_auto]"
     >
       <div
         className={cn(
-          "flex flex-col items-center justify-center gap-[3px] border-r-2 border-dashed border-[#cde1bf] bg-brand-soft px-2.5 py-5 text-center text-brand-dark",
+          "flex items-center justify-center gap-x-2 border-b-2 border-dashed border-[#cde1bf] bg-brand-soft px-4 py-2.5 text-center text-brand-dark",
+          "md:flex-col md:gap-[3px] md:border-b-0 md:border-r-2 md:px-2.5 md:py-5",
           !isCode && "border-[#f3d6bb] bg-[#fff5eb] text-[#b84a12]"
         )}
       >
-        <span className="text-[26px] font-extrabold leading-none tracking-[-1.1px]">
+        <span className="text-[21px] font-extrabold leading-none tracking-[-0.8px] md:text-[26px] md:tracking-[-1.1px]">
           {offer.badge}
         </span>
-        <span className="text-[10px] font-extrabold uppercase leading-[1.2] tracking-[1.4px]">
+        <span className="text-[9.5px] font-extrabold uppercase leading-[1.2] tracking-[1.2px] md:text-[10px] md:tracking-[1.4px]">
           {offer.badgeSub}
         </span>
       </div>
 
-      <div className="flex min-w-0 flex-col gap-[7px] px-5 py-[18px]">
+      <div className="flex min-w-0 flex-col gap-[7px] px-4 py-3.5 md:px-5 md:py-[18px]">
         {showStore ? (
           <Link
             href={`/coupons/${store.slug}/`}
@@ -74,7 +75,7 @@ export function CouponCard({
           ) : null}
         </div>
 
-        <h3 className="text-[17px] font-bold leading-[1.3] tracking-[-0.25px] text-ink">
+        <h3 className="text-[16px] font-bold leading-[1.3] tracking-[-0.25px] text-ink md:text-[17px]">
           {offer.title}
         </h3>
         <p className="text-[13px] leading-[1.55] text-muted">
@@ -86,15 +87,17 @@ export function CouponCard({
             <Icon name="clock" className="mr-1 h-[13px] w-[13px]" />
             Expires {formatDate(offer.expires)}
           </span>
-          <span className="inline-flex items-center">
-            <Icon name="users" className="mr-1 h-[13px] w-[13px]" />
-            {offer.uses.toLocaleString("en-US")} used today
-          </span>
+          {offer.uses ? (
+            <span className="inline-flex items-center">
+              <Icon name="users" className="mr-1 h-[13px] w-[13px]" />
+              {offer.uses.toLocaleString("en-US")} used today
+            </span>
+          ) : null}
         </div>
 
         {offer.terms ? (
           <details className="text-[11.5px] text-[#8b9483]">
-            <summary className="terms-summary w-max cursor-pointer font-semibold">
+            <summary className="terms-summary inline-flex min-h-9 cursor-pointer items-center font-semibold">
               Terms &amp; conditions
             </summary>
             <p className="mt-[5px] leading-[1.55] text-[#77806f]">
@@ -104,15 +107,15 @@ export function CouponCard({
         ) : null}
       </div>
 
-      <div className="flex min-w-[168px] flex-col justify-center gap-2 py-[18px] pl-1 pr-[18px] max-[860px]:col-span-2 max-[860px]:min-w-0 max-[860px]:flex-row max-[860px]:items-center max-[860px]:px-[18px] max-[860px]:pb-4 max-[860px]:pt-0">
+      <div className="flex items-stretch gap-2 border-t border-dashed border-line px-4 pb-4 pt-3 md:min-w-[168px] md:flex-col md:justify-center md:border-t-0 md:py-[18px] md:pl-1 md:pr-[18px]">
         {isCode ? (
           revealed ? (
-            <div className="flex flex-1 flex-col items-stretch gap-[7px] rounded-[10px] border-[1.5px] border-dashed border-[#97c77a] bg-[#f4f9ef] p-2 max-[860px]:flex-row max-[860px]:items-center">
-              <span className="flex flex-col gap-0.5 pl-[3px] leading-[1.1]">
+            <div className="flex min-w-0 flex-1 items-center gap-2 rounded-[10px] border-[1.5px] border-dashed border-[#97c77a] bg-[#f4f9ef] p-2 md:flex-col md:items-stretch md:gap-[7px]">
+              <span className="flex min-w-0 flex-1 flex-col gap-0.5 pl-[3px] leading-[1.1]">
                 <span className="text-[8.5px] font-extrabold uppercase tracking-[1px] text-[#6e7f62]">
                   Coupon code
                 </span>
-                <code className="break-all font-mono text-[13.5px] font-bold tracking-[0.5px] text-brand-dark">
+                <code className="break-all font-mono text-[13px] font-bold tracking-[0.5px] text-brand-dark sm:text-[13.5px]">
                   {offer.code}
                 </code>
               </span>
@@ -124,7 +127,7 @@ export function CouponCard({
                     notify("Coupon code copied — paste it at checkout.")
                   );
                 }}
-                className="btn btn-primary px-2.5 py-2 text-xs"
+                className="btn btn-primary min-h-11 shrink-0 px-3 text-xs md:min-h-0 md:w-full"
               >
                 Copy
               </button>
@@ -133,7 +136,7 @@ export function CouponCard({
             <button
               type="button"
               onClick={() => setRevealed(true)}
-              className="btn btn-primary w-full px-3.5"
+              className="btn btn-primary min-h-11 flex-1 px-3.5 md:flex-none"
             >
               Show code
             </button>
@@ -143,7 +146,7 @@ export function CouponCard({
             href={store.websiteUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn btn-primary w-full px-3.5"
+            className="btn btn-primary min-h-11 flex-1 px-3.5 md:flex-none"
           >
             Get deal
             <Icon name="external" className="h-[15px] w-[15px]" />
@@ -152,12 +155,15 @@ export function CouponCard({
 
         <button
           type="button"
-          onClick={() => toggle(offer.id)}
+          onClick={() => toggle(offer)}
           aria-pressed={saved}
           aria-label={saved ? "Remove from saved coupons" : "Save this coupon"}
           className={cn(
-            "inline-flex items-center justify-center gap-[5px] rounded-lg px-2 py-1.5 text-xs font-semibold transition-colors hover:bg-[#f2f5ed] hover:text-ink",
-            saved ? "text-brand-dark" : "text-[#6a7462]"
+            "inline-flex min-h-11 shrink-0 items-center justify-center gap-1.5 rounded-full border px-3.5 text-xs font-semibold transition-colors",
+            "md:min-h-0 md:rounded-lg md:border-transparent md:px-2 md:py-1.5",
+            saved
+              ? "border-[#cfe3c2] bg-brand-soft text-brand-dark md:bg-transparent"
+              : "border-line bg-white text-[#6a7462] hover:bg-[#f2f5ed] hover:text-ink"
           )}
         >
           <Icon

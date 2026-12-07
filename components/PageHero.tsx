@@ -13,14 +13,14 @@ export function PageHero({
   extra?: ReactNode;
 }) {
   return (
-    <section className="border-b border-[#e9eee3] bg-bg-alt pb-[34px] pt-1.5">
-      <div className="container-page flex items-end justify-between gap-6 max-[640px]:flex-col max-[640px]:items-start">
+    <section className="border-b border-[#e9eee3] bg-bg-alt pb-6 pt-1.5 sm:pb-[34px]">
+      <div className="container-page flex flex-col items-start gap-4 sm:flex-row sm:items-end sm:justify-between sm:gap-6">
         <div>
           <Breadcrumbs items={crumbs} />
-          <h1 className="mt-1 text-[clamp(30px,3.6vw,42px)] font-extrabold leading-[1.1] tracking-[-1.6px] text-ink">
+          <h1 className="mt-1 text-[clamp(28px,7vw,42px)] font-extrabold leading-[1.1] tracking-[-1.2px] text-ink sm:tracking-[-1.6px]">
             {title}
           </h1>
-          <p className="mt-2 text-sm text-muted">{description}</p>
+          <p className="mt-2 text-[13.5px] leading-relaxed text-muted sm:text-sm">{description}</p>
         </div>
         {extra}
       </div>
@@ -40,14 +40,14 @@ export function EmptyState({
   icon?: ReactNode;
 }) {
   return (
-    <div className="flex flex-col items-center justify-center rounded-[20px] border border-dashed border-[#d9e3d0] bg-[#fbfcf9] px-6 py-[58px] text-center">
+    <div className="flex flex-col items-center justify-center rounded-[20px] border border-dashed border-[#d9e3d0] bg-[#fbfcf9] px-5 py-12 text-center sm:px-6 sm:py-[58px]">
       {icon ? (
         <span className="mb-4 grid h-[58px] w-[58px] place-items-center rounded-2xl bg-brand-soft text-brand-dark">
           {icon}
         </span>
       ) : null}
-      <h3 className="text-xl font-bold tracking-[-0.4px] text-ink">{title}</h3>
-      <p className="mt-[7px] max-w-[420px] text-[13.5px] text-muted">{text}</p>
+      <h3 className="text-lg font-bold tracking-[-0.4px] text-ink sm:text-xl">{title}</h3>
+      <p className="mt-[7px] max-w-[420px] text-[13px] leading-relaxed text-muted sm:text-[13.5px]">{text}</p>
       {action ? <div className="mt-5">{action}</div> : null}
     </div>
   );

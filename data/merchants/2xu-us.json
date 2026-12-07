@@ -1,7 +1,7 @@
 {
   "slug": "2xu-us",
   "name": "2XU US",
-  "category": "Fashion",
+  "category": "Streetwear",
   "tagline": "2XU US is your go-to destination for high-performance compression wear and athletic gear.",
   "rating": 4.5,
   "reviews": 276,
@@ -13,42 +13,44 @@
   "returns": "30-day returns",
   "logo": {
     "text": "2U",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/2xu-us.webp",
+    "alt": "2XU US logo"
   },
   "offers": [
     {
-      "id": "2xu-us-8899657",
+      "id": "2xu-us-8899653",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at 2XU",
+      "title": "15% Off – Shop 2XU Storewide Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
     {
-      "id": "2xu-us-8899656",
+      "id": "2xu-us-8899652",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Core Compression Shorts (Minimum Order: $50) Minimun 1 Or More Tiems at 2XU",
+      "title": "15% Off – Shop 2XU Storewide Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "2xu-us-8899655",
+      "id": "2xu-us-8899651",
       "type": "deal",
-      "badge": "15%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at 2XU",
+      "title": "20% Off – Boost Recovery with 2XU Compression Gear",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,9 +62,9 @@
       "badgeSub": "OFF",
       "title": "Get 15% Off Select 2XU Items Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +74,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at 2XU — Save on Performance Gear",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,9 +86,45 @@
       "badgeSub": "OFF",
       "title": "15% Off Full Priced Items at 2XU",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "2xu-us-8899657",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Upgrade Your Training with 2XU Storewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "2xu-us-8899656",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Order Core Compression Shorts Now, Min Order $50, Min 1 Item at 2XU",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "2xu-us-8899655",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Shop 2XU Storewide Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -94,9 +132,9 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Light Speed Compression Short at 2XU",
+      "title": "15% Off – Boost Recovery and Circulation with Light Speed Compression Short at 2XU",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,21 +146,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at 2XU for Faster Recovery and Better Performance",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "2xu-us-8899652",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at 2XU",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,31 +158,7 @@
       "badgeSub": "OFF",
       "title": "10% Off (Storewide) at 2XU",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "2xu-us-8899651",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Storewide at 2XU",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "2xu-us-8899660",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Select Items at 2XU",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -166,7 +168,7 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at 2XU",
+      "title": "15% Off – Upgrade Your Training with 2XU Storewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
       "expires": "2027-01-02",
       "verified": false,
@@ -178,7 +180,7 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Full Priced Items at 2XU",
+      "title": "15% Off – Full-Priced 2XU Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
       "expires": "2027-01-02",
       "verified": false,
@@ -186,11 +188,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "2xu-us-8899653",
+      "id": "2xu-us-8899660",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at 2XU",
+      "title": "15% Off – Select Items From 2XU",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
       "expires": "2027-01-02",
       "verified": false,
@@ -206,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 8,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -218,7 +220,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -230,7 +232,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -242,7 +244,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +256,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for 2XU US.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

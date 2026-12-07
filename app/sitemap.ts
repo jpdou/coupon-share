@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { STORES } from "@/lib/stores";
+import { getAllStoreSummaries } from "@/lib/catalog";
 import { SITE_URL } from "@/lib/seo";
 
 export const dynamic = "force-static";
@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily",
       priority: 0.9,
     },
-    ...STORES.map((store) => ({
+    ...getAllStoreSummaries().map((store) => ({
       url: `${SITE_URL}/coupons/${store.slug}/`,
       lastModified,
       changeFrequency: "daily" as const,

@@ -25,10 +25,14 @@ type Merchant struct {
 	Offers     []Offer `json:"offers"`
 }
 
-// Logo mirrors the text + CSS gradient badge used by the front-end.
+// Logo mirrors the badge used by the front-end. ImageURL/Alt are filled when a
+// real logo can be downloaded; Text/Bg stay as the fallback.
 type Logo struct {
-	Text string `json:"text"`
-	Bg   string `json:"bg"`
+	Text      string `json:"text"`
+	Bg        string `json:"bg"`
+	ImageURL  string `json:"imageUrl,omitempty"`
+	Alt       string `json:"alt,omitempty"`
+	SourceURL string `json:"-"`
 }
 
 // Offer mirrors one entry of offers in assets/js/data.js.
