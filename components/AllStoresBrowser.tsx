@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import type { StoreSummary } from "@/lib/data";
 import { fetchStoreSummaries } from "@/lib/client-data";
 import { cn } from "@/lib/utils";
@@ -79,11 +80,19 @@ export function AllStoresBrowser({
         ))}
       </div>
 
-      <p className="mb-3 text-[12.5px] text-muted sm:mb-3.5 sm:text-[13px]">
-        {loading && stores.length < total
-          ? `Showing ${visible.length} of ${total} stores…`
-          : `${filtered.length} store${filtered.length === 1 ? "" : "s"}`}
-      </p>
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 sm:mb-3.5">
+        <p className="text-[12.5px] text-muted sm:text-[13px]">
+          {loading && stores.length < total
+            ? `Showing ${visible.length} of ${total} stores…`
+            : `${filtered.length} store${filtered.length === 1 ? "" : "s"}`}
+        </p>
+        <Link
+          href="/coupons/all-brands/"
+          className="text-[12.5px] font-bold text-brand-dark underline-offset-2 hover:underline sm:text-[13px]"
+        >
+          Browse A–Z brand index
+        </Link>
+      </div>
 
       <div className={storeGridClass}>
         {visible.map((store) => (

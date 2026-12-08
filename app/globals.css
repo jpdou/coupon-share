@@ -128,6 +128,20 @@
     @apply inline-flex min-h-9 items-center gap-[5px] whitespace-nowrap text-[13.5px] font-bold text-brand-dark;
   }
 
+  /* Dense A-Z brand index on /coupons/all-brands */
+  .brand-index {
+    @apply columns-2 gap-x-5 sm:columns-3 sm:gap-x-8 lg:columns-4 xl:columns-5;
+  }
+
+  .brand-index > li {
+    break-inside: avoid;
+  }
+
+  .brand-index a {
+    @apply block py-[5px] text-[12.5px] leading-[1.35] text-[#45503f] underline-offset-2 transition-colors hover:text-brand-dark hover:underline sm:text-[13px];
+    overflow-wrap: break-word;
+  }
+
   .text-link svg {
     @apply h-[15px] w-[15px] transition-transform;
   }

@@ -30,6 +30,7 @@ export function Header({ categories }: { categories: string[] }) {
 
   const isCoupons =
     pathname === "/coupons" || pathname === "/coupons/";
+  const isAllBrands = pathname.startsWith("/coupons/all-brands");
 
   return (
     <>
@@ -106,6 +107,15 @@ export function Header({ categories }: { categories: string[] }) {
             >
               All coupons
             </Link>
+            <Link
+              href="/coupons/all-brands/"
+              className={cn(
+                "rounded-full px-3 py-2 text-[13px] font-semibold text-[#4d5646] transition-colors hover:bg-bg-alt hover:text-brand-dark",
+                isAllBrands && "bg-brand-soft font-bold text-brand-dark"
+              )}
+            >
+              All brands
+            </Link>
             {categories.map((category) => (
               <Link
                 key={category}
@@ -146,6 +156,13 @@ export function Header({ categories }: { categories: string[] }) {
               className="flex min-h-[48px] items-center gap-2 border-b border-[#f1f4ec] py-3 text-[14.5px] font-semibold text-ink"
             >
               All coupons
+            </Link>
+            <Link
+              href="/coupons/all-brands/"
+              onClick={() => setMenuOpen(false)}
+              className="flex min-h-[48px] items-center gap-2 border-b border-[#f1f4ec] py-3 text-[14.5px] font-semibold text-ink"
+            >
+              All brands
             </Link>
             {categories.map((category) => (
               <Link

@@ -20,6 +20,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily",
       priority: 0.9,
     },
+    {
+      url: `${SITE_URL}/coupons/all-brands/`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.7,
+    },
     ...getAllStoreSummaries().map((store) => ({
       url: `${SITE_URL}/coupons/${store.slug}/`,
       lastModified,

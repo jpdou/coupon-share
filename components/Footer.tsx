@@ -65,6 +65,12 @@ export function Footer({
               {store.name} coupons
             </Link>
           ))}
+          <Link
+            href="/coupons/all-brands/"
+            className="py-[7px] text-[13px] font-semibold text-[#cfe3c2] transition-colors hover:text-white sm:py-[5px] sm:text-[12.5px]"
+          >
+            All brands A–Z
+          </Link>
         </div>
 
         <div className="flex flex-col items-start gap-0.5">
