@@ -2,20 +2,24 @@ package main
 
 import (
 	"context"
+	"errors"
 	"fmt"
 	"os"
 	"path/filepath"
+	"regexp"
 	"strings"
 	"time"
 
 	"github.com/chromedp/cdproto/cdp"
 	"github.com/chromedp/cdproto/emulation"
+	"github.com/chromedp/cdproto/network"
 	"github.com/chromedp/cdproto/page"
 	"github.com/chromedp/chromedp"
 )
 
-// browserFetcher drives a real Chrome instance so requests carry Chrome's
-// native TLS fingerprint and headers instead of Go's HTTP client fingerprint.
+// browserFetcher drives a real Chrome instance. Its only job is exporting the
+// browser's Cookie jar (and matching client hints); page fetches themselves go
+// through tlsHTTPClient with Chrome's TLS fingerprint.
 type browserFetcher struct {
 	browserCtx    context.Context
 	browserCancel context.CancelFunc
@@ -83,65 +87,145 @@ func newBrowserFetcher(timeout time.Duration, headless bool, execPath string) (*
 	}, nil
 }
 
-// Fetch navigates a fresh Chrome tab to rawURL and returns the rendered HTML.
-func (b *browserFetcher) Fetch(rawURL string, timeout time.Duration) ([]byte, error) {
+type browserUA struct {
+	UserAgent string `json:"ua"`
+	Brands    string `json:"brands"`
+	Mobile    bool   `json:"mobile"`
+	Platform  string `json:"platform"`
+}
+
+const userAgentDataScript = `(() => {
+	const data = navigator.userAgentData || {};
+	const brands = (data.brands || [])
+		.map((item) => '"' + item.brand + '";v="' + item.version + '"')
+		.join(', ');
+	return {
+		ua: navigator.userAgent || '',
+		brands,
+		mobile: !!data.mobile,
+		platform: data.platform || ''
+	};
+})()`
+
+// FetchSession opens navURL in Chrome, waits for any Cloudflare interstitial to
+// clear, then exports the full Cookie jar for groupon.com together with the
+// browser's User-Agent and client hints.
+func (b *browserFetcher) FetchSession(navURL string, timeout time.Duration) (credentials, int, error) {
+	if navURL == "" {
+		navURL = "https://www.groupon.com/"
+	}
+
 	tabCtx, tabCancel := chromedp.NewContext(b.browserCtx)
 	defer tabCancel()
 
 	ctx, cancel := context.WithTimeout(tabCtx, timeout)
 	defer cancel()
 
-	err := chromedp.Do(ctx,
+	if err := chromedp.Do(ctx,
 		b.prepareAction(),
-		chromedp.Navigate(rawURL),
+		chromedp.Navigate(navURL),
 		chromedp.WaitReady(chromedp.CSS("body")),
-	)
-	if err != nil {
-		return nil, err
+	); err != nil {
+		return credentials{}, 0, err
 	}
 
-	// Wait for Cloudflare's interstitial to resolve and for the client-rendered
-	// merchant sidebar to appear. The coupon islands are server-rendered, but the
-	// sidebar/about/website are filled in after hydration.
-	start := time.Now()
-	deadline := start.Add(25 * time.Second)
+	// Cloudflare's interstitial replaces the page after the JS check passes.
+	// Poll until the challenge title is gone, then give cookies a moment to
+	// settle before exporting them.
+	deadline := time.Now().Add(25 * time.Second)
 	for {
-		state, err := chromedp.Run(ctx, chromedp.Evaluate[pageState](`(() => ({
-			blocked: document.title.includes('Just a moment') || (document.body ? document.body.innerText.includes('Access Restricted') : false),
-			buttons: document.querySelectorAll('astro-island[component-url*="CouponActionButton"]').length,
-			merchant: !!document.querySelector('a[href*="/coupons/redirect/merchant/"]')
-		}))()`))
+		challenged, err := chromedp.Run(ctx, chromedp.Evaluate[bool](`(() => {
+			const title = document.title || '';
+			const text = document.body ? document.body.innerText : '';
+			return title.includes('Just a moment') ||
+				text.includes('Checking your browser') ||
+				text.includes('Verifying you are human');
+		})()`))
 		if err != nil {
-			return nil, err
+			return credentials{}, 0, err
 		}
-
-		if !state.Blocked && state.Buttons > 0 && state.Merchant {
-			// One short settle for any remaining client-side rendering.
-			_ = chromedp.Do(ctx, chromedp.Sleep(1500*time.Millisecond))
-			break
-		}
-		if !state.Blocked && time.Since(start) > 10*time.Second {
+		if !challenged {
 			break
 		}
 		if time.Now().After(deadline) {
-			break
+			return credentials{}, 0, errors.New("Cloudflare challenge did not clear in the browser")
 		}
 		if err := chromedp.Do(ctx, chromedp.Sleep(time.Second)); err != nil {
-			break
+			return credentials{}, 0, err
 		}
 	}
+	_ = chromedp.Do(ctx, chromedp.Sleep(800*time.Millisecond))
 
-	html, err := chromedp.Run(ctx, chromedp.OuterHTML(chromedp.CSS("html")))
-	if err != nil {
-		return nil, err
+	var cookies []*network.Cookie
+	if err := chromedp.Do(ctx, chromedp.Func(func(ctx context.Context, target *chromedp.Target) error {
+		result, err := cdp.Call(ctx, target, network.GetCookies, network.GetCookiesParams{
+			URLs: []string{
+				"https://www.groupon.com/",
+				"https://www.groupon.com/coupons/",
+				navURL,
+			},
+		})
+		if err != nil {
+			return err
+		}
+		cookies = result.Cookies
+		return nil
+	})); err != nil {
+		return credentials{}, 0, fmt.Errorf("export browser cookies: %w", err)
 	}
-	return []byte(html), nil
+
+	header, count := buildCookieHeader(cookies)
+	if count == 0 {
+		return credentials{}, 0, errors.New("browser returned no groupon.com cookies")
+	}
+
+	info := browserUA{UserAgent: b.userAgent, Platform: "Windows"}
+	if ua, err := chromedp.Run(ctx, chromedp.Evaluate[browserUA](userAgentDataScript)); err == nil {
+		if ua.UserAgent != "" {
+			info.UserAgent = ua.UserAgent
+		}
+		if ua.Brands != "" {
+			info.Brands = ua.Brands
+		}
+		if ua.Platform != "" {
+			info.Platform = ua.Platform
+		}
+		info.Mobile = ua.Mobile
+	}
+	if info.Brands == "" {
+		info.Brands = defaultSecCHUA(info.UserAgent)
+	}
+
+	return credentials{
+		cookieHeader: header,
+		userAgent:    info.UserAgent,
+		brands:       info.Brands,
+		mobile:       info.Mobile,
+		platform:     info.Platform,
+	}, count, nil
 }
 
-type pageState struct {
-	Blocked  bool `json:"blocked"`
-	Buttons  int  `json:"buttons"`
-	Merchant bool `json:"merchant"`
+func buildCookieHeader(cookies []*network.Cookie) (string, int) {
+	seen := make(map[string]bool, len(cookies))
+	parts := make([]string, 0, len(cookies))
+	for _, cookie := range cookies {
+		if cookie == nil || cookie.Name == "" || seen[cookie.Name] {
+			continue
+		}
+		seen[cookie.Name] = true
+		parts = append(parts, cookie.Name+"="+cookie.Value)
+	}
+	return strings.Join(parts, "; "), len(parts)
+}
+
+var chromeMajorPattern = regexp.MustCompile(`Chrome/(\d+)`)
+
+func defaultSecCHUA(userAgent string) string {
+	major := "131"
+	if match := chromeMajorPattern.FindStringSubmatch(userAgent); match != nil {
+		major = match[1]
+	}
+	return fmt.Sprintf(`"Google Chrome";v="%s", "Chromium";v="%s", "Not A(Brand";v="24"`, major, major)
 }
 
 func (b *browserFetcher) prepareAction() chromedp.Action[chromedp.Void] {

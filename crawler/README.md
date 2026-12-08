@@ -14,6 +14,8 @@ data/merchants/<slug>.json
 - 本机安装 Chrome（或 Edge），默认以**有头模式**启动真实浏览器
 - 可正常访问 groupon.com
 
+浏览器只负责导出 Cookie，实际页面请求由 Go 的 `tls-client` 携带 Chrome TLS/HTTP2 指纹发出。两者必须走同一个出口 IP。
+
 ## 快速开始
 
 ```bash
@@ -55,14 +57,18 @@ go run . -brand https://www.groupon.com/coupons/jeulia
 | `-force` | `false` | 忽略进度和已存在的输出文件，强制重新抓取 |
 | `-out` | `../data/merchants`（在 crawler 目录运行时） | 输出目录，每个商户写一个 `<slug>.json` |
 | `-logo-dir` | `../public/logos`（在 crawler 目录运行时） | 真实商户 logo 的下载目录；JSON 中记录为 `/logos/<slug>.<ext>` |
-| `-timeout` | `45s` | 单个页面（浏览器或 HTTP 请求）的超时时间 |
-| `-delay` | `1.5s` | 两次实际抓取之间的间隔，用于限速 |
+| `-timeout` | `45s` | 单个 HTTP 请求的超时时间 |
+| `-delay` | `1.5s` | 全局最小请求间隔：所有 worker 共享同一个起跑节奏，`0` 表示不限速 |
+| `-concurrency` | `6` | 并发抓取数；浏览器 Cookie 刷新始终是单飞（single-flight） |
+| `-cookie-ttl` | `22m` | 浏览器 Cookie 的刷新周期；`0` 表示每个请求前都刷新（仅用于调试） |
 | `-headless` | `false` | 无头模式运行 Chrome。默认有头更稳定，无头更容易被 Cloudflare 拦截 |
 | `-chrome` | 空 | 指定 Chrome/Edge 可执行文件路径；未指定时读 `CHROME_PATH` 或自动探测系统安装位置 |
-| `-no-browser` | `false` | 不启动浏览器，退回 Go 原生 HTTP 请求（Groupon 通常返回 403，会直接中断运行） |
+| `-no-browser` | `false` | 不启动浏览器，退回 Go 原生 HTTP 请求（没有浏览器 Cookie 与 TLS 指纹，Groupon 通常返回 403） |
+| `-stress` | `false` | 压测模式：循环请求固定 slug，不写 JSON、不写进度、不下载 logo |
+| `-stress-duration` | `30m` | 压测持续时间（配合 `-stress`） |
 | `-discover-html` | 空 | 解析保存下来的 Groupon all-brands HTML，写入队列后退出，不抓取商户 |
 
-商户启动时会自动探测 Chrome：`-chrome` → `CHROME_PATH` → Windows 的 Chrome/Edge 安装目录 → macOS/Linux 常见路径。探测失败时自动降级为 HTTP 抓取。
+商户启动时会自动探测 Chrome：`-chrome` → `CHROME_PATH` → Windows 的 Chrome/Edge 安装目录 → macOS/Linux 常见路径。探测失败会直接报错退出；确实要用原生 HTTP 请显式加 `-no-browser`。
 
 ## 商户发现、队列与断点续抓
 
@@ -74,23 +80,45 @@ go run . -brand https://www.groupon.com/coupons/jeulia
   - `failed`：抓取失败，下次运行会自动重试。
 
   此外，即使进度文件丢失，只要 `data/merchants/<slug>.json` 已存在，也会跳过该商户。
-- **限速**：`-delay` 只作用于真正发起的抓取请求，跳过已完成的商户不会等待。
+- **限速**：`-delay` 是全局请求起跑间隔，所有并发 worker 共享；跳过已完成的商户不会等待。
+- **并发**：`-concurrency` 控制同时抓取的商户数。浏览器 Cookie 刷新由所有 worker 共享，同一时刻只会有一个标签页在刷新；进度文件写入也有互斥锁，不会互相覆盖。
 - **强制刷新**：需要更新已有商户数据时加 `-force`，会忽略进度与已有 JSON 重新抓取。
-- 每次运行结束会打印 `done / empty / failed / skipped / pending` 汇总；有失败商户时进程以非零状态退出。
+- 每次运行结束会打印 `done / empty / failed / blocked / skipped / pending` 汇总；有失败或拦截时进程以非零状态退出。
 
 ## 抓取流程
 
-1. **启动浏览器**：`chromedp` 驱动本机真实 Chrome，使用独立的临时 profile（`%TEMP%\coupon-crawler-chrome-profile`），刻意不使用 chromedp 默认参数（`--enable-automation`、`--disable-gpu` 等会暴露自动化特征），并注入 `navigator.webdriver = undefined`。这样 TLS 指纹与请求头都和普通 Chrome 一致，才能通过 Groupon 前置的 Cloudflare 风控。
-2. **打开页面**：新开标签页访问 `https://www.groupon.com/coupons/<slug>`，等待 `body` 就绪。
-3. **等待渲染完成**：轮询页面状态，直到同时满足以下条件：
-   - 不再是 `Just a moment...` / `Access Restricted` 拦截页；
-   - 出现 `astro-island[component-url*="CouponActionButton"]`（优惠数据）；
-   - 出现商户侧栏链接 `a[href*="/coupons/redirect/merchant/"]`。
+1. **启动浏览器**：`chromedp` 驱动本机真实 Chrome，使用独立的临时 profile（`%TEMP%\coupon-crawler-chrome-profile`），刻意不使用 chromedp 默认参数（`--enable-automation`、`--disable-gpu` 等会暴露自动化特征），并注入 `navigator.webdriver = undefined`。
+2. **导出 Cookie**：新开标签页访问 Groupon 页面，等待 Cloudflare 挑战页消失，然后通过 CDP `Network.getCookies` 导出 `groupon.com` 的完整 Cookie jar，同时读取浏览器真实的 User-Agent、`sec-ch-ua`、平台等 client hints。Cookie 默认每 22 分钟刷新一次；并发请求共享同一份 Cookie，刷新期间只导航一个标签页。
+3. **指纹抓取**：把 Cookie 与 client hints 交给 `tls-client`（`profiles.Chrome_154`），请求头的名称、顺序与 Chrome 保持一致。这样即使 Go 原生 HTTP 被 403，页面请求也能通过 Cloudflare；浏览器和 HTTP 客户端必须使用同一个出口 IP。
+4. **并发调度**：`-concurrency` 个 worker 从待抓队列取商户，`-delay` 作为全局请求起跑间隔。每个商户抓取完成后立即在 worker 内下载 logo、写 JSON、更新进度。
+5. **失败分类与重试**：
+   - `Just a moment...` / `Verifying you are human` 等挑战页：立即强制刷新浏览器 Cookie，然后重试一次；仍失败则记为 challenge 失败；
+   - `Access Restricted` / `Error 403`：视为明确拦截，打印当前商户后取消本次运行，已完成进度和 JSON 保留；
+   - 超时、429、5xx：退避 1s / 2s 重试，最多 2 次；
+   - HTTP 200 但没有优惠数据：记为 `empty`，后续跳过。
+6. **解析 HTML**：见下一节。只使用实时页面，不做任何归档回退。
+7. **写文件**：以缩进 2 空格的 JSON 输出，先写 `<slug>.json.tmp` 再原子重命名，避免前端读到半截文件。
 
-   条件满足后再等待 1.5s 让侧栏（about / website / rating）完成 hydration；若页面未被拦截但 10s 内没等到优惠，或总等待超过 25s，则带着当前 HTML 继续走解析。
-4. **解析 HTML**：见下一节。只使用实时页面，不做任何归档回退。
-5. **拦截即中断**：页面出现 `Access Restricted`、`Error 403`、`Just a moment` 等 Cloudflare 标记，或 HTTP 返回 403 时，立即终止本次运行，日志会输出当前商户和拦截原因；已完成的进度和 JSON 输出保持不变。
-6. **写文件**：以缩进 2 空格的 JSON 输出，先写 `<slug>.json.tmp` 再原子重命名，避免前端读到半截文件。
+## 压测
+
+`-stress` 用固定的一组 slug 循环请求，不写 `data/`、不写进度、不下载 logo，用来评估当前代理/网络条件下的成功率和延迟：
+
+```bash
+go run . -stress -stress-duration 30m \
+  -brand jeulia,jared,nike,adidas,walmart,target,best-buy,sephora,expedia,dell \
+  -concurrency 6 -delay 100ms
+```
+
+结束后输出：
+
+- `attempts` / `ok`（成功率）/ `empty` / `challenge` / `blocked` / `timeout` / `http` / `other`；
+- 单页耗时 `p50` / `p95` / `p99` / `max`；
+- Cookie 刷新次数与拦截次数（`interruptions`）；
+- 基于成功率和 p95 的 `-concurrency` 建议值。
+
+`blocked` 在压测中不会立即终止，但同一 worker 连续 10 次 `Access Restricted` 会提前停止，避免继续触发风控。
+
+本机实测（10 个商户循环、6 并发、全局间隔 100ms、30 分钟）：16,279 次请求全部成功，`p50 487ms / p95 753ms / p99 1.83s`，期间 Cookie 按 TTL 刷新 1 次，没有出现挑战页或 `Access Restricted`。因此默认 `-concurrency=6`；换到更差的网络或代理时，建议先降到 4 并观察 `blocked` 与 p95。
 
 ## 解析逻辑
 
@@ -155,4 +183,5 @@ go run . -brand https://www.groupon.com/coupons/jeulia
 - 首次运行可能需要在弹出的 Chrome 窗口中等待 Cloudflare 验证通过；有头模式成功率明显高于 `-headless`。
 - Chrome profile 保存在系统临时目录，删除该目录等价于重置浏览器状态，Cloudflare 可能需要重新验证。
 - 抓取结果是某一时刻的快照，优惠的可用性、过期时间以 Groupon 页面为准。
-- 遇到 Cloudflare 拦截或 HTTP 403 时程序会立即停止，不会回退到 Wayback 或其他缓存；已完成的商户进度和输出文件会保留，处理完拦截后重新执行同一命令即可从断点继续。
+- 出现 `Access Restricted` / HTTP 403 时程序会立即停止，不会回退到 Wayback 或其他缓存；已完成的商户进度和输出文件会保留，处理完拦截后重新执行同一命令即可从断点继续。
+- Cookie 刷新只发生在浏览器里，`tls-client` 不会自行更新 Cookie；如果 `cf_clearance` 等 Cookie 失效，下一次遇到挑战页会触发一次强制刷新。

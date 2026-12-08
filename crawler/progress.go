@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"sync"
 	"time"
 )
 
@@ -23,6 +24,7 @@ type progressEntry struct {
 }
 
 type progressFile struct {
+	mu        sync.Mutex
 	Version   int                      `json:"version"`
 	Merchants map[string]progressEntry `json:"merchants"`
 }
@@ -51,6 +53,9 @@ func loadProgress(path string) (*progressFile, error) {
 // settled reports whether a merchant can be skipped on resume: it was crawled
 // successfully or is known to have no offers. Failed entries are retried.
 func (p *progressFile) settled(slug string) bool {
+	p.mu.Lock()
+	defer p.mu.Unlock()
+
 	entry, ok := p.Merchants[slug]
 	if !ok {
 		return false
@@ -59,6 +64,9 @@ func (p *progressFile) settled(slug string) bool {
 }
 
 func (p *progressFile) record(slug, status string, offers int, source string, err error) {
+	p.mu.Lock()
+	defer p.mu.Unlock()
+
 	entry := progressEntry{
 		Status:    status,
 		Offers:    offers,
@@ -74,6 +82,9 @@ func (p *progressFile) record(slug, status string, offers int, source string, er
 // save writes the progress atomically so an interrupted run can resume from the
 // last completed merchant.
 func (p *progressFile) save(path string) error {
+	p.mu.Lock()
+	defer p.mu.Unlock()
+
 	data, err := json.MarshalIndent(p, "", "  ")
 	if err != nil {
 		return fmt.Errorf("encode progress: %w", err)
