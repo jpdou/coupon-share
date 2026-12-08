@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "M",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/miir.webp",
+    "alt": "MiiR logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Your First Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "15% Off – Shop Today, Save Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 13,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,69 +50,9 @@
       "badgeSub": "OFF",
       "title": "30% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "miir-8482683",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "miir-8482681",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "miir-8482680",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "40% Off All Growlers, Howlers, And Pint Cups",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "miir-8482678",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "miir-8482677",
-      "type": "deal",
-      "badge": "18%",
-      "badgeSub": "OFF",
-      "title": "18% Off Any Order With Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -126,15 +68,27 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "miir-8902747",
+      "id": "miir-8902742",
       "type": "deal",
-      "badge": "30%",
+      "badge": "18%",
       "badgeSub": "OFF",
-      "title": "30% Off – Discount Applied at Checkout",
+      "title": "18% Off – Any Order When Using a Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "miir-8902743",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Shop Now and Save Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -143,18 +97,6 @@
       "badge": "15%",
       "badgeSub": "OFF",
       "title": "15% Off – Shop Now and Save",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "miir-8902745",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off – Discount Applied at Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
       "expires": "2027-01-02",
       "verified": false,
@@ -174,27 +116,87 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "miir-8902743",
+      "id": "miir-8902747",
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "30% Off – Shop Now and Save Sitewide",
+      "title": "30% Off – Discount Applied at Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "miir-8902742",
+      "id": "miir-8902745",
       "type": "deal",
-      "badge": "18%",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "18% Off – Any Order When Using a Code",
+      "title": "30% Off – Discount Applied at Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
       "expires": "2027-01-02",
       "verified": false,
       "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "miir-8482683",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "miir-8482681",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "miir-8482680",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40% Off All Growlers, Howlers, And Pint Cups",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "miir-8482678",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "miir-8482677",
+      "type": "deal",
+      "badge": "18%",
+      "badgeSub": "OFF",
+      "title": "18% Off Any Order With Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for MiiR.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

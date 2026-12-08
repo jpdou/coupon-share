@@ -1,7 +1,7 @@
 {
   "slug": "silkies",
   "name": "Silkies",
-  "category": "Fashion",
+  "category": "Lingerie",
   "tagline": "Discover unbeatable savings on Silkies' premium comfort essentials.",
   "rating": 4.5,
   "reviews": 459,
@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "S",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/silkies.webp",
+    "alt": "Silkies logo"
   },
   "offers": [
     {

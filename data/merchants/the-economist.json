@@ -1,7 +1,7 @@
 {
   "slug": "the-economist",
   "name": "The Economist",
-  "category": "Entertainment",
+  "category": "Books Magazines",
   "tagline": "The Economist cuts through the noise with fact-checked, data-driven journalism that actually helps you understand what's happening in the world.",
   "rating": 4.5,
   "reviews": 443,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "TE",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/the-economist.webp",
+    "alt": "The Economist logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Economist.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 4,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     }

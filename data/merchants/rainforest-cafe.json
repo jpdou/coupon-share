@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "RC",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/rainforest-cafe.jpg",
+    "alt": "Rainforest Cafe logo"
   },
   "offers": [
     {
@@ -23,23 +25,11 @@
       "badgeSub": "OFF",
       "title": "25% Off – Dine at Rainforest Cafe Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rainforest Cafe.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "rainforest-cafe-8846380",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Select Items at Rainforest Cafe",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rainforest Cafe.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "rainforest-cafe-8846379",
@@ -48,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "25% Off Select Items at Rainforest Cafe",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rainforest Cafe.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,33 +50,21 @@
       "badgeSub": "OFF",
       "title": "25% Off - Save on Rainforest Cafe Storewide Finds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rainforest Cafe.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "rainforest-cafe-8901760",
+      "id": "rainforest-cafe-8846380",
       "type": "deal",
-      "badge": "20%",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "20% Off - Dine at Rainforest Cafe Today",
+      "title": "30% Off Select Items at Rainforest Cafe",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rainforest Cafe.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rainforest-cafe-8258087",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Save 10% on Select Rainforest Cafe Items Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rainforest Cafe.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rainforest Cafe.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 9,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -110,7 +88,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rainforest Cafe.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rainforest-cafe-8901760",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off - Dine at Rainforest Cafe Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rainforest Cafe.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rainforest-cafe-8258087",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Save 10% on Select Rainforest Cafe Items Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rainforest Cafe.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -122,7 +124,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rainforest Cafe.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

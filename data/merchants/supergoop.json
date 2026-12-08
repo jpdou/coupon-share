@@ -13,22 +13,11 @@
   "returns": "45-day returns",
   "logo": {
     "text": "S",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/supergoop.webp",
+    "alt": "Supergoop logo"
   },
   "offers": [
-    {
-      "id": "supergoop-8425427",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Supergoop Promo Code: Get 20% Off Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "supergoop-8775844",
       "type": "deal",
@@ -36,9 +25,22 @@
       "badgeSub": "OFF",
       "title": "Get 10% Off Using Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "supergoop-8425427",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Supergoop Promo Code: Get 20% Off Any Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,7 +50,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Supergoop!",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "Save 25% Off Your Order w/ Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "Get 20% Off All SPF Products with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,9 +86,9 @@
       "badgeSub": "OFF",
       "title": "Take 30% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -106,11 +108,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Up to 10% Off Your Purchase with Supergoop Promo Code",
+      "title": "Up to 10% Off – Shop Supergoop Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "Supergoop Coupon: 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "Receive 10% Off With Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +146,7 @@
       "badgeSub": "OFFER",
       "title": "Supergoop Coupon: Free SPF Moisturizer with Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,9 +158,9 @@
       "badgeSub": "OFF",
       "title": "Score 20% Off Your Purchase with Supergoop Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -166,11 +168,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Get 10% Off Your Order",
+      "title": "10% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Order with Supergoop Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "Take 10% Off All Orders w/ Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "Supergoop Discount Code: 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,7 +218,55 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Purchase w/ Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "supergoop-8825912",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Supergoop Promo Code: Get 20% Off Any Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "supergoop-8825910",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Get 20% Off All SPF Products with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "supergoop-8825913",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide at Supergoop!",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "supergoop-8825911",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Save 25% Off Your Order w/ Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
+      "expires": "2026-12-27",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -254,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -282,18 +332,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "supergoop-8825912",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Supergoop Promo Code: Get 20% Off Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "supergoop-8825903",
       "type": "deal",
       "badge": "10%",
@@ -306,18 +344,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "supergoop-8825910",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off All SPF Products with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "supergoop-8825901",
       "type": "deal",
       "badge": "10%",
@@ -327,30 +353,6 @@
       "expires": "2026-12-27",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "supergoop-8825913",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at Supergoop!",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "supergoop-8825911",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Save 25% Off Your Order w/ Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -373,30 +375,6 @@
       "title": "Take 30% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
       "expires": "2026-12-27",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "supergoop-8519834",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off All Items Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "supergoop-8519833",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off All Items Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Supergoop.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

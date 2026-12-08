@@ -13,9 +13,24 @@
   "returns": "",
   "logo": {
     "text": "SC",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/sephora-canada.jpg",
+    "alt": "Sephora Canada logo"
   },
   "offers": [
+    {
+      "id": "sephora-canada-8716798",
+      "type": "deal",
+      "badge": "$30",
+      "badgeSub": "OFF",
+      "title": "$30+ – Try a Free Makeup Trial Size and Find Your Perfect Shade",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sephora Canada.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "sephora-canada-8739133",
       "type": "deal",
@@ -25,9 +40,44 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sephora Canada.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sephora-canada-8716806",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off - Shop In-Store Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sephora Canada.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sephora-canada-8716805",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "$40+ Purchase — Free Gift Included",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sephora Canada.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sephora-canada-8716795",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Up to 30% Off Storewide – Insider Offer",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sephora Canada.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "sephora-canada-8716807",
@@ -42,11 +92,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "sephora-canada-8716805",
+      "id": "sephora-canada-8716803",
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "GIFT",
-      "title": "$40+ Purchase — Free Gift Included",
+      "title": "$30+ — Free Gift with Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sephora Canada.",
       "expires": "2026-12-26",
       "verified": false,
@@ -54,11 +104,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "sephora-canada-8716804",
+      "id": "sephora-canada-8716801",
       "type": "deal",
-      "badge": "$40",
+      "badge": "$30",
       "badgeSub": "OFF",
-      "title": "$40 Sitewide – Claim Your Free Gucci Trial Size Now",
+      "title": "Claim Your Free K18 Trial Size With $30 Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sephora Canada.",
       "expires": "2026-12-26",
       "verified": false,
@@ -78,11 +128,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "sephora-canada-8716795",
+      "id": "sephora-canada-8716797",
       "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Up to 30% Off Storewide – Insider Offer",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "$40+ Purchase — Grab Your Free Gift Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sephora Canada.",
       "expires": "2026-12-26",
       "verified": false,
@@ -102,27 +152,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "sephora-canada-8716806",
+      "id": "sephora-canada-8716804",
       "type": "deal",
-      "badge": "50%",
+      "badge": "$40",
       "badgeSub": "OFF",
-      "title": "50% Off - Shop In-Store Now",
+      "title": "$40 Sitewide – Claim Your Free Gucci Trial Size Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sephora Canada.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 10,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sephora-canada-8716803",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "$30+ — Free Gift with Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sephora Canada.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -138,18 +176,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "sephora-canada-8716801",
-      "type": "deal",
-      "badge": "$30",
-      "badgeSub": "OFF",
-      "title": "Claim Your Free K18 Trial Size With $30 Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sephora Canada.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "sephora-canada-8716799",
       "type": "deal",
       "badge": "FREE",
@@ -158,31 +184,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sephora Canada.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sephora-canada-8716798",
-      "type": "deal",
-      "badge": "$30",
-      "badgeSub": "OFF",
-      "title": "$30+ – Try a Free Makeup Trial Size and Find Your Perfect Shade",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sephora Canada.",
-      "expires": "2026-12-26",
-      "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sephora-canada-8716797",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "$40+ Purchase — Grab Your Free Gift Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sephora Canada.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -194,7 +196,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sephora Canada.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sephora Canada.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

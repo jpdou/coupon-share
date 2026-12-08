@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "TL",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/linq-las-vegas.webp",
+    "alt": "The Linq Hotel & Casino logo"
   },
   "offers": [
-    {
-      "id": "linq-las-vegas-8376776",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off Stay Longer Save More (Us Scroll Down To See The Code) at The LINQ Hotel",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Linq Hotel & Casino.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "linq-las-vegas-8900049",
       "type": "deal",
@@ -36,9 +25,22 @@
       "badgeSub": "OFF",
       "title": "10% Off – Save on Rooms at The LINQ Hotel",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Linq Hotel & Casino.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "linq-las-vegas-8376776",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off Stay Longer Save More (Us Scroll Down To See The Code) at The LINQ Hotel",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Linq Hotel & Casino.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,21 +50,9 @@
       "badgeSub": "OFF",
       "title": "$400 Off the Caesars 400 (scroll Down to See the Code on the Caesars 400) at The LINQ Hotel",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Linq Hotel & Casino.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "linq-las-vegas-8845240",
-      "type": "deal",
-      "badge": "$400",
-      "badgeSub": "OFF",
-      "title": "$400 Off the Caesars 400 (scroll Down to See the Code on the Caesars 400) at The LINQ Hotel",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Linq Hotel & Casino.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -70,11 +60,23 @@
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "5% Off Stay Longer Save More (Us Scroll Down To See The Code) at The LINQ Hotel",
+      "title": "5% Off Longer Stays at The LINQ Hotel",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Linq Hotel & Casino.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "linq-las-vegas-8845240",
+      "type": "deal",
+      "badge": "$400",
+      "badgeSub": "OFF",
+      "title": "$400 Off – Caesars 400 at The LINQ Hotel",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Linq Hotel & Casino.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

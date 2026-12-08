@@ -1,7 +1,7 @@
 {
   "slug": "online-fabric-store",
   "name": "Online Fabric Store",
-  "category": "Home & Living",
+  "category": "Fabric",
   "tagline": "Welcome to Online Fabric Store, bringing you high quality fabric and sewing supplies at affordable prices.",
   "rating": 4.5,
   "reviews": 497,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "OF",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/online-fabric-store.webp",
+    "alt": "Online Fabric Store logo"
   },
   "offers": [
     {

@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "TW",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/triwa.gif",
+    "alt": "Triwa Watches logo"
   },
   "offers": [
     {
@@ -21,13 +23,25 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Best Sellers at Triwa",
+      "title": "20% Off – Save on Triwa's Most-Loved Best Sellers",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Triwa Watches.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "triwa-7354617",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide at Triwa — Upgrade Your Watch Collection",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Triwa Watches.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "triwa-8902269",
@@ -38,19 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Triwa Watches.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "triwa-7354617",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at Triwa — Upgrade Your Watch Collection",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Triwa Watches.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

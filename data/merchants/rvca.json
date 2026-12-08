@@ -9,26 +9,15 @@
   "website": "rvca.com",
   "websiteUrl": "https://www.rvca.com",
   "founded": 0,
-  "shipping": "Free Shipping Storewide (minimum Order $99)",
+  "shipping": "",
   "returns": "",
   "logo": {
     "text": "R",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/rvca.webp",
+    "alt": "RVCA logo"
   },
   "offers": [
-    {
-      "id": "rvca-7990135",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Eligible Purchases",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "rvca-8423120",
       "type": "deal",
@@ -36,9 +25,34 @@
       "badgeSub": "OFF",
       "title": "15% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "rvca-8423131",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Take 20% Off Your First Rvca Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rvca-7990135",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Eligible Purchases",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,21 +62,9 @@
       "badgeSub": "OFF",
       "title": "Rvca Coupon: 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rvca-8423131",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take 20% Off Your First Rvca Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +74,9 @@
       "badgeSub": "OFF",
       "title": "Enjoy A 20% Discount Using The Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,9 +86,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Order with Rvca Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +98,9 @@
       "badgeSub": "OFF",
       "title": "Rvca Coupon: $50 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "30% Off With This Discount Code Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "RVCA Coupon Code: EXTRA 31% OFF SALE",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 13,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "Take 50% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,9 +146,9 @@
       "badgeSub": "OFF",
       "title": "Rvca Promo Code: 40% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Instantly: Rvca Discount",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -166,9 +168,9 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Rvca Discount Code: Extra 10% Off Your Order",
+      "title": "Extra 10% Off – Rvca Discount Code Offer",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +182,7 @@
       "badgeSub": "SHIPPING",
       "title": "Get Free Shipping on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "Take 25% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "Save 40% off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,7 +218,7 @@
       "badgeSub": "OFF",
       "title": "30% Off Using Rvca Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,7 +230,7 @@
       "badgeSub": "OFF",
       "title": "20% Off – Keep More Money in Your Wallet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -258,6 +260,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "rvca-8824648",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off With This Discount Code Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "rvca-8824649",
       "type": "deal",
       "badge": "$50",
@@ -266,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,19 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rvca-8824650",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Your Order with Rvca Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -354,18 +356,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "rvca-8824651",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Enjoy A 20% Discount Using The Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "rvca-8824646",
       "type": "deal",
       "badge": "40%",
@@ -374,19 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rvca-8824652",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take 20% Off Your First Rvca Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -406,11 +384,11 @@
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "30% Off Eligible Purchases",
+      "title": "30% Off – Shop Eligible Purchases Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,19 +400,43 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
       "expires": "2026-12-27",
       "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rvca-8824650",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Your Order with Rvca Discount Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rvca-8824651",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Enjoy A 20% Discount Using The Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
+      "expires": "2026-12-27",
+      "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "rvca-8824648",
+      "id": "rvca-8824652",
       "type": "deal",
-      "badge": "30%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "30% Off With This Discount Code Instantly",
+      "title": "Take 20% Off Your First Rvca Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 10,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -541,18 +543,6 @@
       "title": "25% Off Rvca To Refresh Your Look",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
       "expires": "2026-12-19",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rvca-7990136",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping Storewide (minimum Order $99) at RVCA",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for RVCA.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

@@ -1,7 +1,7 @@
 {
   "slug": "zola",
   "name": "Zola",
-  "category": "Gifts",
+  "category": "Wedding",
   "tagline": "Zola is the all-in-one wedding platform where engaged couples build their dream registry, create a free wedding website, and manage every planning detail from one account.",
   "rating": 4.5,
   "reviews": 20,
@@ -13,22 +13,11 @@
   "returns": "Free returns",
   "logo": {
     "text": "Z",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/zola.webp",
+    "alt": "Zola logo"
   },
   "offers": [
-    {
-      "id": "zola-8776129",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Zola Discount Code: Up to 25% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "zola-8428782",
       "type": "deal",
@@ -36,55 +25,20 @@
       "badgeSub": "OFF",
       "title": "$10 Off Storewide at Zola",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
-      "id": "zola-8428762",
+      "id": "zola-8428770",
       "type": "deal",
-      "badge": "40%",
+      "badge": "50%",
       "badgeSub": "OFF",
-      "title": "40% Off Select Items at Zola",
+      "title": "Zola 50% Off Your Order Promo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zola-8428781",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Zola Thank You Card (minimum Order $10) at Zola",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zola-8776128",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Take 30% Off Your Order w/ Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zola-8615504",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get 10% Off Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
-      "expires": "2026-12-19",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,9 +50,21 @@
       "badgeSub": "GIFT",
       "title": "Free Gift Invites And More at Zola",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zola-8428781",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Zola Thank You Card (minimum Order $10) at Zola",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +74,21 @@
       "badgeSub": "OFF",
       "title": "50% Off Select Items (members Only) at Zola",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 5,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zola-8428762",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40% Off Select Items at Zola",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 18,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -118,11 +96,71 @@
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
-      "title": "Zola Coupon Code: 40% Off Invites & Paper",
+      "title": "40% Off Zola Invites and Paper for a Wedding That Feels Like You",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zola-8428769",
+      "type": "deal",
+      "badge": "35%",
+      "badgeSub": "OFF",
+      "title": "Zola Coupon: 35% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zola-8428765",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Enjoy Up to 50% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zola-8428763",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zola-8776129",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Zola Discount Code: Up to 25% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
       "expires": "2027-01-05",
       "verified": false,
-      "uses": 4,
+      "uses": 11,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zola-8776128",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Take 30% Off Your Order w/ Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,31 +172,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
       "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zola-8428770",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Zola 50% Off Your Order Promo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zola-8428769",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "Zola Coupon: 35% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 0,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -186,35 +200,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "zola-8428765",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Enjoy Up to 50% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "zola-8776124",
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
       "title": "40% Off Using Zola Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zola-8428763",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
       "expires": "2027-01-05",
       "verified": false,
@@ -290,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 6,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
       "expires": "2026-12-25",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -378,6 +368,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "zola-8615504",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Get 10% Off Any Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "zola-8562295",
       "type": "deal",
       "badge": "30%",
@@ -386,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -433,18 +435,6 @@
       "title": "Get 25% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zola-8518982",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off: Claim with Zola Promo Code Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zola.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

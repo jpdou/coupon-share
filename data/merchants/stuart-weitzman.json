@@ -9,26 +9,15 @@
   "website": "stuartweitzman.com",
   "websiteUrl": "https://www.stuartweitzman.com",
   "founded": 0,
-  "shipping": "Free Shipping using Coupon Code",
+  "shipping": "Free Shipping Available With a Coupon Code",
   "returns": "14-day returns",
   "logo": {
     "text": "SW",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/stuart-weitzman.jpg",
+    "alt": "Stuart Weitzman logo"
   },
   "offers": [
-    {
-      "id": "stuart-weitzman-8898978",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Any Order – Save on Stuart Weitzman Designer Shoes",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "stuart-weitzman-8425254",
       "type": "deal",
@@ -36,9 +25,22 @@
       "badgeSub": "OFF",
       "title": "SW Outlet: Extra 20% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "stuart-weitzman-8898978",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Any Order – Save on Stuart Weitzman Designer Shoes",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,33 +50,9 @@
       "badgeSub": "OFF",
       "title": "Stuart Weitzman Coupon: 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "stuart-weitzman-8898976",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off - Refresh Your Look with Select Stuart Weitzman Styles",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "stuart-weitzman-8884393",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping using Coupon Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,7 +62,19 @@
       "badgeSub": "OFF",
       "title": "30% Off Outlet End of Season Clearance at Stuart Weitzman",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "stuart-weitzman-8898976",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off - Refresh Your Look with Select Stuart Weitzman Styles",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,9 +86,9 @@
       "badgeSub": "OFF",
       "title": "25% Off – Shop Full-Price Stuart Weitzman Styles Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +98,9 @@
       "badgeSub": "OFF",
       "title": "30% Off Storewide at Stuart Weitzman",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 11,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "25% Off – Save on Full-Price Stuart Weitzman Shoes for Elevated Style",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Curated Selection Of Coveted Styles, Selected Products at Stuart Weitzman",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 8,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +134,9 @@
       "badgeSub": "OFF",
       "title": "Up to 70% Off + Extra 15% Off – Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,9 +146,9 @@
       "badgeSub": "OFF",
       "title": "25% Off – Discount Applied when Using Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,9 +158,9 @@
       "badgeSub": "OFF",
       "title": "Extra 30% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 12,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,9 +170,9 @@
       "badgeSub": "OFF",
       "title": "Take 30% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 9,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,9 +182,9 @@
       "badgeSub": "OFF",
       "title": "Stuart Weitzman Coupon: 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,9 +194,9 @@
       "badgeSub": "OFF",
       "title": "Stuart Weitzman Coupon: 25% Off At Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,9 +206,21 @@
       "badgeSub": "OFF",
       "title": "25% Off – Stuart Weitzman Collection",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "stuart-weitzman-8884393",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping Available With a Coupon Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -228,9 +230,9 @@
       "badgeSub": "OFF",
       "title": "Take 25% off Using This Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 10,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -240,9 +242,9 @@
       "badgeSub": "SHIPPING",
       "title": "Get Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 9,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -252,9 +254,9 @@
       "badgeSub": "OFF",
       "title": "25% Off – Stretch Your Budget with Sitewide Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -262,11 +264,11 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Stuart Weitzman Coupon: Extra 25% Off Your Purchase",
+      "title": "Extra 25% Off Your Stuart Weitzman Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -274,11 +276,11 @@
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Stuart Weitzman Coupon: Extra 30% Off Your Order",
+      "title": "Extra 30% Off Stuart Weitzman Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -286,11 +288,11 @@
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "30% Off Any Purchase",
+      "title": "30% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -298,11 +300,11 @@
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
-      "title": "Stuart Weitzman Coupon: Extra 40% Off Your Order",
+      "title": "Extra 40% Off – Claim Your Stuart Weitzman Deal",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -322,11 +324,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "SW Outlet: Extra 20% Off Sitewide",
+      "title": "Extra 20% Off Sitewide at SW Outlet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,79 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "stuart-weitzman-8844458",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Stuart Weitzman Coupon: 25% Off At Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "stuart-weitzman-8844459",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Stuart Weitzman Coupon: 20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "stuart-weitzman-8844456",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Get Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "stuart-weitzman-8825804",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off All Your Order at Stuart Weitzman",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "stuart-weitzman-8844460",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Take 30% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "stuart-weitzman-8844461",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Extra 30% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 8,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +352,79 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 13,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "stuart-weitzman-8825804",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off All Your Order at Stuart Weitzman",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "stuart-weitzman-8844458",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Stuart Weitzman Coupon: 25% Off At Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "stuart-weitzman-8844459",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Stuart Weitzman Coupon: 20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "stuart-weitzman-8844460",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Take 30% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "stuart-weitzman-8844456",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Get Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "stuart-weitzman-8844461",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Extra 30% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 42,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 23,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 8,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +568,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -590,7 +592,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -602,7 +604,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -614,7 +616,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -626,7 +628,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -638,7 +640,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -650,7 +652,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -662,7 +664,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -674,7 +676,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 28,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -686,7 +688,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2029-10-19",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -698,7 +700,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Stuart Weitzman.",
       "expires": "2029-04-25",
       "verified": false,
-      "uses": 11,
+      "uses": 1,
       "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

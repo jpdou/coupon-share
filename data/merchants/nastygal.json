@@ -1,7 +1,7 @@
 {
   "slug": "nastygal",
   "name": "Nasty Gal",
-  "category": "Fashion",
+  "category": "Dresses",
   "tagline": "Nasty Gal is running a New Season sale with up to 60% off across dresses, tops, co-ords, swimwear, and more — so there's never been a better time to refresh your wardrobe without the full price tag.",
   "rating": 4.5,
   "reviews": 471,
@@ -13,7 +13,9 @@
   "returns": "28-day returns",
   "logo": {
     "text": "NG",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/nastygal.webp",
+    "alt": "Nasty Gal logo"
   },
   "offers": [
     {
@@ -23,7 +25,7 @@
       "badgeSub": "OFF",
       "title": "60% Off Sitewide + Extra 12% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
@@ -36,21 +38,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "nastygal-8775416",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Nasty Gal Code Offers Additional 25% Discount",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "Take 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "Take an Extra 10% Off Any Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,19 +74,7 @@
       "badgeSub": "OFF",
       "title": "Get 24% Off Nasty Gal Orders With Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "nastygal-8419642",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Nasty Gal Coupon Code: 25% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +86,7 @@
       "badgeSub": "OFF",
       "title": "Nasty Gal Code - Get 25% Off at Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "Nasty Gal Promo Code: 15% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,7 +110,7 @@
       "badgeSub": "OFF",
       "title": "Nasty Gal Coupon: 25% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,9 +122,21 @@
       "badgeSub": "OFF",
       "title": "Nasty Gal Coupon: 12% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "nastygal-8775416",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Nasty Gal Code Offers Additional 25% Discount",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -158,7 +148,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -170,7 +160,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -182,7 +172,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -194,7 +184,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,7 +196,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -218,19 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "nastygal-8822636",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Nasty Gal Coupon Code: 25% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -242,7 +220,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +232,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +244,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -385,18 +363,6 @@
       "title": "Take 10% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "nastygal-8518044",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Save Extra 20% Off Sitewide for App users with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Nasty Gal.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

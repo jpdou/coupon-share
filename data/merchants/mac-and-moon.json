@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "MM",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/mac-and-moon.webp",
+    "alt": "Mac & Moon logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at Mac & Moon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Mac & Moon.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,21 +38,9 @@
       "badgeSub": "OFFER",
       "title": "Discount Storewide at Mac & Moon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Mac & Moon.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mac-and-moon-7991885",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Mac & Moon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Mac & Moon.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +50,21 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Mac & Moon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Mac & Moon.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mac-and-moon-7991885",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Storewide at Mac & Moon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Mac & Moon.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,18 +76,6 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Mac & Moon.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mac-and-moon-8845978",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Mac & Moon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Mac & Moon.",
-      "expires": "2026-12-28",
-      "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
@@ -94,11 +84,23 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Storewide at Mac & Moon",
+      "title": "20% Off – Shop Mac & Moon Storewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Mac & Moon.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mac-and-moon-8845978",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Save Across Mac & Moon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Mac & Moon.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -106,11 +108,11 @@
       "type": "deal",
       "badge": "DEAL",
       "badgeSub": "OFFER",
-      "title": "Discount Storewide at Mac & Moon",
+      "title": "Discounts Across the Store at Mac & Moon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Mac & Moon.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

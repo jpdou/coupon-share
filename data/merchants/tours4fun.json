@@ -1,7 +1,7 @@
 {
   "slug": "tours4fun",
   "name": "Tours4Fun",
-  "category": "Travel",
+  "category": "Transportation",
   "tagline": "Our Tours4Fun coupons are the best way to get out and see the wonders of the world.",
   "rating": 4.5,
   "reviews": 469,
@@ -13,9 +13,36 @@
   "returns": "",
   "logo": {
     "text": "T",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/tours4fun.webp",
+    "alt": "Tours4Fun logo"
   },
   "offers": [
+    {
+      "id": "tours4fun-8426672",
+      "type": "deal",
+      "badge": "70%",
+      "badgeSub": "OFF",
+      "title": "Take 70% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "tours4fun-8426667",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Tours4Fun Coupon: Up to 50% Off Your Booking",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
     {
       "id": "tours4fun-7992500",
       "type": "deal",
@@ -23,11 +50,10 @@
       "badgeSub": "OFF",
       "title": "$10 Off Esim For Uk at Tours4Fun",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "tours4fun-8826637",
@@ -36,9 +62,9 @@
       "badgeSub": "OFF",
       "title": "$10 Off Black Friday Travel Sale (Must Order Minimum Purchase: $0) at Tours4Fun",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "Tours4Fun Discount: Score 2% Off At Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,9 +86,9 @@
       "badgeSub": "OFF",
       "title": "Enjoy 20% Off Your Order at Tours4Fun",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +98,9 @@
       "badgeSub": "OFF",
       "title": "Tours4Fun Promo Code: 30% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "Save 5% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "$50 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,21 +134,9 @@
       "badgeSub": "OFF",
       "title": "50% Off Using Tours4Fun Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "tours4fun-8426672",
-      "type": "deal",
-      "badge": "70%",
-      "badgeSub": "OFF",
-      "title": "Take 70% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "Tours4Fun Coupon: $150 Off $2 or More",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,9 +158,9 @@
       "badgeSub": "OFF",
       "title": "Take $40 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,9 +170,9 @@
       "badgeSub": "OFF",
       "title": "Save $15 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,21 +182,9 @@
       "badgeSub": "OFF",
       "title": "$5 Off Your Order with Tours4Fun Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "tours4fun-8426667",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Tours4Fun Coupon: Up to 50% Off Your Booking",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,9 +194,9 @@
       "badgeSub": "OFF",
       "title": "10% Off: Tours4Fun Discount",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -218,7 +220,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -230,7 +232,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -242,7 +244,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +256,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 8,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +328,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "tours4fun-8844614",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – Tours4Fun eSIM for the UK",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,19 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "tours4fun-8844614",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off Esim for Uk at Tours4Fun",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tours4Fun.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

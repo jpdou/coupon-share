@@ -60,6 +60,20 @@ func normalizeImageURL(raw string) string {
 	return raw
 }
 
+// existingLogo returns the public path of an already downloaded logo for slug.
+// It checks the actual extensions used by downloadLogo, so the returned path
+// always matches the file on disk.
+func existingLogo(dir, slug string) (string, bool) {
+	for _, ext := range logoExtensions {
+		name := slug + ext
+		info, err := os.Stat(filepath.Join(dir, name))
+		if err == nil && info.Mode().IsRegular() {
+			return "/logos/" + name, true
+		}
+	}
+	return "", false
+}
+
 // downloadLogo stores the image under dir as <slug>.<ext> and returns the
 // public path (for Next.js assets in public/, e.g. /logos/jeulia.jpg).
 func downloadLogo(client *http.Client, sourceURL, slug, dir string) (string, error) {

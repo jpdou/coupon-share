@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "M6",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/motel-6.webp",
+    "alt": "Motel 6 logo"
   },
   "offers": [
     {
@@ -25,45 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 5,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "motel-6-8883870",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Motel 6 Promo Code: 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "motel-6-8419297",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Motel 6 Promo Code: 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "motel-6-8883872",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Extra 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "motel-6-8419300",
@@ -72,19 +38,7 @@
       "badgeSub": "OFF",
       "title": "Get 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "motel-6-8419299",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Extra 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,19 +50,19 @@
       "badgeSub": "OFF",
       "title": "Enjoy 5% Discount Using Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "motel-6-8419296",
+      "id": "motel-6-8419297",
       "type": "deal",
-      "badge": "5%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Save 5% On Your Purchase",
+      "title": "Motel 6 Promo Code: 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,7 +74,43 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Purchase with Motel 6 Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "motel-6-8561101",
+      "type": "deal",
+      "badge": "7%",
+      "badgeSub": "OFF",
+      "title": "Motel 6 Promo Code: Extra 7% Off All Bookings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "motel-6-8419299",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Extra 10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "motel-6-8419296",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Save 5% On Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "Motel 6 Discount Code: Up to 5% Off Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "Get A Special 10% Off Discount",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "Motel 6 Coupon Code: Take 10% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "Take 10% Off Using Motel 6 Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "Get 10% Off w/ Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "Score 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,21 +194,21 @@
       "badgeSub": "OFF",
       "title": "Save 5% at Motel 6 for My6 Members",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "motel-6-8883873",
+      "id": "motel-6-8883870",
       "type": "deal",
-      "badge": "10%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Get 10% Off Your Order",
+      "title": "15% Off – Save on Your Next Motel 6 Stay",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 17,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -226,7 +216,7 @@
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "Enjoy 5% Discount Using Promo Code",
+      "title": "5% Discount With a Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
       "expires": "2026-12-31",
       "verified": false,
@@ -234,11 +224,23 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "motel-6-8883869",
+      "id": "motel-6-8883872",
       "type": "deal",
-      "badge": "5%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Save 5% On Your Purchase",
+      "title": "Extra 10% Off – Keep More on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "motel-6-8883873",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Pay Less on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
       "expires": "2026-12-31",
       "verified": false,
@@ -250,7 +252,7 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Your Purchase with Motel 6 Coupon Code",
+      "title": "10% Off – Book Your Motel 6 Stay Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
       "expires": "2026-12-31",
       "verified": false,
@@ -258,35 +260,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "motel-6-8883867",
+      "id": "motel-6-8883869",
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "Motel 6 Discount Code: Up to 5% Off Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "motel-6-8883866",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get A Special 10% Off Discount",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "motel-6-8883865",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Motel 6 Coupon Code: Take 10% Off Your Purchase",
+      "title": "5% Off Your Purchase for Extra Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
       "expires": "2026-12-31",
       "verified": false,
@@ -298,7 +276,7 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Take 10% Off Using Motel 6 Code",
+      "title": "10% Off Your Motel 6 Stay—Book Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
       "expires": "2026-12-31",
       "verified": false,
@@ -306,11 +284,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "motel-6-8883863",
+      "id": "motel-6-8883865",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Get 10% Off w/ Promo Code",
+      "title": "10% Off – Save on Your Motel 6 Booking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
       "expires": "2026-12-31",
       "verified": false,
@@ -318,11 +296,23 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "motel-6-8883862",
+      "id": "motel-6-8883866",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Score 10% Off Your Order",
+      "title": "10% Off – Claim Your Discount Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "motel-6-8883867",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Up to 5% Off – Book a Motel 6 Stay Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
       "expires": "2026-12-31",
       "verified": false,
@@ -334,7 +324,31 @@
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "Save 5% at Motel 6 for My6 Members",
+      "title": "5% Off – Motel 6 Stays for My6 Members",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "motel-6-8883862",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Discount on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "motel-6-8883863",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Use Your Promo Code Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
       "expires": "2026-12-31",
       "verified": false,
@@ -350,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 9,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 6,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,43 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "motel-6-8561101",
-      "type": "deal",
-      "badge": "7%",
-      "badgeSub": "OFF",
-      "title": "Motel 6 Promo Code: Extra 7% Off All Bookings",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "motel-6-8518015",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "motel-6-8518014",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 10% Savings Using Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Motel 6.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

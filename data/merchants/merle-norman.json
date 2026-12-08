@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "MN",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/merle-norman.webp",
+    "alt": "Merle Norman logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "15% Off (Storewide) at Merle Norman",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Merle Norman.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,33 +38,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Merle Norman",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Merle Norman.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "merle-norman-8481112",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at Merle Norman",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Merle Norman.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "merle-norman-8378435",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at Merle Norman",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Merle Norman.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,31 +52,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Merle Norman.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "merle-norman-8846013",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Merle Norman",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Merle Norman.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "merle-norman-8846014",
+      "id": "merle-norman-8481112",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
       "title": "15% Off (Storewide) at Merle Norman",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Merle Norman.",
-      "expires": "2026-12-28",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 17,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "merle-norman-8378435",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off (Storewide) at Merle Norman",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Merle Norman.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -106,11 +84,35 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at Merle Norman",
+      "title": "15% Off Storewide at Merle Norman for More Beauty for Less",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Merle Norman.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "merle-norman-8846013",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Storewide at Merle Norman on Your Beauty Favorites",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Merle Norman.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "merle-norman-8846014",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Storewide at Merle Norman for More Beauty for Less",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Merle Norman.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

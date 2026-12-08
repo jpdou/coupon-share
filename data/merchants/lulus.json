@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "L",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/lulus.webp",
+    "alt": "Lulus logo"
   },
   "offers": [
     {
@@ -21,46 +23,34 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Storewide at Lulus",
+      "title": "20% Off – Lulus Storewide Sale",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "lulus-8897762",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Storewide at Lulus",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lulus-8897760",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Fall Faves at Lulus",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "lulus-8897759",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Storewide (members Only) at Lulus",
+      "title": "20% Off - Members Only: Shop Lulus Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lulus-8897762",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop Lulus Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,9 +62,21 @@
       "badgeSub": "OFF",
       "title": "20% Off (Storewide) ( Reed The Note ) New Customers Only at Lulus",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lulus-8897760",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop Fall Faves at Lulus Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -82,9 +84,9 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Storewide at Lulus",
+      "title": "20% Off – Refresh Your Wardrobe with Lulus",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Order w/ Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +110,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "Save 20% on Select Wedding Guest Dresses at Lulus",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,19 +134,7 @@
       "badgeSub": "OFF",
       "title": "Up to 5% Off Your Purchase with Lulus Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lulus-8775311",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Save 25% Off Your Purchase with Lulus Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,9 +146,21 @@
       "badgeSub": "OFF",
       "title": "Get 20% Off Your Order with Lulus Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lulus-8853394",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Extra 20% Off Lulus Deals Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -166,11 +168,23 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off (Storewide) ( Reed The Note ) New Customers Only at Lulus",
+      "title": "20% Off Storewide for New Customers at Lulus — Reed The Note Included",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
       "expires": "2027-01-02",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lulus-8775311",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Save 25% Off Your Purchase with Lulus Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -182,31 +196,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lulus-8821838",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off Your Order with Lulus Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lulus-8821839",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Up to 5% Off Your Purchase with Lulus Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 0,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -246,27 +236,27 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "lulus-8853394",
+      "id": "lulus-8821838",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Extra 20% Off Lulus Deals Items",
+      "title": "Get 20% Off Your Order with Lulus Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "lulus-8853393",
+      "id": "lulus-8821839",
       "type": "deal",
-      "badge": "20%",
+      "badge": "5%",
       "badgeSub": "OFF",
-      "title": "Cyber Monday Is Here - New Customers Get 20% Off Their First Lulus Order",
+      "title": "Up to 5% Off Your Purchase with Lulus Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
-      "expires": "2026-12-07",
+      "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -529,30 +519,6 @@
       "title": "15% Off Storewide (members Only) at Lulus",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lulus-8517943",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Style Refresh Sale Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lulus-8517942",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Extra 20% Off Deals Category",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lulus.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

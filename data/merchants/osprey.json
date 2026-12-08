@@ -1,7 +1,7 @@
 {
   "slug": "osprey",
   "name": "Osprey",
-  "category": "Travel",
+  "category": "Luggage",
   "tagline": "Osprey makes outdoor gear shopping smarter with their Routefinders Rewards program — join free and get free shipping on every single order, no minimum purchase required.",
   "rating": 4.4,
   "reviews": 14,
@@ -13,7 +13,9 @@
   "returns": "Free returns",
   "logo": {
     "text": "O",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/osprey.jpg",
+    "alt": "Osprey logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "Take 20% Off with Osprey Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 11,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 7,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -54,97 +56,37 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "osprey-8420614",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "40% Off With Osprey Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "osprey-8898237",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Save Instantly on Your 1st Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "osprey-8478318",
       "type": "deal",
       "badge": "$10",
       "badgeSub": "OFF",
       "title": "Get $10 Off Your Order with Osprey Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "osprey-8420614",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40% Off With Osprey Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "osprey-8420618",
+      "id": "osprey-8478319",
       "type": "deal",
-      "badge": "15%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "15% Off Nearly Everything",
+      "title": "10% Off 1st Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "osprey-8075051",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Storewide at Osprey Packs",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "osprey-8420616",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Get $10 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "osprey-8898238",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off - Discount Applied to Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "osprey-8898236",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Save on Lightweight, Durable Osprey Packs",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -162,15 +104,27 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "osprey-8478319",
+      "id": "osprey-8823153",
       "type": "deal",
-      "badge": "10%",
+      "badge": "$185",
       "badgeSub": "OFF",
-      "title": "10% Off 1st Purchase",
+      "title": "$185 Off With Osprey Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-27",
       "verified": false,
-      "uses": 35,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "osprey-8075051",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Storewide at Osprey Packs",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 30,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,9 +134,21 @@
       "badgeSub": "OFF",
       "title": "Get 25% Off With This Osprey Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "osprey-8420616",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "Get $10 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "25% Off Using Osprey Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "Save 20% on Your Osprey Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "Save Up to 80% with Osprey Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "Extra 15% Off Your Order with Osprey Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -240,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -252,7 +218,7 @@
       "badgeSub": "OFF",
       "title": "$185 Off With Osprey Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -264,9 +230,57 @@
       "badgeSub": "OFF",
       "title": "Up to 50% Off with Osprey Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "osprey-8898237",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Save Instantly on Your 1st Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "osprey-8898236",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Save on Lightweight, Durable Osprey Packs",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "osprey-8898238",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off - Discount Applied to Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "osprey-8420618",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Nearly Everything",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 15,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -359,18 +373,6 @@
       "badge": "50%",
       "badgeSub": "OFF",
       "title": "Up to 50% Off with Osprey Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "osprey-8823153",
-      "type": "deal",
-      "badge": "$185",
-      "badgeSub": "OFF",
-      "title": "$185 Off With Osprey Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Osprey.",
       "expires": "2026-12-27",
       "verified": false,

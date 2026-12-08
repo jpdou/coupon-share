@@ -13,93 +13,23 @@
   "returns": "",
   "logo": {
     "text": "O",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/ovago.webp",
+    "alt": "Ovago logo"
   },
   "offers": [
     {
-      "id": "ovago-8901549",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off - Grab Select Items at Ovago Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ovago.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "ovago-8885050",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "25 Usd Off Per Traveler On Your Next Trip at Ovago",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ovago.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ovago-8429940",
-      "type": "deal",
-      "badge": "$50",
-      "badgeSub": "OFF",
-      "title": "Limited Time! Up To $50 Off Fall Flights",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ovago.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ovago-7350234",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off Select Items at Ovago",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ovago.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ovago-8828135",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "$15 Off Storewide at Ovago",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ovago.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ovago-7350235",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off Summer Flight Deals at Ovago",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ovago.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ovago-7350232",
+      "id": "ovago-8650027",
       "type": "deal",
       "badge": "$40",
       "badgeSub": "OFF",
-      "title": "$40 Off Select Items at Ovago",
+      "title": "$40 Off Select Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ovago.",
-      "expires": "2026-12-22",
+      "expires": "2026-12-10",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "ovago-8650028",
@@ -114,13 +44,85 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "ovago-8650027",
+      "id": "ovago-8885050",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "$25 Off Per Traveler Makes Your Next Ovago Trip More Affordable",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ovago.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ovago-7350234",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off Select Items at Ovago",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ovago.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ovago-8429940",
+      "type": "deal",
+      "badge": "$50",
+      "badgeSub": "OFF",
+      "title": "Limited Time! Up To $50 Off Fall Flights",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ovago.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ovago-8901549",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off - Grab Select Items at Ovago Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ovago.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ovago-8828135",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "$15 Off Storewide at Ovago",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ovago.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ovago-7350235",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off Summer Flight Deals at Ovago",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ovago.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ovago-7350232",
       "type": "deal",
       "badge": "$40",
       "badgeSub": "OFF",
-      "title": "$40 Off Select Items",
+      "title": "$40 Off Select Items at Ovago",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ovago.",
-      "expires": "2026-12-10",
+      "expires": "2026-12-22",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -134,19 +136,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ovago.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ovago-8519451",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "$15 Off Storewide — Save Instantly on Every Ovago Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ovago.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

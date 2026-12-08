@@ -13,7 +13,9 @@
   "returns": "45-day returns",
   "logo": {
     "text": "L",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/lenovo.jpg",
+    "alt": "Lenovo logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 19,
+      "uses": 34,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 26,
+      "uses": 39,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Your Purchase with Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 21,
+      "uses": 33,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2028-12-14",
       "verified": false,
-      "uses": 7,
+      "uses": 6,
       "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -70,11 +72,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Black Friday Deal! Extra 10% Off Sitewide",
+      "title": "Extra 10% Off – Shop Sitewide This Black Friday",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,175 +88,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 9,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "lenovo-8698669",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Up To 10% Off Any Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8726831",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off - Lower Your Order Total Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8821419",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Enjoy Up to 50% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8897551",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Lenovo Accessories at Lenovo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8883727",
-      "type": "deal",
-      "badge": "48%",
-      "badgeSub": "OFF",
-      "title": "Take 48% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8821418",
-      "type": "deal",
-      "badge": "53%",
-      "badgeSub": "OFF",
-      "title": "Enjoy Up to 53% Off on ThinkPad & ThinkStation P Series Workstation PCs",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8883726",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off at Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8821417",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Take 5% off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8821415",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "Score 35% Off Your Purchase at Lenovo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8883722",
+      "id": "lenovo-8897543",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Lenovo Discount Code: 20% Off",
+      "title": "20% Off Any Purchase: Lenovo Discount",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8698667",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2026-12-25",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8843084",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Up To 40% Off Select IdeaPad Slim Laptops",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8883732",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Black Friday Deal! Extra 25% Off Outlet Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8883731",
-      "type": "deal",
-      "badge": "$100",
-      "badgeSub": "OFF",
-      "title": "Early Black Friday! Up To $100 Off With Minimum Spend",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -264,43 +110,7 @@
       "badgeSub": "OFF",
       "title": "Extra 5% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8897550",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Ideapad 5 2 In 1 14 Amd Cosmic Blue at Lenovo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8821421",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Philips Hue Dimmer Switch White at Lenovo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8897549",
-      "type": "deal",
-      "badge": "33%",
-      "badgeSub": "OFF",
-      "title": "33% Off Yoga Slim 7x 14 Snapdragon at Lenovo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -312,57 +122,9 @@
       "badgeSub": "OFF",
       "title": "5% Off Storewide, Excludes: Doorbusters, Clearance Products, Servers and Server Accessories, Bos ...",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 19,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8843081",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Fitbit Inspire 3 Health Fitness Tracker at Lenovo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8897548",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off Logitech Mx Keys Mini Wireless Keyboard Select Colors at Lenovo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8843080",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Creative Labs Pebble Usb Desktop Speakers Black at Lenovo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8883729",
-      "type": "deal",
-      "badge": "55%",
-      "badgeSub": "OFF",
-      "title": "55% Off Ideapad 5i 2-in-1 Intel Core Ultra 5/16gb/1tb at Lenovo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -372,21 +134,9 @@
       "badgeSub": "OFF",
       "title": "$10 Off Storewide at Lenovo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 17,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8883728",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "35% Off ThinkPad X1 Carbon Gen 13 at Lenovo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -394,129 +144,21 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Extra 10% Off Your Order",
+      "title": "10% Off – Extra Discount Applied at Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "lenovo-8883725",
+      "id": "lenovo-8821415",
       "type": "deal",
-      "badge": "20%",
+      "badge": "35%",
       "badgeSub": "OFF",
-      "title": "Receive Up to 20% Off Your Purchase",
+      "title": "Score 35% Off Your Purchase at Lenovo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8883724",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8775263",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "40%-55% Off Select Accessories at Lenovo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8897546",
-      "type": "deal",
-      "badge": "$200",
-      "badgeSub": "OFF",
-      "title": "Take $200 Off Your Purchase with Lenovo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8775262",
-      "type": "deal",
-      "badge": "$400",
-      "badgeSub": "OFF",
-      "title": "Lenovo Promo Code: R$400 Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 31,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8883723",
-      "type": "deal",
-      "badge": "$210",
-      "badgeSub": "OFF",
-      "title": "Save Up to $210 on Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8897545",
-      "type": "deal",
-      "badge": "$670",
-      "badgeSub": "OFF",
-      "title": "$670 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8897544",
-      "type": "deal",
-      "badge": "3%",
-      "badgeSub": "OFF",
-      "title": "Get 3% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8821414",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off With Lenovo Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8897543",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Any Purchase: Lenovo Discount",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -528,9 +170,333 @@
       "badgeSub": "OFF",
       "title": "Get 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 14,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8726831",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off - Lower Your Order Total Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8698669",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Up To 10% Off Any Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8821419",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Enjoy Up to 50% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 13,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8843084",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "Up To 40% Off Select IdeaPad Slim Laptops",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8883732",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Extra 25% Off – Shop Black Friday Outlet Deals Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8883731",
+      "type": "deal",
+      "badge": "$100",
+      "badgeSub": "OFF",
+      "title": "Up to $100 Off – Save on Early Black Friday Shopping With Minimum Spend",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8897551",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Shop Lenovo Accessories Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8897550",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Portable Power: Ideapad 5 2 In 1 14 Amd Cosmic Blue From Lenovo",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8821421",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Philips Hue Dimmer Switch White at Lenovo",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8897549",
+      "type": "deal",
+      "badge": "33%",
+      "badgeSub": "OFF",
+      "title": "33% Off – Yoga Slim 7x 14 Snapdragon for All-Day Battery and Speed",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8843081",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Fitbit Inspire 3 Health Fitness Tracker at Lenovo",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8897548",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off – Boost Typing Speed and Comfort with Logitech Mx Keys Mini Wireless Keyboard at Lenovo",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8843080",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Creative Labs Pebble Usb Desktop Speakers Black at Lenovo",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8883729",
+      "type": "deal",
+      "badge": "55%",
+      "badgeSub": "OFF",
+      "title": "55% Off – Enjoy 2-in-1 Versatility With Ideapad 5i, Intel Core Ultra 5, 16GB/1TB",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8883728",
+      "type": "deal",
+      "badge": "35%",
+      "badgeSub": "OFF",
+      "title": "35% Off – Upgrade to the ThinkPad X1 Carbon Gen 13 at Lenovo",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8883727",
+      "type": "deal",
+      "badge": "48%",
+      "badgeSub": "OFF",
+      "title": "Get 48% Off – Shop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 12,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8821418",
+      "type": "deal",
+      "badge": "53%",
+      "badgeSub": "OFF",
+      "title": "Enjoy Up to 53% Off on ThinkPad & ThinkStation P Series Workstation PCs",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8883726",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Save on Your Purchase at Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8821417",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Take 5% off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8883725",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Up to 20% Off – Shop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8883724",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off – Shop and Save on Any Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8897546",
+      "type": "deal",
+      "badge": "$200",
+      "badgeSub": "OFF",
+      "title": "$200 Off on Lenovo Purchases with Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8883723",
+      "type": "deal",
+      "badge": "$210",
+      "badgeSub": "OFF",
+      "title": "Up to $210 Off Any Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8883722",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop Lenovo Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8897545",
+      "type": "deal",
+      "badge": "$670",
+      "badgeSub": "OFF",
+      "title": "$670 Off – Offer On Eligible Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8897544",
+      "type": "deal",
+      "badge": "3%",
+      "badgeSub": "OFF",
+      "title": "3% Off - Lower Your Order Total Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8821414",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off With Lenovo Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -538,9 +504,9 @@
       "type": "deal",
       "badge": "$700",
       "badgeSub": "OFF",
-      "title": "Get $700 Off the Yoga 7 2-in-1 at Lenovo",
+      "title": "$700 Off – Get Powerful, Portable Productivity from Lenovo Yoga 7 2-in-1",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -550,9 +516,9 @@
       "type": "deal",
       "badge": "3%",
       "badgeSub": "OFF",
-      "title": "Lenovo Coupon: 3% Off Your Order",
+      "title": "3% Off – Shop Lenovo Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -562,9 +528,9 @@
       "type": "deal",
       "badge": "$5",
       "badgeSub": "OFF",
-      "title": "Lenovo Coupon Code: Take $5.83 Off Your Purchase",
+      "title": "$5.83 Off Lenovo Purchases",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -576,21 +542,9 @@
       "badgeSub": "OFF",
       "title": "Lenovo Discount Code: Save Up to 10% on Creative Labs Pebble Pro V3 Minimalistic 2.0 USB C Speak ...",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8775261",
-      "type": "deal",
-      "badge": "36%",
-      "badgeSub": "OFF",
-      "title": "Lenovo Discount: Save 36% Off Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 10,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -598,9 +552,9 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Get 10% Off Your Order",
+      "title": "10% Off – Save Instantly on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -610,9 +564,9 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Take 25% Off Your Order",
+      "title": "25% Off – Discount on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -624,9 +578,9 @@
       "badgeSub": "OFF",
       "title": "Enjoy 5% Off Your Order at Lenovo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -636,9 +590,9 @@
       "badgeSub": "OFFER",
       "title": "Save â¬70 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -646,23 +600,11 @@
       "type": "deal",
       "badge": "$10",
       "badgeSub": "OFF",
-      "title": "Enjoy $10 Off with Promo Code",
+      "title": "$10 Off – Claim Your Savings Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8775260",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -672,9 +614,57 @@
       "badgeSub": "OFF",
       "title": "Get $20 off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8775263",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40%-55% Off Select Accessories at Lenovo",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8775262",
+      "type": "deal",
+      "badge": "$400",
+      "badgeSub": "OFF",
+      "title": "Lenovo Promo Code: R$400 Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 10,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8775261",
+      "type": "deal",
+      "badge": "36%",
+      "badgeSub": "OFF",
+      "title": "Lenovo Discount: Save 36% Off Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lenovo-8775260",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -698,7 +688,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -710,7 +700,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -722,7 +712,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -734,7 +724,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 34,
+      "uses": 19,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -758,7 +748,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 6,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -770,31 +760,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8805950",
-      "type": "deal",
-      "badge": "39%",
-      "badgeSub": "OFF",
-      "title": "Explore Lenovo Yoga Laptop Deals for Cyber Monday - 39% Off With Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-8805951",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Discover 10% Off ThinkPad X1 Carbon Laptops on Cyber Monday",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -854,7 +820,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 9,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -890,7 +856,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -902,7 +868,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-25",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -918,6 +884,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "lenovo-8698667",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
+      "expires": "2026-12-25",
+      "verified": false,
+      "uses": 13,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "lenovo-8698677",
       "type": "deal",
       "badge": "5%",
@@ -926,7 +904,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-25",
       "verified": false,
-      "uses": 7,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -938,7 +916,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-25",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -1034,7 +1012,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -1058,7 +1036,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -1082,7 +1060,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 15,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -1094,7 +1072,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -1106,7 +1084,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -1178,7 +1156,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo.",
       "expires": "2027-04-01",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

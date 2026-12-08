@@ -1,7 +1,7 @@
 {
   "slug": "ticketcity",
   "name": "TicketCity",
-  "category": "Entertainment",
+  "category": "Tickets",
   "tagline": "TicketCity is your ultimate destination for securing tickets to the hottest events.",
   "rating": 4.5,
   "reviews": 439,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "T",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/ticketcity.webp",
+    "alt": "TicketCity logo"
   },
   "offers": [
     {

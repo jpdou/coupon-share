@@ -9,11 +9,13 @@
   "website": "ohnuts.com",
   "websiteUrl": "https://www.ohnuts.com",
   "founded": 0,
-  "shipping": "Free Shipping on Your Order with Nuts.com Code",
+  "shipping": "Free shipping on orders over $59",
   "returns": "",
   "logo": {
     "text": "ON",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/oh-nuts.jpg",
+    "alt": "Oh Nuts logo"
   },
   "offers": [
     {
@@ -25,9 +27,45 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Oh Nuts.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "oh-nuts-8257875",
+      "type": "deal",
+      "badge": "8%",
+      "badgeSub": "OFF",
+      "title": "8% Off Storewide: Shop Oh Nuts Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Oh Nuts.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "oh-nuts-8614679",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Score Up to 15% Off Your Order at Nuts.com",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Oh Nuts.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "oh-nuts-8636735",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Enjoy Free Shipping with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Oh Nuts.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "oh-nuts-7353820",
@@ -38,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Oh Nuts.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -47,18 +85,6 @@
       "badge": "3%",
       "badgeSub": "OFF",
       "title": "3% Off Storewide: Stretch Your Snack Budget at Oh Nuts",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Oh Nuts.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "oh-nuts-8257875",
-      "type": "deal",
-      "badge": "8%",
-      "badgeSub": "OFF",
-      "title": "8% Off Storewide: Shop Oh Nuts Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Oh Nuts.",
       "expires": "2026-12-22",
       "verified": false,
@@ -78,18 +104,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "oh-nuts-8614679",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Score Up to 15% Off Your Order at Nuts.com",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Oh Nuts.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "oh-nuts-8614678",
       "type": "deal",
       "badge": "10%",
@@ -99,18 +113,6 @@
       "expires": "2026-12-19",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "oh-nuts-8636735",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Enjoy Free Shipping with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Oh Nuts.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -182,7 +184,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Oh Nuts.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -253,54 +255,6 @@
       "title": "Get $5 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Oh Nuts.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "oh-nuts-8518119",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping on Your Order with Nuts.com Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Oh Nuts.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "oh-nuts-8518118",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Get Free Shipping On Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Oh Nuts.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "oh-nuts-8518117",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Get Free Shipping On Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Oh Nuts.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "oh-nuts-8518116",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Score 20% Off Your Order at Nuts.com",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Oh Nuts.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

@@ -9,7 +9,7 @@
   "website": "hermanmiller.com",
   "websiteUrl": "https://www.hermanmiller.com",
   "founded": 0,
-  "shipping": "",
+  "shipping": "Free Shipping On Your Order",
   "returns": "30-day returns",
   "logo": {
     "text": "HM",
@@ -19,17 +19,41 @@
   },
   "offers": [
     {
-      "id": "herman-miller-7992433",
+      "id": "herman-miller-8897051",
       "type": "deal",
-      "badge": "15%",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Take 15% Off Your Order",
+      "title": "30% Off - Shop Herman Miller Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "herman-miller-8923611",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping On Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "herman-miller-8923610",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping On Orders Of $2,500+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "herman-miller-8897060",
@@ -38,45 +62,9 @@
       "badgeSub": "OFF",
       "title": "7% Off - Improve Your Gaming Comfort with Embody Gaming at Herman Miller",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "herman-miller-8897058",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off – Shop Herman Miller Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-06",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "herman-miller-8897056",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Shop Select Herman Miller Items Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-06",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "herman-miller-8414848",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off With Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-06",
-      "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,9 +74,45 @@
       "badgeSub": "OFF",
       "title": "50% Off - Upgrade Your Workspace for Less (Minimum Order $50) (verific) at Herman Miller",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "herman-miller-8897058",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Shop Herman Miller Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "herman-miller-7992433",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Take 15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "herman-miller-8897056",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Shop Select Herman Miller Items Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "25% Off Select Items at Herman Miller",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -110,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "5% Off - Reduce Back Strain With Embody Gaming Chair by Herman Miller",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -122,21 +146,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Select Items (intenta Con Otro Codigo Par Que Veas La Diferencia) at Herman Miller",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "herman-miller-8897051",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off - Shop Herman Miller Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-06",
-      "verified": false,
-      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -146,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "25% Off Eames Lounge Chair And Ottoman at Herman Miller",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -158,7 +170,7 @@
       "badgeSub": "OFFER",
       "title": "Shop Select Herman Miller Furniture With Free Delivery",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -170,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "$500 Off $2,000+ at Herman Miller",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -182,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "Save an Extra 5% Off at Herman Miller",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -194,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "Up to 20% Off with Herman Miller Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -206,9 +218,21 @@
       "badgeSub": "OFF",
       "title": "25% Off Plus an Extra 5% at Herman Miller",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "herman-miller-8414848",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off With Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -218,9 +242,21 @@
       "badgeSub": "OFF",
       "title": "Herman Miller Coupon: Up to 5% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "herman-miller-8897053",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off - Shop Select Herman Miller Pieces Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -241,18 +277,6 @@
       "badge": "25%",
       "badgeSub": "OFF",
       "title": "25% Off - Upgrade Your Workspace Comfort with Select Herman Miller Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "herman-miller-8897053",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off - Shop Select Herman Miller Pieces Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
       "expires": "2027-01-02",
       "verified": false,
@@ -328,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -352,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -376,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 11,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -459,90 +483,6 @@
       "title": "25% Off Herman Miller Clearance Items — Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "herman-miller-8519832",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Versatile Surface Furniture — Shop Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "herman-miller-8519831",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Sitewide For Instant Savings",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "herman-miller-8519830",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "£150 Off Your Purchase — Claim It Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "herman-miller-8519829",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Claim 20% Off Your Order Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "herman-miller-8519828",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Across the Entire Site",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "herman-miller-8519827",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "20% Off Gaming Gear + Extra 5% and Free Shipping - Save Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "herman-miller-8519826",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "25% Off Sitewide + Free Shipping Included",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Herman Miller.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

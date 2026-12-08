@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "PM",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/purple-mattresses.webp",
+    "alt": "Purple Mattresses logo"
   },
   "offers": [
     {
@@ -21,11 +23,11 @@
       "type": "deal",
       "badge": "$200",
       "badgeSub": "OFF",
-      "title": "$200 Off Sitewide",
+      "title": "$200 Off Sitewide on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -34,23 +36,59 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "$200 Off Sitewide + Free Shipping",
+      "title": "$200 Off Sitewide – Free Shipping Included",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "purple-mattresses-8776412",
+      "id": "purple-mattresses-8884131",
       "type": "deal",
-      "badge": "$75",
-      "badgeSub": "OFF",
-      "title": "$75 Off – Instant Savings on Every Order",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "$200 Off Sitewide – Free Shipping Included",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "purple-mattresses-8884130",
+      "type": "deal",
+      "badge": "$200",
+      "badgeSub": "OFF",
+      "title": "$200 Off All Sitewide Purchases",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "purple-mattresses-8884129",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "$200 Off – Shop Sitewide With Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "purple-mattresses-8884128",
+      "type": "deal",
+      "badge": "$150",
+      "badgeSub": "OFF",
+      "title": "$150 Off – Sitewide Savings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -58,21 +96,21 @@
       "type": "deal",
       "badge": "$150",
       "badgeSub": "OFF",
-      "title": "$150 Off Your Order",
+      "title": "$150 Off Your Order Means More Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "purple-mattresses-8776403",
+      "id": "purple-mattresses-8421930",
       "type": "deal",
-      "badge": "$125",
-      "badgeSub": "OFF",
-      "title": "$125 Off – Discount Applied to Eligible Orders",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping With Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "10% Off – Save on Everything You Need",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,21 +134,9 @@
       "badgeSub": "SHIPPING",
       "title": "$200 Off – Enjoy a $200 Gift Credit with Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "purple-mattresses-8884131",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "$200 Off Sitewide + Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +146,9 @@
       "badgeSub": "OFF",
       "title": "$200 Off – Save $200 on Your Order and Keep More",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,7 +158,7 @@
       "badgeSub": "CARD",
       "title": "$200 Gift Card – Redeemable Nationwide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +170,7 @@
       "badgeSub": "GIFT",
       "title": "$200 Free Gift Card Offer",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "$200 Off – Redeem $200 Gift Credit on Your Order Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,33 +194,9 @@
       "badgeSub": "CARD",
       "title": "$200 Gift Card – Free with Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "purple-mattresses-8884130",
-      "type": "deal",
-      "badge": "$200",
-      "badgeSub": "OFF",
-      "title": "$200 Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "purple-mattresses-8884129",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "$200 Off Sitewide + Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,9 +206,9 @@
       "badgeSub": "OFF",
       "title": "$150 Off – Sitewide Discount On All Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,21 +218,21 @@
       "badgeSub": "OFF",
       "title": "$150 Off – Order Mattress and Base Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "purple-mattresses-8884128",
+      "id": "purple-mattresses-8776412",
       "type": "deal",
-      "badge": "$150",
+      "badge": "$75",
       "badgeSub": "OFF",
-      "title": "$150 Off Sitewide",
+      "title": "$75 Off – Instant Savings on Every Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -240,7 +242,7 @@
       "badgeSub": "OFF",
       "title": "$150 Off – Discount on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -252,7 +254,7 @@
       "badgeSub": "OFF",
       "title": "$100 Off – Sitewide Discount",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -264,7 +266,7 @@
       "badgeSub": "SHIPPING",
       "title": "$150 Off – Enjoy Gift Credit And Free Shipping On Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -276,7 +278,7 @@
       "badgeSub": "SHIPPING",
       "title": "26% Off – Order Now with Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -288,9 +290,21 @@
       "badgeSub": "SHIPPING",
       "title": "10% Off – Shop Now And Get Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "purple-mattresses-8776403",
+      "type": "deal",
+      "badge": "$125",
+      "badgeSub": "OFF",
+      "title": "$125 Off – Discount Applied to Eligible Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -300,7 +314,7 @@
       "badgeSub": "OFF",
       "title": "$110 Off Gift Credit – Extra Spending Power",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -312,7 +326,7 @@
       "badgeSub": "SHIPPING",
       "title": "$100 Off – Enjoy Free Shipping and Instant Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -324,7 +338,7 @@
       "badgeSub": "SHIPPING",
       "title": "$100 Off – Grab Free Shipping Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -336,21 +350,9 @@
       "badgeSub": "GIFT",
       "title": "$100 Off – Claim Yours Today With Free Gift",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "purple-mattresses-8421930",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping With Coupon Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -358,11 +360,11 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Free Shipping With Coupon Code",
+      "title": "Free Shipping Available With a Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Mattresses.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

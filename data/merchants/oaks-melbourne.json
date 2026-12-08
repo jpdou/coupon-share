@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "OH",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/oaks-melbourne.webp",
+    "alt": "Oaks Hotels & Resorts logo"
   },
   "offers": [
-    {
-      "id": "oaks-melbourne-8378700",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off Hotels at Oaks Hotels",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Oaks Hotels & Resorts.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "oaks-melbourne-8378699",
       "type": "deal",
@@ -36,10 +25,11 @@
       "badgeSub": "OFF",
       "title": "20% Off Two Nights or More at Oaks Hotels",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Oaks Hotels & Resorts.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "oaks-melbourne-8378695",
@@ -48,9 +38,33 @@
       "badgeSub": "OFF",
       "title": "20% Off Two Nights or More at Oaks Hotels",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Oaks Hotels & Resorts.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "oaks-melbourne-8846164",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Oaks Hotels Stays of Two Nights or More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Oaks Hotels & Resorts.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "oaks-melbourne-8378700",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off Hotels at Oaks Hotels",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Oaks Hotels & Resorts.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Two Nights Or More at Oaks Hotels",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Oaks Hotels & Resorts.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,7 +86,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide (the Link Goes to the Coupon With the Information) at Oaks Hotels",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Oaks Hotels & Resorts.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Only Valid on Oaks Sunshine Coast Oasis Resort at Oaks Hotels",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Oaks Hotels & Resorts.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -94,23 +108,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Only Valid on Oaks Sunshine Coast Oasis Resort at Oaks Hotels",
+      "title": "15% Off – Book a Stay at Oaks Sunshine Coast Oasis Resort at Oaks Hotels",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Oaks Hotels & Resorts.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "oaks-melbourne-8846164",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Two Nights or More at Oaks Hotels",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Oaks Hotels & Resorts.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -118,7 +120,7 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Storewide (the Link Goes to the Coupon With the Information) at Oaks Hotels",
+      "title": "10% Off Storewide – Save on Your Oaks Hotels Stay",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Oaks Hotels & Resorts.",
       "expires": "2026-12-28",
       "verified": false,
@@ -130,11 +132,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Two Nights or More at Oaks Hotels",
+      "title": "20% Off – Book Two or More Nights at Oaks Hotels",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Oaks Hotels & Resorts.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -142,11 +144,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Two Nights or More at Oaks Hotels",
+      "title": "20% Off – Oaks Hotels Stays of Two Nights or More",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Oaks Hotels & Resorts.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -154,11 +156,11 @@
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "5% Off Hotels at Oaks Hotels",
+      "title": "5% Off – Book Your Oaks Hotels Stay Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Oaks Hotels & Resorts.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

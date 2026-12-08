@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "OG",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/olive-garden.webp",
+    "alt": "Olive Garden logo"
   },
   "offers": [
     {
@@ -25,21 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 624,
+      "uses": 447,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "olive-garden-8519808",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Claim 50% Off Your Next Order Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 392,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "olive-garden-8828530",
@@ -50,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 194,
+      "uses": 159,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +52,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 126,
+      "uses": 83,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "olive-garden-8885252",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Save on Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 77,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +74,21 @@
       "badgeSub": "OFF",
       "title": "20% Off $50+ Online Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 64,
+      "uses": 39,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "olive-garden-8885253",
+      "type": "deal",
+      "badge": "35%",
+      "badgeSub": "OFF",
+      "title": "35% Off Your Purchase Total",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 33,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 52,
+      "uses": 29,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,21 +110,21 @@
       "badgeSub": "OFF",
       "title": "35% Off Menu-Priced Items When Ordered Online",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 48,
+      "uses": 21,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "olive-garden-8755366",
+      "id": "olive-garden-8431127",
       "type": "deal",
-      "badge": "40%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "40% Off – Save on Everything You Love",
+      "title": "10% Off Online Orders To Go Or Catering",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 35,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -122,103 +136,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 22,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "olive-garden-8885252",
+      "id": "olive-garden-8755366",
       "type": "deal",
-      "badge": "20%",
+      "badge": "40%",
       "badgeSub": "OFF",
-      "title": "20% Off Your Purchase",
+      "title": "40% Off – Save on Everything You Love",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-02",
       "verified": false,
-      "uses": 19,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8885253",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "35% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 18,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8727805",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Claim Your Savings Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 12,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8616159",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "$5 Off $40+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 12,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8431127",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Online Orders To Go Or Catering",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 10,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8637833",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "Save $15 on $50+ Orders Sitewide Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8650912",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Sitewide - Shop Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8637834",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get 10% Off Your ToGo or Catering Order Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 4,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -230,55 +160,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8902755",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Order for Instant Savings",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8727806",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Save More on Every Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8637836",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Online Catering & Togo for Hassle-Free Events",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8716984",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off – Shop Now and Save",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 2,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,19 +172,55 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "olive-garden-8650910",
+      "id": "olive-garden-8902755",
       "type": "deal",
-      "badge": "30%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "30% Off $10+ Orders — Shop Now",
+      "title": "20% Off Your Order for Instant Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2026-12-22",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "olive-garden-8431126",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Free Delivery",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "olive-garden-8776660",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 Off – Shop Now on $15+ Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "olive-garden-8616159",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 Off $40+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,43 +232,67 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
       "expires": "2026-12-15",
       "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "olive-garden-8650912",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Sitewide - Shop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
+      "expires": "2026-12-22",
+      "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "olive-garden-8776660",
+      "id": "olive-garden-8637836",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Online Catering & Togo for Hassle-Free Events",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "olive-garden-8637834",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Get 10% Off Your ToGo or Catering Order Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "olive-garden-8637833",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "Save $15 on $50+ Orders Sitewide Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "olive-garden-8616158",
       "type": "deal",
       "badge": "$5",
       "badgeSub": "OFF",
-      "title": "$5 Off – Shop Now on $15+ Orders",
+      "title": "$5 Off 2 Dinner Entrees When You Order Online",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2027-01-03",
+      "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8902754",
-      "type": "deal",
-      "badge": "$0",
-      "badgeSub": "OFF",
-      "title": "$0.01 Off – Save an Extra Penny on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8755367",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off - Lower Your Order Total Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -361,6 +303,30 @@
       "title": "$10 Off – Shop Now and Save",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
       "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "olive-garden-8727805",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Claim Your Savings Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "olive-garden-8716984",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – Shop Now and Save",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
+      "expires": "2026-12-26",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -378,63 +344,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "olive-garden-8616158",
+      "id": "olive-garden-8650910",
       "type": "deal",
-      "badge": "$5",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "$5 Off 2 Dinner Entrees When You Order Online",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8431126",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Delivery",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 12,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8739236",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off – Enjoy a New Iconic Food Daily in the Goldbelly App",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8727804",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "$20 Off – Shop Now on Your First Purchase of $100+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8650909",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Sitewide for Instant Savings on Every Order",
+      "title": "30% Off $10+ Orders — Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +364,79 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "olive-garden-8902754",
+      "type": "deal",
+      "badge": "$0",
+      "badgeSub": "OFF",
+      "title": "$0.01 Off – Save an Extra Penny on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "olive-garden-8755367",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off - Lower Your Order Total Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "olive-garden-8739236",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off – Enjoy a New Iconic Food Daily in the Goldbelly App",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "olive-garden-8727806",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Save More on Every Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 18,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "olive-garden-8727804",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "$20 Off – Shop Now on Your First Purchase of $100+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "olive-garden-8650909",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Sitewide for Instant Savings on Every Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 9,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,31 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8519809",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "$5 Off Any Specialty Pizza — Order Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "olive-garden-8519807",
-      "type": "deal",
-      "badge": "51%",
-      "badgeSub": "OFF",
-      "title": "Save 51% on Regular Menu Pizzas — More Pizza, Less Cost",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Olive Garden.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

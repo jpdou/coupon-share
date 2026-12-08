@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "S",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/sundry.webp",
+    "alt": "Sundry logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "$25 Off Storewide at Sundry Clothing — Refresh Your Wardrobe for Less",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sundry.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Sundry Clothing — Refresh Your Wardrobe",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sundry.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Sundry Clothing",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sundry.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Entire Order — Shop Sundry Clothing Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sundry.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,9 +74,33 @@
       "badgeSub": "OFF",
       "title": "30% Off Storewide — Refresh Your Wardrobe with Sundry Clothing",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sundry.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sundry-8846547",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "$25 Off Storewide at Sundry Clothing for More Style for Less",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sundry.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sundry-8846543",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Refresh Your Wardrobe Storewide at Sundry Clothing",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sundry.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -82,7 +108,19 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off All Your Order at Sundry Clothing",
+      "title": "15% Off – Shop Sundry Clothing Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sundry.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sundry-8846545",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Shop Sundry Clothing Storewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sundry.",
       "expires": "2026-12-28",
       "verified": false,
@@ -94,47 +132,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Storewide at Sundry Clothing",
+      "title": "15% Off – Shop Sundry Clothing Storewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sundry.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sundry-8846545",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Sundry Clothing",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sundry.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sundry-8846547",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "$25 Off Storewide at Sundry Clothing",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sundry.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sundry-8846543",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Storewide at Sundry Clothing",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sundry.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

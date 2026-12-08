@@ -13,7 +13,9 @@
   "returns": "60-day returns",
   "logo": {
     "text": "RC",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/rush-charge.webp",
+    "alt": "Rush Charge logo"
   },
   "offers": [
     {
@@ -23,23 +25,11 @@
       "badgeSub": "OFF",
       "title": "60% Off Select Items at Rush Charge",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rush Charge.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "rush-charge-8379176",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping Storewide at Rush Charge",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rush Charge.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "rush-charge-7350762",
@@ -48,9 +38,21 @@
       "badgeSub": "OFF",
       "title": "50% Off Select Items at Rush Charge",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rush Charge.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rush-charge-8379176",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping Storewide at Rush Charge",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rush Charge.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,21 +62,9 @@
       "badgeSub": "OFF",
       "title": "10% Off (Storewide) at Rush Charge",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rush Charge.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rush-charge-8901861",
-      "type": "deal",
-      "badge": "60%",
-      "badgeSub": "OFF",
-      "title": "60% Off – Select Items Available with Rush Charge",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rush Charge.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -90,27 +80,27 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "rush-charge-8901861",
+      "type": "deal",
+      "badge": "60%",
+      "badgeSub": "OFF",
+      "title": "60% Off – Select Items Available with Rush Charge",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rush Charge.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "rush-charge-8846432",
       "type": "deal",
       "badge": "50%",
       "badgeSub": "OFF",
-      "title": "50% Off (Storewide) at Rush Charge",
+      "title": "50% Off – Shop Rush Charge Storewide Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rush Charge.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rush-charge-8650220",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Select Items at Rush Charge",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rush Charge.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -119,6 +109,18 @@
       "badge": "50%",
       "badgeSub": "OFF",
       "title": "50% Off Select Items at Rush Charge",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rush Charge.",
+      "expires": "2026-12-10",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rush-charge-8650220",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Select Items at Rush Charge",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rush Charge.",
       "expires": "2026-12-10",
       "verified": false,

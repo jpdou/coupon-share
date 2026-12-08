@@ -1,7 +1,7 @@
 {
   "slug": "starbucks",
   "name": "Starbucks Store",
-  "category": "Food & Drink",
+  "category": "Coffee Tea",
   "tagline": "Starbucks rolls out the red carpet for new members with a free handcrafted drink worth up to $8 when you join Starbucks® Rewards.",
   "rating": 4.4,
   "reviews": 485,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "SS",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/starbucks.jpg",
+    "alt": "Starbucks Store logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "50% Off – Half-Price Starbucks Delivery on Uber Eats for Instant Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Starbucks Store.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 15,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "50% Off – Half-Price Starbucks Delivery on Uber Eats for Instant Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Starbucks Store.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

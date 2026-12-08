@@ -13,19 +13,21 @@
   "returns": "",
   "logo": {
     "text": "TC",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/theshoecompany-ca.webp",
+    "alt": "TheShoeCompany CA logo"
   },
   "offers": [
     {
-      "id": "theshoecompany-ca-8700281",
+      "id": "theshoecompany-ca-8902705",
       "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Instant Savings on Every Order",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "35% Off – Save On Every Order With Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for TheShoeCompany CA.",
-      "expires": "2026-12-24",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 8,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,31 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for TheShoeCompany CA.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "theshoecompany-ca-8902705",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "35% Off – Save On Every Order With Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for TheShoeCompany CA.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "theshoecompany-ca-8755249",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Shop Sitewide Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for TheShoeCompany CA.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 2,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,19 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for TheShoeCompany CA.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "theshoecompany-ca-8755252",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Claim Free Rewards — Sign Up Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for TheShoeCompany CA.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +62,81 @@
       "badgeSub": "SHIPPING",
       "title": "Extra 22% Off + Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for TheShoeCompany CA.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "theshoecompany-ca-8430492",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Flash Sale! 25% Off Select Regular Styles",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for TheShoeCompany CA.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "theshoecompany-ca-8755250",
+      "type": "deal",
+      "badge": "60%",
+      "badgeSub": "OFF",
+      "title": "Up to 60% Off + 25% Off – Black Friday Sale",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for TheShoeCompany CA.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "theshoecompany-ca-8700281",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Instant Savings on Every Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for TheShoeCompany CA.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "theshoecompany-ca-8755249",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Shop Sitewide Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for TheShoeCompany CA.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "theshoecompany-ca-8755251",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Grab Flash Sale Deals on Select Regular Styles",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for TheShoeCompany CA.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "theshoecompany-ca-8615883",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for TheShoeCompany CA.",
+      "expires": "2026-12-17",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -114,51 +152,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "theshoecompany-ca-8430492",
+      "id": "theshoecompany-ca-8755252",
       "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Flash Sale! 25% Off Select Regular Styles",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for TheShoeCompany CA.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "theshoecompany-ca-8755250",
-      "type": "deal",
-      "badge": "60%",
-      "badgeSub": "OFF",
-      "title": "Up to 60% Off + 25% Off – Black Friday Sale",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for TheShoeCompany CA.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "theshoecompany-ca-8755251",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off – Grab Flash Sale Deals on Select Regular Styles",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Claim Free Rewards — Sign Up Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for TheShoeCompany CA.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "theshoecompany-ca-8615883",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "40% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for TheShoeCompany CA.",
-      "expires": "2026-12-17",
-      "verified": false,
-      "uses": 24,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

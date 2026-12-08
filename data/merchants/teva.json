@@ -13,9 +13,36 @@
   "returns": "",
   "logo": {
     "text": "T",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/teva.webp",
+    "alt": "Teva logo"
   },
   "offers": [
+    {
+      "id": "teva-8844539",
+      "type": "deal",
+      "badge": "35%",
+      "badgeSub": "OFF",
+      "title": "35% Off at Teva.com",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 20,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "teva-8425915",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Get 20% Off with Teva Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 11,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
     {
       "id": "teva-8425918",
       "type": "deal",
@@ -23,22 +50,45 @@
       "badgeSub": "OFF",
       "title": "Save 35% at Teva.com",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "teva-8844539",
+      "id": "teva-8844543",
       "type": "deal",
-      "badge": "35%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Save 35% at Teva.com",
+      "title": "Extra 15% Off Teva Sale Items for More Savings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "teva-8425912",
+      "type": "deal",
+      "badge": "65%",
+      "badgeSub": "OFF",
+      "title": "Save Up to 65% Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "teva-8844548",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Save on Every Sitewide Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,91 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "teva-8425915",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off with Teva Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "teva-8518619",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off with Teva Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "teva-8425924",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Your Order with Teva Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "teva-8844543",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Extra 15% Off Sale Items at Teva with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "teva-8425916",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 10% Discount Using Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "teva-8844547",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take 10% Off with Teva Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "teva-8844541",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Save 15% on Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,7 +110,7 @@
       "badgeSub": "OFF",
       "title": "Get 15% Off Sitewide with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "Take 10% Off with Teva Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,9 +134,9 @@
       "badgeSub": "SHIPPING",
       "title": "Free Shipping on Orders $75+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,21 +146,21 @@
       "badgeSub": "OFF",
       "title": "Get 10% Off Select Products",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "teva-8775872",
+      "id": "teva-8425924",
       "type": "deal",
-      "badge": "15%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Get 15% Off Your Order with Teva Promo Code",
+      "title": "10% Off Your Order with Teva Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 10,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,9 +170,9 @@
       "badgeSub": "OFF",
       "title": "Save 10% on Select Purchases with Teva Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,9 +182,9 @@
       "badgeSub": "OFF",
       "title": "Save 15% on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -228,9 +194,9 @@
       "badgeSub": "OFF",
       "title": "10% Off with Teva Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -240,9 +206,21 @@
       "badgeSub": "OFF",
       "title": "Get 10% Off Your Teva Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "teva-8425916",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Enjoy 10% Discount Using Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -252,9 +230,9 @@
       "badgeSub": "GIFT",
       "title": "Free Gift with Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -264,21 +242,21 @@
       "badgeSub": "OFF",
       "title": "Get 15% Off Sitewide with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "teva-8425912",
+      "id": "teva-8775872",
       "type": "deal",
-      "badge": "65%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Save Up to 65% Sitewide",
+      "title": "Get 15% Off Your Order with Teva Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -286,11 +264,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Get 10% Off Your Teva Purchase",
+      "title": "10% Off Your Teva Purchase – Keep More in Your Wallet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -298,11 +276,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Get 15% Off Sitewide with Promo Code",
+      "title": "15% Off – Save on Every Sitewide Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -310,11 +288,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Get 20% Off with Teva Coupon",
+      "title": "20% Off With a Teva Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 13,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -322,11 +300,11 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "GIFT",
-      "title": "Free Gift with Purchase",
+      "title": "Get More Value With a Free Gift With Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -334,11 +312,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Enjoy 10% Discount Using Promo Code",
+      "title": "10% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -346,23 +324,11 @@
       "type": "deal",
       "badge": "65%",
       "badgeSub": "OFF",
-      "title": "Save Up to 65% Sitewide",
+      "title": "Up to 65% Off Sitewide for Bigger Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 10,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "teva-8844548",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Get 15% Off Sitewide with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -370,11 +336,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Your Order with Teva Promo Code",
+      "title": "10% Off – Discount on Your Teva Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -382,11 +348,11 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Free Shipping on Orders $75+",
+      "title": "Unlock Free Shipping on Orders $75+ – Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -394,11 +360,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Get 10% Off Select Products",
+      "title": "10% Off Select Products – Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -406,11 +372,23 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off with Teva Discount Code",
+      "title": "10% Off – Shop Teva Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "teva-8844547",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Teva Purchases With a Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -418,11 +396,23 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Save 10% on Select Purchases with Teva Discount Code",
+      "title": "10% Off – Shop Select Teva Purchases Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "teva-8844541",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Shop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Teva.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 0,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

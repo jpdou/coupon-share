@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "SL",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/sur-la-table.webp",
+    "alt": "Sur La Table logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "Get 20% Off Entire Surlatable Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 43,
+      "uses": 52,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 37,
+      "uses": 36,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,19 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 21,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sur-la-table-8518601",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off When You Use Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 21,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,57 +62,33 @@
       "badgeSub": "OFF",
       "title": "20% Off – Discount Applied to Your Order at Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 12,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "sur-la-table-8899018",
+      "id": "sur-la-table-8899015",
       "type": "deal",
       "badge": "$10",
       "badgeSub": "OFF",
-      "title": "$10 Off – Learn Hands-On Techniques With an In-Store Class at Sur la Table",
+      "title": "$10 Off – Save Instantly on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sur-la-table-8425462",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Score $10 on In Store Cooking Classes with promo code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sur-la-table-8899019",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "$25 Off – Make Cooking Easier Using Select Sur la Table Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "sur-la-table-8479044",
+      "id": "sur-la-table-8425472",
       "type": "deal",
-      "badge": "20%",
+      "badge": "$15",
       "badgeSub": "OFF",
-      "title": "20% Off with Sur La Table Promo Code",
+      "title": "Score $15 Off Your Order at Sur La Table",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -138,37 +104,37 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "sur-la-table-8569032",
+      "id": "sur-la-table-8899018",
       "type": "deal",
-      "badge": "$20",
+      "badge": "$10",
       "badgeSub": "OFF",
-      "title": "Sur La Table: $20 Off Orders Over $100",
+      "title": "$10 Off – Learn Hands-On Techniques With an In-Store Class at Sur la Table",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
-      "expires": "2026-12-08",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
-      "terms": "Join texts (text JOIN to 23266) to receive a $20 off perk for orders over $100; valid online and in stores with restrictions and date windows noted in the email.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sur-la-table-8899020",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Shop Sur la Table Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "sur-la-table-8425472",
+      "id": "sur-la-table-8425462",
       "type": "deal",
-      "badge": "$15",
+      "badge": "$10",
       "badgeSub": "OFF",
-      "title": "Score $15 Off Your Order at Sur La Table",
+      "title": "Score $10 on In Store Cooking Classes with promo code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sur-la-table-8479044",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off with Sur La Table Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,19 +146,7 @@
       "badgeSub": "OFF",
       "title": "Sur La Table Discount Code: $10 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sur-la-table-8825932",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "Score $15 Off Your Order at Sur La Table",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -206,8 +160,44 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
       "expires": "2026-12-12",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "Unlock $20 off your order over $100 by texting JOIN to 23266. Present the code at purchase or enter it at checkout; restrictions and exclusions apply.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sur-la-table-8569032",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "Sur La Table: $20 Off Orders Over $100",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 1,
+      "terms": "Join texts (text JOIN to 23266) to receive a $20 off perk for orders over $100; valid online and in stores with restrictions and date windows noted in the email.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sur-la-table-8899020",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop Sur la Table Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sur-la-table-8899019",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "$25 Off – Make Cooking Easier Using Select Sur la Table Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 9,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "sur-la-table-8479045",
@@ -216,9 +206,9 @@
       "badgeSub": "OFF",
       "title": "Sur La Table Coupon: 10% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 125,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -228,9 +218,9 @@
       "badgeSub": "OFF",
       "title": "Get $5 Off Orders $75+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -240,9 +230,9 @@
       "badgeSub": "OFF",
       "title": "$10 Off Book in Store Cooking Class at Date Night Bavarian Feast (special Restrictions Apply) at ...",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -252,21 +242,9 @@
       "badgeSub": "SHIPPING",
       "title": "Take Free Shipping with Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sur-la-table-8899015",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off – Save Instantly on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +280,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 4,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sur-la-table-8825932",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "Score $15 Off Your Order at Sur La Table",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 30,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sur La Table.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 31,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

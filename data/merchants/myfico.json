@@ -13,9 +13,24 @@
   "returns": "",
   "logo": {
     "text": "M",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/myfico.webp",
+    "alt": "myFICO logo"
   },
   "offers": [
+    {
+      "id": "myfico-8419517",
+      "type": "deal",
+      "badge": "$50",
+      "badgeSub": "OFF",
+      "title": "Take $50 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for myFICO.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "myfico-8650871",
       "type": "deal",
@@ -26,8 +41,7 @@
       "expires": "2026-12-22",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "myfico-8419520",
@@ -36,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "Midnight Deadline: 20% Discount On Reports",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for myFICO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "Midnight: 20% Off Scores/Reports",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for myFICO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,21 +74,9 @@
       "badgeSub": "OFF",
       "title": "Get $4 Discount On Any Score With Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for myFICO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "myfico-8419517",
-      "type": "deal",
-      "badge": "$50",
-      "badgeSub": "OFF",
-      "title": "Take $50 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for myFICO.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for myFICO.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for myFICO.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -110,7 +112,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for myFICO.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -122,7 +124,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for myFICO.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,7 +136,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for myFICO.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -217,18 +219,6 @@
       "title": "20% Off - Know Your Bureau Fico Scores for Smarter Credit Decisions",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for myFICO.",
       "expires": "2026-12-22",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "myfico-8518027",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Discount On Scores & Reports",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for myFICO.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

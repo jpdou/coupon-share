@@ -1,7 +1,7 @@
 {
   "slug": "petlandia",
   "name": "Petlandia",
-  "category": "Home & Living",
+  "category": "Pets",
   "tagline": "Petlandia is the perfect place to find everything you need for your furry friends, from toys and treats to grooming essentials.",
   "rating": 4.4,
   "reviews": 456,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "P",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/petlandia.jpg",
+    "alt": "Petlandia logo"
   },
   "offers": [
     {

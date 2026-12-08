@@ -13,34 +13,11 @@
   "returns": "",
   "logo": {
     "text": "T",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/timberland.webp",
+    "alt": "Timberland logo"
   },
   "offers": [
-    {
-      "id": "timberland-8518673",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Extended! Extra 20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 108,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "timberland-8518672",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Extra 40% Off + Free Shipping On $50+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 66,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
     {
       "id": "timberland-8561989",
       "type": "deal",
@@ -50,8 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 43,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 50,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "timberland-8648130",
@@ -66,6 +44,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "timberland-8899189",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Save Instantly and Enjoy Free 3-Day Shipping Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 12,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "timberland-8754660",
       "type": "deal",
       "badge": "20%",
@@ -74,31 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 11,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "timberland-8899189",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off – Save Instantly and Enjoy Free 3-Day Shipping Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "timberland-8426386",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Extra 15% Off with Timberland Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 8,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -110,19 +76,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 6,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "timberland-8426395",
+      "id": "timberland-8426397",
       "type": "deal",
-      "badge": "25%",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Grab 25% Off Your Purchase",
+      "title": "Get 30% Savings Using Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "timberland-8426386",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Extra 15% Off with Timberland Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,41 +112,17 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "timberland-8754661",
+      "id": "timberland-8899187",
       "type": "deal",
-      "badge": "20%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "20% Off – Shop Now and Save Instantly",
+      "title": "10% Off – Shop Select Items Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "timberland-8426397",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Get 30% Savings Using Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "timberland-8826426",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Timberland Discount Code: Save 20% on Any Item",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "$99.99 - Women's Sienna High Boots (Limited Time Price)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,21 +170,9 @@
       "badgeSub": "OFF",
       "title": "10% Off - Your First Order With Free 3-Day Shipping For Fast Arrival",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "timberland-8899187",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Shop Select Items Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -240,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "25% Off - Shop Select Footwear for Men & Women Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -252,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "10% Off – Shop Now and Save Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -264,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "22% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -276,9 +218,9 @@
       "badgeSub": "OFF",
       "title": "20% Off – Shop Sitewide Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -288,7 +230,7 @@
       "badgeSub": "OFF",
       "title": "10% Off – Shop Now and Save Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -300,9 +242,21 @@
       "badgeSub": "OFF",
       "title": "20% Off – Stretch Your Budget Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "timberland-8426395",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Grab 25% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -312,9 +266,9 @@
       "badgeSub": "OFF",
       "title": "Extra 20% Off with Timberland Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -324,9 +278,9 @@
       "badgeSub": "OFF",
       "title": "Timberland Coupon: 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -336,9 +290,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Purchase with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -348,7 +302,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Cart at Timberland.com",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -360,7 +314,7 @@
       "badgeSub": "OFF",
       "title": "10% Off - Lower Your Order Total Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -372,7 +326,7 @@
       "badgeSub": "OFF",
       "title": "5% Off Your Purchase Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -384,7 +338,7 @@
       "badgeSub": "OFF",
       "title": "Timberland Promo Code: Get Up to 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -396,9 +350,9 @@
       "badgeSub": "OFF",
       "title": "Timberland Coupon: 20% Off w/ Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -408,7 +362,7 @@
       "badgeSub": "OFF",
       "title": "Timberland Discount Code: Save 20% on Any Item",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -420,7 +374,7 @@
       "badgeSub": "OFF",
       "title": "Avail 20% Discount On Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -432,9 +386,9 @@
       "badgeSub": "OFF",
       "title": "Up to 15% Off Sitewide — Use Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 85,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -450,6 +404,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "timberland-8754661",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop Now and Save Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 9,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "timberland-8826432",
       "type": "deal",
       "badge": "10%",
@@ -458,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -543,6 +509,18 @@
       "expires": "2026-12-27",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "timberland-8826426",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Timberland Discount Code: Save 20% on Any Item",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,7 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 7,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -602,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Timberland.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 9,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

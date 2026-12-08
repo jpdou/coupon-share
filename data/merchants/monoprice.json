@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "M",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/monoprice.webp",
+    "alt": "Monoprice logo"
   },
   "offers": [
     {
@@ -21,37 +23,13 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Monoprice Coupon: 20% Off Your Purchase",
+      "title": "20% Off – Shop Monoprice Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 8,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "monoprice-8897929",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Cart at Monoprice",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "monoprice-8419182",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Take 50% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "monoprice-8726895",
@@ -62,43 +40,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "monoprice-8775368",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Monoprice Coupon: 20% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
-      "expires": "2027-01-04",
-      "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "monoprice-8378536",
+      "id": "monoprice-8419182",
       "type": "deal",
-      "badge": "15%",
+      "badge": "50%",
       "badgeSub": "OFF",
-      "title": "15% Off Storewide (Must Order Minimum Purchase: $0) at Monoprice",
+      "title": "Take 50% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "monoprice-8883854",
-      "type": "deal",
-      "badge": "44%",
-      "badgeSub": "OFF",
-      "title": "44% Off Your Purchase w/ Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +62,21 @@
       "badgeSub": "OFF",
       "title": "Spend $250, Get $50 Off at Monoprice",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "monoprice-8897929",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Your Cart at Monoprice — Keep More on Every Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 20,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -118,11 +84,47 @@
       "type": "deal",
       "badge": "$20",
       "badgeSub": "OFF",
-      "title": "Take $20 Off Your Order",
+      "title": "$20 Off Your Order – Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "monoprice-8883854",
+      "type": "deal",
+      "badge": "44%",
+      "badgeSub": "OFF",
+      "title": "44% Off – Apply a Coupon and Shop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 10,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "monoprice-8924101",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – Shop Monoprice on Orders Over $100",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "monoprice-8924100",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Monoprice 20% Off Orders Over $150 Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -130,23 +132,23 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Orders Over $150 at Monoprice",
+      "title": "25% Off – Grab Monoprice Savings on Orders over $150",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "monoprice-8775367",
+      "id": "monoprice-8378536",
       "type": "deal",
-      "badge": "$25",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Get $25 Off Your Order",
+      "title": "15% Off Storewide (Must Order Minimum Purchase: $0) at Monoprice",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 0,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,9 +158,45 @@
       "badgeSub": "OFF",
       "title": "Monoprice Coupon: Extra $10 Off Your Order of $50+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "monoprice-8920153",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "$25 Off – Shop the Holiday Gift Guide With a $150+ Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "monoprice-8775368",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Monoprice Coupon: 20% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "monoprice-8775367",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "Get $25 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -170,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -182,7 +220,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -190,11 +228,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Save 15% on $2000+ Orders at Monoprice",
+      "title": "15% Off – Monoprice Discount on Orders of $2000+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -230,19 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "monoprice-8808100",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Discover 50% Off Your Cart This Cyber Monday at Monoprice",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
       "expires": "2026-12-16",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -373,66 +399,6 @@
       "title": "Monoprice 50% Off $300+ Orders Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "monoprice-8518008",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "Get $5 Off $25+ Orders At Monoprice Sale",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "monoprice-8518007",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Take $10 Off Ultrawide Gaming Monitor with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "monoprice-8518006",
-      "type": "deal",
-      "badge": "$60",
-      "badgeSub": "OFF",
-      "title": "Monoprice Coupon: $60 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "monoprice-8518005",
-      "type": "deal",
-      "badge": "$250",
-      "badgeSub": "OFF",
-      "title": "Take $250 Off Your Orders Of $1000+ With Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "monoprice-8518004",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "$20 Off Orders Over $100 with Monoprice Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monoprice.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "SV",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/southwest-vacations.webp",
+    "alt": "Southwest Vacations logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 11,
+      "uses": 15,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 6,
+      "uses": 13,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 5,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,19 +62,43 @@
       "badgeSub": "OFF",
       "title": "Take 10% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "southwest-vacations-8424598",
+      "type": "deal",
+      "badge": "$500",
+      "badgeSub": "OFF",
+      "title": "Get $500 Off at Southwest Vacations",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "southwest-vacations-8424601",
+      "type": "deal",
+      "badge": "$75",
+      "badgeSub": "OFF",
+      "title": "Southwest Vacations Coupon: $75 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "southwest-vacations-8424599",
+      "id": "southwest-vacations-8424594",
       "type": "deal",
-      "badge": "30%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Take 30% Off Your Order",
+      "title": "Southwest Vacations Promo Code: 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,7 +110,7 @@
       "badgeSub": "OFF",
       "title": "$10 Off - Save On Your W Punta De Mita Stay With Southwest Vacations",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "$150 Off Grand Palladium Vallarta Resort And Spa Flight Plus Hotel Vacation (Must Order Three Ni ...",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,33 +134,21 @@
       "badgeSub": "OFF",
       "title": "Southwest Vacations Discount Code: $100 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "southwest-vacations-8424601",
+      "id": "southwest-vacations-8424599",
       "type": "deal",
-      "badge": "$75",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Southwest Vacations Coupon: $75 Off Your Order",
+      "title": "Take 30% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "southwest-vacations-8424598",
-      "type": "deal",
-      "badge": "$500",
-      "badgeSub": "OFF",
-      "title": "Get $500 Off at Southwest Vacations",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 0,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +158,9 @@
       "badgeSub": "OFF",
       "title": "Get $250 Off Using This Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 5,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,21 +170,9 @@
       "badgeSub": "OFF",
       "title": "Southwet Vacations Promo Code: 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "southwest-vacations-8424594",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Southwest Vacations Promo Code: 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,9 +182,9 @@
       "badgeSub": "OFF",
       "title": "Receive Up to 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -218,7 +220,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -230,7 +232,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -242,7 +244,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +256,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 13,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 6,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 29,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -337,18 +339,6 @@
       "title": "Take $200 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "southwest-vacations-7992387",
-      "type": "deal",
-      "badge": "$250",
-      "badgeSub": "OFF",
-      "title": "$250 Off Select Vacation Packages",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Vacations.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

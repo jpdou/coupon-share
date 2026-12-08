@@ -13,9 +13,24 @@
   "returns": "30-day returns",
   "logo": {
     "text": "SF",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/sanuk.webp",
+    "alt": "Sanuk Footwear logo"
   },
   "offers": [
+    {
+      "id": "sanuk-8478712",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off (Storewide) at Sanuk",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sanuk Footwear.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "sanuk-8423385",
       "type": "deal",
@@ -23,11 +38,10 @@
       "badgeSub": "OFF",
       "title": "Take 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sanuk Footwear.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "uses": 12,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "sanuk-8898666",
@@ -38,31 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sanuk Footwear.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sanuk-8647741",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off (Storewide) at Sanuk",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sanuk Footwear.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sanuk-8478712",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off (Storewide) at Sanuk",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sanuk Footwear.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sanuk Footwear.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sanuk Footwear.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -122,7 +112,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sanuk Footwear.",
       "expires": "2026-12-25",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sanuk-8647741",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off (Storewide) at Sanuk",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sanuk Footwear.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 13,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sanuk Footwear.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -253,42 +255,6 @@
       "title": "Score 20% Off Your Order at Sanuk",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sanuk Footwear.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sanuk-8518389",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Save 20% on Your Sanuk Purchase with Coupon Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sanuk Footwear.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sanuk-8518388",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off Your Order Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sanuk Footwear.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sanuk-8518387",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Order - Save Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sanuk Footwear.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

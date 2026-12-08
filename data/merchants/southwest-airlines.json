@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "SA",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/southwest-airlines.jpg",
+    "alt": "Southwest Airlines logo"
   },
   "offers": [
     {
@@ -25,21 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 31,
+      "uses": 37,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "southwest-airlines-8775792",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Southwest Promo Code: Get Up to 50% Off Base Fare",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 10,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "southwest-airlines-8561819",
@@ -54,63 +44,27 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "southwest-airlines-8775792",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Southwest Promo Code: Get Up to 50% Off Base Fare",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "southwest-airlines-8424571",
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
       "title": "Up to 40% Off Your Purchase with Southwest Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "southwest-airlines-8637054",
-      "type": "deal",
-      "badge": "$200",
-      "badgeSub": "OFF",
-      "title": "$200 Off Select Fares — Book Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "southwest-airlines-8775791",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Get 40% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "southwest-airlines-8898892",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Southwest Order Discount",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "southwest-airlines-8884343",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Southwest Discount Code: Up to 50% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -122,67 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "southwest-airlines-8561817",
-      "type": "deal",
-      "badge": "$100",
-      "badgeSub": "OFF",
-      "title": "$100 Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "southwest-airlines-8424580",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Southwest Coupon: 20% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "southwest-airlines-8884344",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Southwest Promo Code: Up to 30% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "southwest-airlines-8424579",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "southwest-airlines-8424570",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Southwest Coupon: Up to 30% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,9 +86,21 @@
       "badgeSub": "OFFER",
       "title": "75 Off Southwest Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "southwest-airlines-8424570",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Southwest Coupon: Up to 30% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,7 +110,7 @@
       "badgeSub": "OFF",
       "title": "Buy 1, Get 1 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,9 +122,81 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "southwest-airlines-8637054",
+      "type": "deal",
+      "badge": "$200",
+      "badgeSub": "OFF",
+      "title": "$200 Off Select Fares — Book Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "southwest-airlines-8424580",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Southwest Coupon: 20% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "southwest-airlines-8884344",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Up to 30% Off – Southwest Order Offer",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "southwest-airlines-8424579",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "southwest-airlines-8898892",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Southwest Order Discount",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "southwest-airlines-8884343",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Up to 50% Off Southwest Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -226,11 +204,23 @@
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
-      "title": "Save 40% at Southwest",
+      "title": "40% Off at Southwest",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "southwest-airlines-8775791",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "Get 40% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 19,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -240,9 +230,9 @@
       "badgeSub": "OFF",
       "title": "Receive Up to 30% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +244,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 15,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 8,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 7,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -423,6 +413,18 @@
       "expires": "2026-12-15",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "southwest-airlines-8561817",
+      "type": "deal",
+      "badge": "$100",
+      "badgeSub": "OFF",
+      "title": "$100 Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Southwest Airlines.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

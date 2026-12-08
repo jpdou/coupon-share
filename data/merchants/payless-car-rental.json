@@ -1,7 +1,7 @@
 {
   "slug": "payless-car-rental",
   "name": "Payless Car Rental",
-  "category": "Car & Automotive",
+  "category": "Travel",
   "tagline": "Payless Car Rental makes budget-friendly travel simple with their Pay Now prepay discount saving up to 20% off counter rates.",
   "rating": 4.5,
   "reviews": 454,
@@ -13,7 +13,9 @@
   "returns": "14-day returns",
   "logo": {
     "text": "PC",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/payless-car-rental.webp",
+    "alt": "Payless Car Rental logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Payless Car Rental.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Payless Car Rental.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 12,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Payless Car Rental.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Payless Car Rental.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,7 +136,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Payless Car Rental.",
       "expires": "2100-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available while stocks last. All brands reserve the right to remove any offer without giving vouchercloud and its selected partners prior notice."
     }
   ]

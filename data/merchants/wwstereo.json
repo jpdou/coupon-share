@@ -2,10 +2,10 @@
   "slug": "wwstereo",
   "name": "World Wide Stereo",
   "category": "Shopping Discounts",
-  "tagline": "Will the BLUETTI Apex 200 run your fridge?",
+  "tagline": "Tired of antivirus that slows your laptop to a crawl?",
   "rating": 4.5,
   "reviews": 442,
-  "about": "Will the BLUETTI Apex 200 run your fridge? See what it powers, how it charges, and how to get an extra 5% off during the launch.",
+  "about": "Tired of antivirus that slows your laptop to a crawl? Here's what Webroot protects, how it stacks up, and how to save an extra 22%.",
   "website": "worldwidestereo.com",
   "websiteUrl": "https://www.worldwidestereo.com",
   "founded": 0,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "WW",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/wwstereo.gif",
+    "alt": "World Wide Stereo logo"
   },
   "offers": [
     {
@@ -23,14 +25,98 @@
       "badgeSub": "OFF",
       "title": "40% Off Select Items at World Wide Stereo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
     {
+      "id": "wwstereo-7354870",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off Storewide (maximum Order 1000) at World Wide Stereo",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "wwstereo-8827634",
+      "type": "deal",
+      "badge": "48%",
+      "badgeSub": "OFF",
+      "title": "48% Off Any Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "wwstereo-8899550",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40% Off – Upgrade Your Sound with Select Items at World Wide Stereo",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "wwstereo-8899549",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off – Save on Audio Gear at World Wide Stereo (Max Order 1000)",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "wwstereo-8776092",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Take 10% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "wwstereo-8332968",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Select Items at World Wide Stereo — Upgrade Your Sound",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "wwstereo-8332967",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off Select Items (Min Order $1000) at World Wide Stereo - Save on Top Audio Gear",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "wwstereo-8332966",
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
@@ -42,11 +128,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "wwstereo-8332965",
+      "id": "wwstereo-8332964",
       "type": "deal",
-      "badge": "6%",
+      "badge": "$10",
       "badgeSub": "OFF",
-      "title": "Get 6% Off Select Items Now — $3000 Min Order at World Wide Stereo",
+      "title": "World Wide Stereo: $10 Off Storewide with $249 Minimum Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
       "expires": "2027-01-02",
       "verified": false,
@@ -54,25 +140,13 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "wwstereo-7354870",
+      "id": "wwstereo-8332965",
       "type": "deal",
-      "badge": "5%",
+      "badge": "6%",
       "badgeSub": "OFF",
-      "title": "5% Off Storewide (maximum Order 1000) at World Wide Stereo",
+      "title": "Get 6% Off Select Items Now — $3000 Min Order at World Wide Stereo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "wwstereo-8776092",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take 10% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -86,19 +160,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "wwstereo-8827634",
-      "type": "deal",
-      "badge": "48%",
-      "badgeSub": "OFF",
-      "title": "48% Off Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -126,18 +188,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "wwstereo-8332967",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off Select Items (Min Order $1000) at World Wide Stereo - Save on Top Audio Gear",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "wwstereo-8755236",
       "type": "deal",
       "badge": "5%",
@@ -147,18 +197,6 @@
       "expires": "2026-12-21",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "wwstereo-8332966",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Select Items at World Wide Stereo — Upgrade Your Sound",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -174,30 +212,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "wwstereo-8332964",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "World Wide Stereo: $10 Off Storewide with $249 Minimum Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "wwstereo-8899550",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "40% Off – Upgrade Your Sound with Select Items at World Wide Stereo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "wwstereo-8755234",
       "type": "deal",
       "badge": "$10",
@@ -207,18 +221,6 @@
       "expires": "2026-12-21",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "wwstereo-8899549",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off – Save on Audio Gear at World Wide Stereo (Max Order 1000)",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for World Wide Stereo.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

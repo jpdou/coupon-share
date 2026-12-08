@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "HN",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/happy-nuts.webp",
+    "alt": "Happy Nuts logo"
   },
   "offers": [
     {
@@ -25,21 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "happy-nuts-8901353",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off - Shop Happy Nuts Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "happy-nuts-8076717",
@@ -48,31 +38,7 @@
       "badgeSub": "OFF",
       "title": "25% Off (Storewide) at Happy Nuts",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "happy-nuts-8901348",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Claim Free Shipping Storewide at Happy Nuts Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "happy-nuts-8901352",
-      "type": "deal",
-      "badge": "$30",
-      "badgeSub": "OFF",
-      "title": "$30 Off – Save on All Happy Nuts Orders over $100",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Happy Nuts",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +62,9 @@
       "badgeSub": "OFF",
       "title": "$30 Off Storewide (Minimum Order: $100) at Happy Nuts",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +74,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Happy Nuts",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +86,9 @@
       "badgeSub": "OFF",
       "title": "15% Off (Storewide) at Happy Nuts",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "10% Off (Storewide) at Happy Nuts",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +110,19 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide (members Only) at Happy Nuts",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "happy-nuts-8901348",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Claim Free Shipping Storewide at Happy Nuts Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,13 +134,13 @@
       "badgeSub": "OFFER",
       "title": "Save Storewide at Happy Nuts",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "happy-nuts-8901351",
+      "id": "happy-nuts-8901353",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
@@ -170,19 +148,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "happy-nuts-8901350",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Shop Happy Nuts Storewide Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -191,6 +157,18 @@
       "badge": "15%",
       "badgeSub": "OFF",
       "title": "15% Off – Members Only Savings on Healthy Snacks at Happy Nuts",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "happy-nuts-8901351",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off - Shop Happy Nuts Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
       "expires": "2027-01-02",
       "verified": false,
@@ -210,15 +188,39 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "happy-nuts-8901352",
+      "type": "deal",
+      "badge": "$30",
+      "badgeSub": "OFF",
+      "title": "$30 Off – Save on All Happy Nuts Orders over $100",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "happy-nuts-8901350",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Shop Happy Nuts Storewide Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "happy-nuts-8846085",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at Happy Nuts",
+      "title": "10% Off – Shop Storewide at Happy Nuts Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -226,11 +228,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at Happy Nuts",
+      "title": "15% Off – Shop Happy Nuts Storewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Happy Nuts.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

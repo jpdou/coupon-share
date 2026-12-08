@@ -252,7 +252,10 @@ func runCrawl(cfg crawlRun) int {
 				}
 
 				if err == nil {
-					if store.Logo.SourceURL != "" {
+					if logoPath, ok := existingLogo(cfg.logoDir, slug); ok {
+						store.Logo.ImageURL = logoPath
+						log.Printf("LOGO  %-32s reusing %s", slug, logoPath)
+					} else if store.Logo.SourceURL != "" {
 						logoPath, logoErr := downloadLogo(logoClient, store.Logo.SourceURL, slug, cfg.logoDir)
 						if logoErr != nil {
 							log.Printf("LOGO  %-32s download failed: %v", slug, logoErr)

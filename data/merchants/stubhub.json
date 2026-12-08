@@ -1,7 +1,7 @@
 {
   "slug": "stubhub",
   "name": "StubHub",
-  "category": "Entertainment",
+  "category": "Tickets",
   "tagline": "StubHub is the go-to marketplace for buying and selling tickets to sports, concerts, and theater — and it's worth knowing how to shop it smart.",
   "rating": 4.5,
   "reviews": 480,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "S",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/stubhub.webp",
+    "alt": "StubHub logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "$40 Off – Grab Select Items at StubHub Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for StubHub.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 12,
+      "uses": 64,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     }

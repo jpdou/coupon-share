@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "V",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/viviscal.jpg",
+    "alt": "Viviscal logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "15% Off (Storewide) at Viviscal",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,21 +38,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "viviscal-8775994",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Get 25% Off With Minimum Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +50,21 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Order at Viviscal",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "viviscal-8775994",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Get 25% Off With Minimum Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -166,11 +168,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at Viviscal",
+      "title": "15% Off All Viviscal Products",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -178,11 +180,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Your Order at Viviscal",
+      "title": "10% Off – Save on Your Viviscal Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -190,11 +192,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Your Order",
+      "title": "20% Off Your Order for More Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -241,174 +243,6 @@
       "title": "15% Off (Storewide) at Viviscal",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "viviscal-8518830",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Get 15% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "viviscal-8518829",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take 10% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "viviscal-8518828",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Take $10 Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "viviscal-8518827",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "viviscal-8518826",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Viviscal Coupon Code: Get 20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "viviscal-8518825",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Viviscal Coupon: Enjoy 15% Off Select Products",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "viviscal-8518824",
-      "type": "deal",
-      "badge": "$16",
-      "badgeSub": "OFF",
-      "title": "Save $16 Off Your Subscription",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "viviscal-8518823",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Viviscal Coupon: Score 15% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "viviscal-8518822",
-      "type": "deal",
-      "badge": "$100",
-      "badgeSub": "OFF",
-      "title": "Get Free Full Size Dry Shampoo Orders Of $100",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "viviscal-8518821",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off & 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "viviscal-8518820",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Get 25% Off Any Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "viviscal-8518819",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Save 20% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "viviscal-8518818",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Receive 30% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "viviscal-8518817",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Viviscal Offer: 15% Off at Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Viviscal.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

@@ -13,21 +13,35 @@
   "returns": "",
   "logo": {
     "text": "SC",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/shoe-carnival.jpg",
+    "alt": "Shoe Carnival logo"
   },
   "offers": [
     {
-      "id": "shoe-carnival-8561709",
+      "id": "shoe-carnival-8754531",
       "type": "deal",
-      "badge": "25%",
+      "badge": "$15",
       "badgeSub": "OFF",
-      "title": "25% Off Your Entire Purchase at Shoe Carnival",
+      "title": "$15 Off – Reduce Your Order Total Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2026-12-15",
+      "expires": "2026-12-21",
       "verified": false,
-      "uses": 18,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "shoe-carnival-8884238",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Shop Select Categories at Shoe Carnival Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "shoe-carnival-8825008",
@@ -38,67 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shoe-carnival-8898768",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Find Comfy, Stylish Shoes for Less at Shoe Carnival",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shoe-carnival-8754531",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "$15 Off – Reduce Your Order Total Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shoe-carnival-8898766",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off – Shop Members-Only Deals at Shoe Carnival Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shoe-carnival-8332796",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Receive $10 Off With Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shoe-carnival-8898769",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off - Shop Select Styles at Shoe Carnival Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,127 +62,7 @@
       "badgeSub": "OFF",
       "title": "Get $10 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shoe-carnival-8423751",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Save $10 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shoe-carnival-8423750",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shoe-carnival-8844160",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Shoe Carnival Discount Code - Save 25% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shoe-carnival-8884238",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Select Catgories at Shoe Carnival",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shoe-carnival-8884237",
-      "type": "deal",
-      "badge": "GIFT",
-      "badgeSub": "CARD",
-      "title": "20% Off Storewide, Excludes: Gift Cards, Asics, Dr. Martens, Jambu, Minnetonka, Ryka, Teva, Aleg ...",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shoe-carnival-8825009",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Full Priced Items at Shoe Carnival",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shoe-carnival-8898767",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off All Merchandise at Shoe Carnival",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shoe-carnival-8898765",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off – Look Great in Select Styles from Shoe Carnival",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shoe-carnival-8898764",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off - Shop Now on Purchases $74.98+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shoe-carnival-8332799",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Unlock 5% Savings Using Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -254,7 +88,163 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
       "expires": "2027-01-02",
       "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shoe-carnival-8561709",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Your Entire Purchase at Shoe Carnival",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shoe-carnival-8898769",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off - Shop Select Styles at Shoe Carnival Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shoe-carnival-8884237",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Storewide – Shop Now (Exclusions Apply)",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shoe-carnival-8825009",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Full Priced Items at Shoe Carnival",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shoe-carnival-8898768",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Find Comfy, Stylish Shoes for Less at Shoe Carnival",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 10,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shoe-carnival-8898767",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off All Merchandise at Shoe Carnival",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shoe-carnival-8898766",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – Shop Members-Only Deals at Shoe Carnival Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 9,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shoe-carnival-8898765",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – Look Great in Select Styles from Shoe Carnival",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
+      "expires": "2027-01-06",
+      "verified": false,
       "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shoe-carnival-8423751",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "Save $10 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shoe-carnival-8423750",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Take 10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shoe-carnival-8844160",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Shoe Carnival Purchase With a Discount Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shoe-carnival-8898764",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off - Shop Now on Purchases $74.98+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shoe-carnival-8332799",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Unlock 5% Savings Using Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -270,6 +260,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "shoe-carnival-8332796",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "Receive $10 Off With Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "shoe-carnival-8825006",
       "type": "deal",
       "badge": "10%",
@@ -278,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 17,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 6,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,19 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shoe-carnival-8518462",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Save Â£10 on Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shoe Carnival.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

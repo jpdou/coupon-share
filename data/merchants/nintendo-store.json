@@ -1,7 +1,7 @@
 {
   "slug": "nintendo-store",
   "name": "Nintendo Store",
-  "category": "Entertainment",
+  "category": "Toys Games",
   "tagline": "Nintendo Store is where you'll find all the games and gear you actually want, plus some pretty clever ways to save money while you're at it.",
   "rating": 4.5,
   "reviews": 473,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "NS",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/nintendo-store.webp",
+    "alt": "Nintendo Store logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nintendo Store.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 43,
+      "uses": 45,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nintendo Store.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 29,
+      "uses": 21,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,19 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nintendo Store.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 16,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "nintendo-store-8716980",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "$50+ Free Shipping on Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Nintendo Store.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 3,
+      "uses": 13,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +64,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nintendo Store.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "nintendo-store-8716980",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "$50+ Free Shipping on Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Nintendo Store.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

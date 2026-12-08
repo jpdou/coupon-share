@@ -1,7 +1,7 @@
 {
   "slug": "womanizer",
   "name": "Womanizer",
-  "category": "Gifts",
+  "category": "Adult",
   "tagline": "Womanizer's famous air tech just got way more affordable with bundle deals saving you up to 69% off regular prices.",
   "rating": 4.5,
   "reviews": 484,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "W",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/womanizer.webp",
+    "alt": "Womanizer logo"
   },
   "offers": [
     {
@@ -28,6 +30,18 @@
       "uses": 1,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
       "featured": true
+    },
+    {
+      "id": "womanizer-8919631",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Free Womanizer Rose on Orders of $119+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Womanizer.",
+      "expires": "2026-12-12",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]
 }

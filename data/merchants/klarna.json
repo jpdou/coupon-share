@@ -1,7 +1,7 @@
 {
   "slug": "klarna",
   "name": "Klarna",
-  "category": "Financial",
+  "category": "Credit Cards",
   "tagline": "Klarna revolutionizes online shopping with flexible \"buy now, pay later\" options.",
   "rating": 4.5,
   "reviews": 466,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "K",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/klarna.webp",
+    "alt": "Klarna logo"
   },
   "offers": [
     {
@@ -21,11 +23,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Sitewide",
+      "title": "15% Off – Shop Sitewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Klarna.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 13,
+      "uses": 20,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -34,11 +36,35 @@
       "type": "deal",
       "badge": "$50",
       "badgeSub": "OFF",
-      "title": "$50 Bonus With Klarna Card Signup",
+      "title": "$50 Bonus – Get Rewarded for Signing Up for a Klarna Card",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Klarna.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "klarna-8846928",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – Place Your First Order Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Klarna.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "klarna-8846930",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "$10 Welcome Bonus + Free Gift for Extra Value From the Start",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Klarna.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -46,9 +72,9 @@
       "type": "deal",
       "badge": "$8",
       "badgeSub": "OFF",
-      "title": "$8 Off Your First 2 Trips",
+      "title": "$8 Off – Book Your First 2 Trips Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Klarna.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -58,11 +84,35 @@
       "type": "deal",
       "badge": "$10",
       "badgeSub": "OFF",
-      "title": "Earn $10 Purchase When You Join",
+      "title": "$10 Purchase Reward for Joining",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Klarna.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "klarna-8846926",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Extra 5% Off – Save More on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Klarna.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "klarna-8846924",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – First-Purchase Discount",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Klarna.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,45 +122,9 @@
       "badgeSub": "GIFT",
       "title": "$10 Welcome Bonus + Free Gift",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Klarna.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "klarna-8846928",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off Your First Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Klarna.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "klarna-8846926",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Extra 5% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Klarna.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "klarna-8846924",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off First Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Klarna.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,7 +134,7 @@
       "badgeSub": "OFFER",
       "title": "Get £10 When You Register at Klarna\\r\\n(Code In The Link) (Use VPN)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Klarna.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -135,18 +149,6 @@
       "expires": "2027-01-02",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "klarna-8846930",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "$10 Welcome Bonus + Free Gift",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Klarna.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 21,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

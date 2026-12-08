@@ -1,7 +1,7 @@
 {
   "slug": "keego-blinds",
   "name": "Keego Blinds",
-  "category": "Home & Living",
+  "category": "Blinds",
   "tagline": "Keego Blinds is revolutionizing window treatments with their smart cordless and no-drill solutions.",
   "rating": 4.5,
   "reviews": 426,
@@ -13,46 +13,11 @@
   "returns": "",
   "logo": {
     "text": "KB",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/keego-blinds.webp",
+    "alt": "Keego Blinds logo"
   },
   "offers": [
-    {
-      "id": "keego-blinds-8380764",
-      "type": "deal",
-      "badge": "$210",
-      "badgeSub": "OFF",
-      "title": "$210 Off (Storewide) at KEEGO Blinds",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "keego-blinds-8900975",
-      "type": "deal",
-      "badge": "$210",
-      "badgeSub": "OFF",
-      "title": "$210 Off – Upgrade Your Home With KEEGO Blinds Storewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keego-blinds-8900974",
-      "type": "deal",
-      "badge": "22%",
-      "badgeSub": "OFF",
-      "title": "Grab 22% Off - Buy 2 Articles at KEEGO Blinds Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
     {
       "id": "keego-blinds-7353292",
       "type": "deal",
@@ -60,10 +25,11 @@
       "badgeSub": "OFF",
       "title": "$210 Off (Storewide) at KEEGO Blinds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "keego-blinds-7353294",
@@ -72,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "22% Off Your Order (Must Order 2 Articles) at KEEGO Blinds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "30% Off (Storewide) at KEEGO Blinds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +62,21 @@
       "badgeSub": "OFF",
       "title": "22% Off (Storewide) (Minimum Order: $100) at KEEGO Blinds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keego-blinds-8380764",
+      "type": "deal",
+      "badge": "$210",
+      "badgeSub": "OFF",
+      "title": "$210 Off (Storewide) at KEEGO Blinds",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +86,9 @@
       "badgeSub": "OFF",
       "title": "18% Off Storewide at KEEGO Blinds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +98,9 @@
       "badgeSub": "OFF",
       "title": "22% Off Storewide at KEEGO Blinds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "28% Off (Storewide) at KEEGO Blinds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Keego No Drill Roller Shades Cordless Child Safe at KEEGO Blinds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,9 +134,9 @@
       "badgeSub": "OFF",
       "title": "22% Off All Blinds And Shades at KEEGO Blinds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,9 +146,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at KEEGO Blinds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,9 +158,9 @@
       "badgeSub": "OFF",
       "title": "25% Off Select Items at KEEGO Blinds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Keego Blackout Skylight Cellular Shades Cordless at KEEGO Blinds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,9 +182,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at KEEGO Blinds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -215,42 +193,6 @@
       "badge": "30%",
       "badgeSub": "OFF",
       "title": "30% Off - Shop KEEGO Blinds Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keego-blinds-8900972",
-      "type": "deal",
-      "badge": "22%",
-      "badgeSub": "OFF",
-      "title": "22% Off - Upgrade Your Home with KEEGO Blinds (Minimum Order $100)",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keego-blinds-8900971",
-      "type": "deal",
-      "badge": "18%",
-      "badgeSub": "OFF",
-      "title": "18% Off – Enjoy Better Light Control and Privacy with KEEGO Blinds",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keego-blinds-8900970",
-      "type": "deal",
-      "badge": "22%",
-      "badgeSub": "OFF",
-      "title": "22% Off – Save on KEEGO Blinds for Better Light Control",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
       "expires": "2027-01-02",
       "verified": false,
@@ -270,11 +212,71 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "keego-blinds-8900965",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Improve Privacy and Light with KEEGO Blinds",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keego-blinds-8900972",
+      "type": "deal",
+      "badge": "22%",
+      "badgeSub": "OFF",
+      "title": "22% Off - Upgrade Your Home with KEEGO Blinds (Minimum Order $100)",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "keego-blinds-8900968",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
       "title": "20% Off – Keego No Drill Cordless Roller Shades for Child Safety and Easy Installation",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keego-blinds-8900971",
+      "type": "deal",
+      "badge": "18%",
+      "badgeSub": "OFF",
+      "title": "18% Off – Enjoy Better Light Control and Privacy with KEEGO Blinds",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keego-blinds-8900975",
+      "type": "deal",
+      "badge": "$210",
+      "badgeSub": "OFF",
+      "title": "$210 Off – Upgrade Your Home With KEEGO Blinds Storewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keego-blinds-8900963",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Improve Privacy and Light Control with KEEGO Blinds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
       "expires": "2027-01-02",
       "verified": false,
@@ -294,6 +296,30 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "keego-blinds-8900970",
+      "type": "deal",
+      "badge": "22%",
+      "badgeSub": "OFF",
+      "title": "22% Off – Save on KEEGO Blinds for Better Light Control",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keego-blinds-8900974",
+      "type": "deal",
+      "badge": "22%",
+      "badgeSub": "OFF",
+      "title": "Grab 22% Off - Buy 2 Articles at KEEGO Blinds Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "keego-blinds-8900966",
       "type": "deal",
       "badge": "15%",
@@ -306,39 +332,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "keego-blinds-8900965",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off – Improve Privacy and Light with KEEGO Blinds",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keego-blinds-8900963",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Improve Privacy and Light Control with KEEGO Blinds",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "keego-blinds-8845805",
       "type": "deal",
       "badge": "$210",
       "badgeSub": "OFF",
-      "title": "$210 Off (Storewide) at KEEGO Blinds",
+      "title": "$210 Off – Shop KEEGO Blinds Storewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,31 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keego-blinds-8649548",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at KEEGO Blinds",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keego-blinds-8649547",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off (Storewide) at KEEGO Blinds",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +388,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keego-blinds-8649548",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off (Storewide) at KEEGO Blinds",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
+      "expires": "2026-12-10",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keego-blinds-8649547",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off (Storewide) at KEEGO Blinds",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keego Blinds.",
+      "expires": "2026-12-10",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

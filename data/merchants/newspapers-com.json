@@ -13,19 +13,21 @@
   "returns": "",
   "logo": {
     "text": "N",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/newspapers-com.webp",
+    "alt": "Newspapers.com logo"
   },
   "offers": [
     {
-      "id": "newspapers-com-8429842",
+      "id": "newspapers-com-8563096",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Subscription Publisher Extra (Members Only) at Newspapers. com",
+      "title": "20% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Newspapers.com.",
-      "expires": "2027-01-03",
+      "expires": "2026-12-15",
       "verified": false,
-      "uses": 8,
+      "uses": 16,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,57 +38,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Publisher Extra (Members Only) at Newspapers. com",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Newspapers.com.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "newspapers-com-8378612",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Subscriptions (members Only) at Newspapers. com",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Newspapers.com.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "newspapers-com-8563096",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Newspapers.com.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "newspapers-com-8846126",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Publisher Extra (members Only) at Newspapers. com",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Newspapers.com.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "newspapers-com-8846125",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Subscriptions (members Only) at Newspapers. com",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Newspapers.com.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 7,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +52,55 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Newspapers.com.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 13,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "newspapers-com-8378612",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Subscriptions (members Only) at Newspapers. com",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Newspapers.com.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "newspapers-com-8846125",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Newspapers.com Subscriptions for Members",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Newspapers.com.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "newspapers-com-8846126",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Enjoy More With Publisher Extra at Newspapers.com (Members Only)",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Newspapers.com.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "newspapers-com-8429842",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Subscription Publisher Extra (Members Only) at Newspapers. com",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Newspapers.com.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

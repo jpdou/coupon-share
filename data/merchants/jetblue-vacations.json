@@ -13,80 +13,46 @@
   "returns": "",
   "logo": {
     "text": "JV",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/jetblue-vacations.webp",
+    "alt": "JetBlue Vacations logo"
   },
   "offers": [
     {
-      "id": "jetblue-vacations-8517712",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "JetBlue Vacations Coupon: 35% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "jetblue-vacations-8883586",
+      "id": "jetblue-vacations-8477470",
       "type": "deal",
       "badge": "$300",
       "badgeSub": "OFF",
-      "title": "JetBlue Vacations Coupon: $300 Off Your Purchase",
+      "title": "$300 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "jetblue-vacations-8883583",
-      "type": "deal",
-      "badge": "$1000",
-      "badgeSub": "OFF",
-      "title": "JetBlue Vacations $1,000 Off Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "jetblue-vacations-8897253",
       "type": "deal",
       "badge": "$500",
       "badgeSub": "OFF",
-      "title": "Take $500 Off Your Purchase",
+      "title": "$500 Off – $500 Discount Applied to Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "jetblue-vacations-8883588",
+      "id": "jetblue-vacations-8883585",
       "type": "deal",
-      "badge": "$100",
+      "badge": "$400",
       "badgeSub": "OFF",
-      "title": "JetBlue Vacations Discount Code: $100 Off Your Order",
+      "title": "$400 Off Your JetBlue Vacations Booking at Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "jetblue-vacations-7991785",
-      "type": "deal",
-      "badge": "$125",
-      "badgeSub": "OFF",
-      "title": "$125 Off Palladium Resorts (minimum Order $3, 000) (members Only) at JetBlue Vacations",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +62,33 @@
       "badgeSub": "OFF",
       "title": "$100 Off Select Grand Palladium Hotels and Resorts and Trs Hotels at JetBlue Vacations",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "jetblue-vacations-8877740",
+      "type": "deal",
+      "badge": "$75",
+      "badgeSub": "OFF",
+      "title": "$75 Off – Stretch Your Travel Budget on Flight + Hotel Packages $1,250+; Reserve with $49 Deposit",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
+      "expires": "2026-12-08",
+      "verified": false,
+      "uses": 1,
+      "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "jetblue-vacations-7991785",
+      "type": "deal",
+      "badge": "$125",
+      "badgeSub": "OFF",
+      "title": "$125 Off Palladium Resorts (minimum Order $3, 000) (members Only) at JetBlue Vacations",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,21 +98,9 @@
       "badgeSub": "OFF",
       "title": "$500 Off Select Items (Must Order Minimum Purchase: $0) at JetBlue Vacations",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "jetblue-vacations-8477470",
-      "type": "deal",
-      "badge": "$300",
-      "badgeSub": "OFF",
-      "title": "$300 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "Take $150 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -142,9 +120,9 @@
       "type": "deal",
       "badge": "$25",
       "badgeSub": "OFF",
-      "title": "$25 Off Select Items (special Restrictions Apply) at JetBlue Vacations",
+      "title": "$25 Off – Book Select JetBlue Vacations Today (Special Restrictions Apply)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,9 +134,9 @@
       "badgeSub": "OFF",
       "title": "$50 Off Flights Plus Hotel (Minimum Order: $1000) at JetBlue Vacations",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -166,9 +144,9 @@
       "type": "deal",
       "badge": "$300",
       "badgeSub": "OFF",
-      "title": "$300 Off Palladium Hotel Group Packages (minimum Order $3,000) (limited Time Only and Exclusions ...",
+      "title": "$300 Off – Palladium Hotel Group Packages (Min Order $3,000). Exclusions Apply",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "$600 Off Bundle Flights More Hotel to Grand Palladium Hotels and Resorts (minimum Order $5, 000) ...",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,9 +170,9 @@
       "badgeSub": "OFF",
       "title": "Enjoy $300 Off Your Order at JetBlue Vacations",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -202,9 +180,9 @@
       "type": "deal",
       "badge": "$75",
       "badgeSub": "OFF",
-      "title": "$75 Off Your Order",
+      "title": "$75 Off - Grab $75 Off Your Order Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -214,9 +192,9 @@
       "type": "deal",
       "badge": "$300",
       "badgeSub": "OFF",
-      "title": "Take $300 Off Your Order",
+      "title": "$300 Off – Discount Applied to Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -226,11 +204,23 @@
       "type": "deal",
       "badge": "$200",
       "badgeSub": "OFF",
-      "title": "Score $200 Off Your Purchase",
+      "title": "$200 Off Your Purchase Promotion",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "jetblue-vacations-8883588",
+      "type": "deal",
+      "badge": "$100",
+      "badgeSub": "OFF",
+      "title": "$100 Off – Book Your JetBlue Vacations Trip Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -238,23 +228,23 @@
       "type": "deal",
       "badge": "$450",
       "badgeSub": "OFF",
-      "title": "Score $450 Off Your Order w/ Promo Code",
+      "title": "$450 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "jetblue-vacations-8883585",
+      "id": "jetblue-vacations-8883586",
       "type": "deal",
-      "badge": "$400",
+      "badge": "$300",
       "badgeSub": "OFF",
-      "title": "Receive $400 Off at JetBlue Vacations Checkout",
+      "title": "$300 Off Your JetBlue Vacations Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -262,35 +252,23 @@
       "type": "deal",
       "badge": "$250",
       "badgeSub": "OFF",
-      "title": "$250 Off $4+ With JetBlue Vacations Coupon",
+      "title": "$250 Off – Book JetBlue Vacations With a Coupon on $4+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "jetblue-vacations-8332267",
+      "id": "jetblue-vacations-8883583",
       "type": "deal",
-      "badge": "$50",
+      "badge": "$1000",
       "badgeSub": "OFF",
-      "title": "Get $50 Off Flights + Hotel — Book Now on Orders of $1000 at JetBlue Vacations",
+      "title": "$1,000 Off JetBlue Vacations Bookings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "jetblue-vacations-8332268",
-      "type": "deal",
-      "badge": "$150",
-      "badgeSub": "OFF",
-      "title": "$150 Off Flights Plus Hotel With JetBlue Vacations — Save More, Travel Easy (Minimum Purchase $0)",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -298,9 +276,9 @@
       "type": "deal",
       "badge": "$75",
       "badgeSub": "OFF",
-      "title": "Get $75 Off Your Purchase of Curacao Flights and Hotel Stays",
+      "title": "$75 Off Curacao Flights and Hotel Stays",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -310,9 +288,9 @@
       "type": "deal",
       "badge": "$500",
       "badgeSub": "OFF",
-      "title": "Receive $500 Off Your Curacao Flight & Hotel Booking",
+      "title": "$500 Off – Book Your Curacao Flight & Hotel Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -322,9 +300,9 @@
       "type": "deal",
       "badge": "$150",
       "badgeSub": "OFF",
-      "title": "Take $150 Off Your Curacao Flight & Hotel Booking",
+      "title": "$150 Off Curacao Flight and Hotel Booking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -334,9 +312,9 @@
       "type": "deal",
       "badge": "$200",
       "badgeSub": "OFF",
-      "title": "JetBlue Vacations Promo Code: Get $200 Off Flights and Cruise Packages $3000+",
+      "title": "$200 Off – Save on JetBlue Vacations Flights and Cruise Packages $3000+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -346,9 +324,9 @@
       "type": "deal",
       "badge": "$500",
       "badgeSub": "OFF",
-      "title": "Get $500 Off $6000+ at JetBlue Vacations",
+      "title": "$500 Off – Book JetBlue Vacations $6,000+ Packages Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -358,9 +336,9 @@
       "type": "deal",
       "badge": "$500",
       "badgeSub": "OFF",
-      "title": "Take $500 Off Grand Cayman Flights & Hotel Stay",
+      "title": "$500 Off – Save on Your Grand Cayman Flight and Hotel Stay",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -370,9 +348,9 @@
       "type": "deal",
       "badge": "$300",
       "badgeSub": "OFF",
-      "title": "Get $300 Off Your Grand Cayman Flight + Hotel Booking",
+      "title": "$300 Off – Save on Your Grand Cayman Flight + Hotel Booking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -382,9 +360,9 @@
       "type": "deal",
       "badge": "$100",
       "badgeSub": "OFF",
-      "title": "Enjoy $100 Off Your Grand Cayman Flight + Hotel at JetBlue Vacations",
+      "title": "$100 Off – Book Your Grand Cayman Flight + Hotel With JetBlue Vacations",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -394,31 +372,7 @@
       "type": "deal",
       "badge": "$500",
       "badgeSub": "OFF",
-      "title": "$500 Off Summer Sale (Minimum Order: $7000) at JetBlue Vacations",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "jetblue-vacations-8897259",
-      "type": "deal",
-      "badge": "$300",
-      "badgeSub": "OFF",
-      "title": "$300 Off Any Flight Plus Hotel Package (Minimum Order: $5000) Book By November 3 at JetBlue Vaca ...",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "jetblue-vacations-8897258",
-      "type": "deal",
-      "badge": "$150",
-      "badgeSub": "OFF",
-      "title": "$150 Off Any Flight Plus Hotel Package (Minimum Order: $3200) at JetBlue Vacations",
+      "title": "$500 Off – Book JetBlue Vacations Now (Minimum Order: $7000)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
       "expires": "2027-01-02",
       "verified": false,
@@ -430,7 +384,7 @@
       "type": "deal",
       "badge": "$50",
       "badgeSub": "OFF",
-      "title": "$50 Off Flights Plus Hotel (Minimum Order: $1000) at JetBlue Vacations",
+      "title": "$50 Off - Book Flights Plus Hotel Now, Min Order $1,000 at JetBlue Vacations",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
       "expires": "2027-01-02",
       "verified": false,
@@ -450,30 +404,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "jetblue-vacations-8738287",
-      "type": "deal",
-      "badge": "$150",
-      "badgeSub": "OFF",
-      "title": "$150 Off Your JetBlue Vacations Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 18,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "jetblue-vacations-8738286",
-      "type": "deal",
-      "badge": "$600",
-      "badgeSub": "OFF",
-      "title": "$600 Off – Book JetBlue Vacations on Orders $7,000+ Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "jetblue-vacations-8877917",
       "type": "deal",
       "badge": "$150",
@@ -484,18 +414,6 @@
       "verified": false,
       "uses": 3,
       "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "jetblue-vacations-8877916",
-      "type": "deal",
-      "badge": "$450",
-      "badgeSub": "OFF",
-      "title": "Save $450 – Travel Smarter on $6,500+ Flights + Hotel",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "jetblue-vacations-8877915",
@@ -510,16 +428,40 @@
       "terms": "secure it during Cyber Week with only a $49 deposit! Book by 12/7. Min. spend required. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "jetblue-vacations-8877740",
+      "id": "jetblue-vacations-8877916",
       "type": "deal",
-      "badge": "$75",
+      "badge": "$450",
       "badgeSub": "OFF",
-      "title": "$75 Off – Stretch Your Travel Budget on Flight + Hotel Packages $1,250+; Reserve with $49 Deposit",
+      "title": "Save $450 – Travel Smarter on $6,500+ Flights + Hotel",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
       "expires": "2026-12-08",
       "verified": false,
       "uses": 2,
-      "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "jetblue-vacations-8897259",
+      "type": "deal",
+      "badge": "$300",
+      "badgeSub": "OFF",
+      "title": "$300 Off - Save on Any JetBlue Vaca Flight Plus Hotel Package (Minimum Order: $5000) by November 3",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "jetblue-vacations-8897258",
+      "type": "deal",
+      "badge": "$150",
+      "badgeSub": "OFF",
+      "title": "$150 Off Any Flight Plus Hotel Package (Minimum Order: $3200) at JetBlue Vacations",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "jetblue-vacations-8877739",
@@ -534,6 +476,54 @@
       "terms": "secure it during Cyber Week with only a $49 deposit! Book by 12/7. No min. spend required. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "jetblue-vacations-8332267",
+      "type": "deal",
+      "badge": "$50",
+      "badgeSub": "OFF",
+      "title": "Get $50 Off Flights + Hotel — Book Now on Orders of $1000 at JetBlue Vacations",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "jetblue-vacations-8332268",
+      "type": "deal",
+      "badge": "$150",
+      "badgeSub": "OFF",
+      "title": "$150 Off Flights Plus Hotel With JetBlue Vacations — Save More, Travel Easy (Minimum Purchase $0)",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "jetblue-vacations-8738287",
+      "type": "deal",
+      "badge": "$150",
+      "badgeSub": "OFF",
+      "title": "$150 Off Your JetBlue Vacations Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 14,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "jetblue-vacations-8738286",
+      "type": "deal",
+      "badge": "$600",
+      "badgeSub": "OFF",
+      "title": "$600 Off – Book JetBlue Vacations on Orders $7,000+ Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "jetblue-vacations-8842902",
       "type": "deal",
       "badge": "$125",
@@ -542,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 14,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -590,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 8,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -602,31 +592,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "jetblue-vacations-8517711",
-      "type": "deal",
-      "badge": "$50",
-      "badgeSub": "OFF",
-      "title": "Take $50 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "jetblue-vacations-8517710",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "Take $25 Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for JetBlue Vacations.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

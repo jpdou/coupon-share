@@ -1,7 +1,7 @@
 {
   "slug": "worx",
   "name": "Worx",
-  "category": "Home & Living",
+  "category": "Crafts",
   "tagline": "If you're tired of juggling different batteries for every tool, Worx's PowerShare system is a game-changer—one 20V battery works across their entire lineup of 20V, 40V, and 80V tools.",
   "rating": 4.5,
   "reviews": 466,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "W",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/worx.webp",
+    "alt": "Worx logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 9,
+      "uses": 18,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "Get 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 4,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -66,15 +68,51 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "worx-8637393",
+      "id": "worx-8479518",
       "type": "deal",
-      "badge": "10%",
+      "badge": "$40",
       "badgeSub": "OFF",
-      "title": "10% Off Sitewide Across All Categories",
+      "title": "Worx Discount Code: Take $40 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
-      "expires": "2026-12-19",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "worx-8428460",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Save 20% on Any Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "worx-8884652",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Free Item Included With Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "worx-8899551",
+      "type": "deal",
+      "badge": "$40",
+      "badgeSub": "OFF",
+      "title": "$40 Off – Claim Your Worx Savings Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -85,114 +123,6 @@
       "title": "Worx Coupon: $10 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
       "expires": "2026-12-19",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "worx-8428460",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Save 20% on Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "worx-8428466",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Worx Coupon: 10% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "worx-8428465",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get 10% Off Your Order with Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "worx-8479518",
-      "type": "deal",
-      "badge": "$40",
-      "badgeSub": "OFF",
-      "title": "Worx Discount Code: Take $40 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "worx-8884652",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Item on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "worx-8428459",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Item on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "worx-8428457",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Worx Coupon: 30% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "worx-8827636",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Item on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "worx-8727405",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Treat Mom to Extra Gifts on $100+ Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
-      "expires": "2026-12-29",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -210,15 +140,63 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "worx-8899551",
+      "id": "worx-8637386",
       "type": "deal",
-      "badge": "$40",
+      "badge": "$10",
       "badgeSub": "OFF",
-      "title": "$40 Off – Claim Your Worx Savings Now",
+      "title": "$10 Off Your Order Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
-      "expires": "2027-01-02",
+      "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "worx-8428466",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Worx Coupon: 10% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "worx-8428465",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Get 10% Off Your Order with Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "worx-8428459",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Free Item on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "worx-8428457",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Worx Coupon: 30% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -230,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 10,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,6 +232,18 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
       "expires": "2026-12-27",
       "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "worx-8827636",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Free Item on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
+      "expires": "2026-12-27",
+      "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
@@ -266,7 +256,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 8,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -306,6 +296,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "worx-8727405",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Treat Mom to Extra Gifts on $100+ Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "worx-8727404",
       "type": "deal",
       "badge": "10%",
@@ -338,7 +340,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "worx-8637393",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Sitewide Across All Categories",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 16,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -445,30 +459,6 @@
       "title": "Worx Offer: 10% Off Your Cart",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
       "expires": "2026-12-19",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "worx-8637386",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off Your Order Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "worx-8518928",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift on Your Purchase at Worx",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Worx.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

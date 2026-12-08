@@ -1,7 +1,7 @@
 {
   "slug": "repair-clinic",
   "name": "RepairClinic",
-  "category": "RepairClinic",
+  "category": "Other",
   "tagline": "RepairClinic is your trusted source for appliance parts and repair expertise, offering over 4 million parts to support your DIY projects.",
   "rating": 4.5,
   "reviews": 486,
@@ -13,9 +13,24 @@
   "returns": "365-day returns",
   "logo": {
     "text": "R",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/repair-clinic.webp",
+    "alt": "RepairClinic logo"
   },
   "offers": [
+    {
+      "id": "repair-clinic-7992280",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Claim 10% Off Storewide at RepairClinic Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for RepairClinic.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "repair-clinic-7354088",
       "type": "deal",
@@ -24,19 +39,6 @@
       "title": "Claim Your Free Gift Storewide at RepairClinic",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for RepairClinic.",
       "expires": "2026-12-22",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "repair-clinic-7992280",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Claim 10% Off Storewide at RepairClinic Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for RepairClinic.",
-      "expires": "2027-01-01",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

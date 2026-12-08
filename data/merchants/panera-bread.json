@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "PB",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/panera-bread.jpg",
+    "alt": "Panera Bread logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 49,
+      "uses": 40,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 36,
+      "uses": 29,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 21,
+      "uses": 26,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,31 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 14,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "panera-bread-8698903",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "$5 Off – Members on Online Orders $10+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 12,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "panera-bread-8381526",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Order with Panera Bread Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +76,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "panera-bread-8381526",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Order with Panera Bread Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -110,7 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 5,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -130,9 +120,9 @@
       "type": "deal",
       "badge": "$5",
       "badgeSub": "OFF",
-      "title": "Black Friday Sale! Sip Club For $5/Month",
+      "title": "$5/Month – Join Sip Club During the Black Friday Sale",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -142,69 +132,45 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Your Order with Panera Bread Code",
+      "title": "15% Off – Order From Panera Bread Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "panera-bread-8420759",
+      "id": "panera-bread-8698909",
       "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "$20 Off Your Purchase",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Free Delivery — No Minimum Required",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-26",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "panera-bread-8258652",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Get 15% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "panera-bread-8478349",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "$20 Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "panera-bread-7992793",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "panera-bread-7992794",
+      "id": "panera-bread-8698903",
       "type": "deal",
       "badge": "$5",
       "badgeSub": "OFF",
-      "title": "Buy 1 Get 1 For $5 Entrees",
+      "title": "$5 Off – Members on Online Orders $10+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "panera-bread-7992795",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 Off Unlimited Sip Club Subscription",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,7 +182,103 @@
       "badgeSub": "OFF",
       "title": "$5 Off Unlimited Sip Club Monthly Membership (Use Vpn Members Only) at Panera Bread",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "panera-bread-8698908",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Get Free Delivery Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "panera-bread-8258652",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Get 15% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "panera-bread-8420759",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "$20 Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "panera-bread-8478349",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "$20 Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "panera-bread-8478348",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 Off Orders $10+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "panera-bread-7992793",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "panera-bread-7992794",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "Buy 1 Get 1 For $5 Entrees",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 15,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "panera-bread-8898267",
+      "type": "deal",
+      "badge": "$3",
+      "badgeSub": "OFF",
+      "title": "$3 for 1 Month – Enjoy Select Panera Bread Favorites",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -230,55 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "panera-bread-8518172",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Save 25% on One Year Sips Club Subscription",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "panera-bread-7992795",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "$5 Off Unlimited Sip Club Subscription",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "panera-bread-8478348",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "$5 Off Orders $10+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 12,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "panera-bread-8898267",
-      "type": "deal",
-      "badge": "$3",
-      "badgeSub": "OFF",
-      "title": "$3 for 1 Month – Enjoy Select Panera Bread Favorites",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 4,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 5,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,31 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 15,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "panera-bread-8698909",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Delivery — No Minimum Required",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "panera-bread-8698908",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Get Free Delivery Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 2,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 8,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Panera Bread.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "TB",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/the-bar.webp",
+    "alt": "The Bar logo"
   },
   "offers": [
     {
@@ -23,11 +25,35 @@
       "badgeSub": "OFF",
       "title": "10% Off (Storewide) at The Bar",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Bar.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "the-bar-8846569",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide at The Bar – Save on Every Find",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Bar.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "the-bar-7351184",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Select Items at The Bar",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Bar.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "the-bar-8902173",
@@ -38,31 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Bar.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "the-bar-8846569",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at The Bar",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Bar.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "the-bar-7351184",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Select Items at The Bar",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Bar.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 23,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

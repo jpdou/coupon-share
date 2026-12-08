@@ -1,58 +1,23 @@
 {
   "slug": "threadless",
   "name": "Threadless",
-  "category": "Fashion",
-  "tagline": "Threadless is a Chicago-based platform where independent artists sell custom-designed apparel, home decor, and accessories, and right now, the Summer Sale has standard tees starting at just $14 and Extra Soft Tees for $17.",
+  "category": "Womens Athletic Leisure",
+  "tagline": "Select tees at Threadless are $13, and that's the headline deal worth knowing before you add anything to your cart.",
   "rating": 4.5,
   "reviews": 432,
-  "about": "Threadless is a Chicago-based platform where independent artists sell custom-designed apparel, home decor, and accessories, and right now, the Summer Sale has standard tees starting at just $14 and Extra Soft Tees for $17. Every item is printed to order, so you're getting something genuinely unique, not mass-produced. Pair that with a 10% welcome discount when you sign up for emails and a 25% student discount through Student Beans, and there are real savings stacked up before you even hit checkout.",
+  "about": "Select tees at Threadless are $13, and that's the headline deal worth knowing before you add anything to your cart. Seasonal sale prices are marked right on the product listings, so you can see the markdown at a glance. Every design comes from the creator community and is made to order, which means you're getting something you won't spot on a hundred other chests. Pick a favorite, check the sale tag, and go.",
   "website": "threadless.com",
   "websiteUrl": "https://www.threadless.com",
   "founded": 0,
-  "shipping": "Free Shipping Storewide",
+  "shipping": "Free Shipping on All Threadless Orders",
   "returns": "",
   "logo": {
     "text": "T",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/threadless.webp",
+    "alt": "Threadless logo"
   },
   "offers": [
-    {
-      "id": "threadless-8884502",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take Extra 20% Off Any Item",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "threadless-8648123",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off $20+ Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "threadless-8884503",
-      "type": "deal",
-      "badge": "$55",
-      "badgeSub": "OFF",
-      "title": "Black Friday Sale! 5 Tees For $55",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
     {
       "id": "threadless-8426256",
       "type": "deal",
@@ -60,21 +25,22 @@
       "badgeSub": "OFF",
       "title": "20% Off Your Purchase for Instant Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
-      "id": "threadless-8899164",
+      "id": "threadless-8826333",
       "type": "deal",
-      "badge": "20%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "20% Off - Refresh Your Look with Eyesore Items from Threadless",
+      "title": "Score Up to 15% Off Your Order w/ Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,9 +50,33 @@
       "badgeSub": "SHIPPING",
       "title": "Get Free Shipping Storewide at Threadless Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "threadless-8884503",
+      "type": "deal",
+      "badge": "$55",
+      "badgeSub": "OFF",
+      "title": "5 Tees for $55 – Refresh Your Tee Collection This Black Friday",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "threadless-8899164",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off - Refresh Your Look with Eyesore Items from Threadless",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,33 +86,9 @@
       "badgeSub": "OFF",
       "title": "$5 Off Storewide (Must Order Minimum Purchase: $0) at Threadless",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "threadless-8426247",
-      "type": "deal",
-      "badge": "$12",
-      "badgeSub": "OFF",
-      "title": "Threadless Promo Code: $12 Off At Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "threadless-8826330",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Get tees for just $10 by adding this Threadless code.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "5% Off Your Threadless Order — Save on Unique Tees",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +110,7 @@
       "badgeSub": "OFF",
       "title": "Up to 15% Off Your Order with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "10% Off When You Spend $75 or More",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,9 +134,21 @@
       "badgeSub": "OFF",
       "title": "Save 10% on Your Threadless Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "threadless-8884502",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Extra 20% Off Any Item You Love",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "Get $10 Tees Now with Threadless Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,9 +170,21 @@
       "badgeSub": "OFF",
       "title": "20% Off Threadless: Refresh Your Wardrobe Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "threadless-8426247",
+      "type": "deal",
+      "badge": "$12",
+      "badgeSub": "OFF",
+      "title": "Threadless Promo Code: $12 Off At Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "$25 Off Any Order Sitewide of $100+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "$12 Off: Threadless Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,9 +218,9 @@
       "badgeSub": "OFF",
       "title": "Take $11 Off Any Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -240,7 +230,7 @@
       "badgeSub": "OFF",
       "title": "$10 Off Any Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -254,7 +244,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -315,6 +305,18 @@
       "expires": "2026-12-27",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "threadless-8826330",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "Get tees for just $10 by adding this Threadless code.",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -342,18 +344,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "threadless-8826333",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Score Up to 15% Off Your Order w/ Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "threadless-8826328",
       "type": "deal",
       "badge": "$12",
@@ -374,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 6,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -430,11 +420,11 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Free Shipping Storewide at Threadless",
+      "title": "Free Shipping on All Threadless Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 6,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -459,6 +449,18 @@
       "expires": "2026-12-21",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "threadless-8648123",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off $20+ Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 27,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 27,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 13,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +568,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Threadless.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

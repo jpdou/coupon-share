@@ -1,7 +1,7 @@
 {
   "slug": "squarespace",
   "name": "Squarespace",
-  "category": "Internet",
+  "category": "Electronics",
   "tagline": "Squarespace is throwing you a bone with 20% off new website plans — and honestly, their all-in-one platform was already pretty sweet.",
   "rating": 4.5,
   "reviews": 465,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "S",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/squarespace.webp",
+    "alt": "Squarespace logo"
   },
   "offers": [
     {
@@ -21,25 +23,13 @@
       "type": "deal",
       "badge": "55%",
       "badgeSub": "OFF",
-      "title": "Get 55% Off a New Annual Website Subscription at Squarespace",
+      "title": "55% Off – Launch Your Website With an Annual Squarespace Subscription",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Squarespace.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "squarespace-8844373",
-      "type": "deal",
-      "badge": "55%",
-      "badgeSub": "OFF",
-      "title": "Get 55% Off a New Annual Website Subscription at Squarespace",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Squarespace.",
-      "expires": "2027-01-01",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "squarespace-8770011",
@@ -50,8 +40,20 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Squarespace.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 1,
+      "uses": 10,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
+    },
+    {
+      "id": "squarespace-8844373",
+      "type": "deal",
+      "badge": "55%",
+      "badgeSub": "OFF",
+      "title": "55% Off – Launch Your Website With an Annual Squarespace Subscription",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Squarespace.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 9,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]
 }

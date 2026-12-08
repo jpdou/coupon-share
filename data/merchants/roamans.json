@@ -13,7 +13,9 @@
   "returns": "60-day returns",
   "logo": {
     "text": "R",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/roamans.gif",
+    "alt": "Roaman's logo"
   },
   "offers": [
     {
@@ -23,11 +25,23 @@
       "badgeSub": "OFF",
       "title": "50% Off With Roaman's Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 9,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "roamans-8898591",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop Roaman's Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "roamans-8614896",
@@ -38,19 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-7990103",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off Storewide at Roaman's",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +62,9 @@
       "badgeSub": "OFF",
       "title": "40% Off – Save Big on Everything You Love",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,79 +74,7 @@
       "badgeSub": "OFF",
       "title": "Extra 25% Off Single Over $25 Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-7350713",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Storewide at Roaman's",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-8075254",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide (minimum Order $25) at Roaman's",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-7350721",
-      "type": "deal",
-      "badge": "60%",
-      "badgeSub": "OFF",
-      "title": "60% Off Storewide (minimum Order $150) at Roaman's",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-7350717",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "$15 Off Storewide (Minimum Order: $50) at Roaman's",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-8775635",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Your Purchase with Roaman's Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-8844033",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take Up to 20% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2026-12-28",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,9 +86,33 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide (minimum Order $50) at Roaman's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "roamans-7350713",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Storewide at Roaman's",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "roamans-8075254",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide (minimum Order $25) at Roaman's",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,9 +122,21 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide (Minimum Order: $25) at Roaman's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "roamans-7350721",
+      "type": "deal",
+      "badge": "60%",
+      "badgeSub": "OFF",
+      "title": "60% Off Storewide (minimum Order $150) at Roaman's",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,9 +146,33 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at Roaman's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "roamans-7990103",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off Storewide at Roaman's",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 11,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "roamans-7350717",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "$15 Off Storewide (Minimum Order: $50) at Roaman's",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "30% Off Storewide (Minimum Order: $50) at Roaman's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "50% Off Storewide at Roaman's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "30% Off Storewide at Roaman's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,7 +218,7 @@
       "badgeSub": "OFF",
       "title": "50% Off Storewide at Roaman's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -240,7 +230,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at Roaman's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -252,7 +242,7 @@
       "badgeSub": "OFF",
       "title": "$25 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -264,33 +254,9 @@
       "badgeSub": "OFF",
       "title": "Roaman's Promo Code: Up to 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-8775634",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping on $69+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-8775633",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping Of Coat, Boot & Sweater Orders At Roaman's",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -300,7 +266,7 @@
       "badgeSub": "OFF",
       "title": "Take $20 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -312,7 +278,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -324,9 +290,9 @@
       "badgeSub": "OFF",
       "title": "Take Up to 20% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -336,9 +302,9 @@
       "badgeSub": "OFF",
       "title": "Roaman's Promo Code: Up to 40% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -346,23 +312,11 @@
       "type": "deal",
       "badge": "$15",
       "badgeSub": "OFF",
-      "title": "Roaman's Discount Code: $15 Off Any Purchase",
+      "title": "$15 Off Any Purchase at Roaman's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-8775632",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Spend $75, Get a Free Gift",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -370,9 +324,9 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Roaman's Coupon Code: Take 20% Off Any Purchase",
+      "title": "20% Off – Shop Any Purchase at Roaman's Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -384,9 +338,9 @@
       "badgeSub": "OFF",
       "title": "Get 25% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -394,9 +348,9 @@
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
-      "title": "Roaman's Coupon: 40% Off Your Order",
+      "title": "40% Off – Roaman's Order Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -408,7 +362,7 @@
       "badgeSub": "OFF",
       "title": "Up to 35% Off with Roaman's Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -418,9 +372,9 @@
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
-      "title": "Roaman's Promo Code: 40% Off Any Purchase",
+      "title": "40% Off Any Purchase – Shop Roaman's Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -430,9 +384,9 @@
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
-      "title": "40% Off Your Purchase Using Promo Code",
+      "title": "40% Off Your Purchase for More Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -442,9 +396,9 @@
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
-      "title": "40% Off Your Order",
+      "title": "40% Off – Place Your Order Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -456,7 +410,7 @@
       "badgeSub": "OFF",
       "title": "40% Off – Shop Now and Save Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -468,9 +422,9 @@
       "badgeSub": "OFF",
       "title": "50% Off – Cut Your Roaman's Order Cost in Half",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -480,9 +434,9 @@
       "badgeSub": "OFF",
       "title": "Roaman's Discount Code: 50% Off Any Order Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -492,7 +446,7 @@
       "badgeSub": "OFF",
       "title": "Save 50% on Your Purchase Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -504,77 +458,17 @@
       "badgeSub": "OFF",
       "title": "Get 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "roamans-8898601",
+      "id": "roamans-8898593",
       "type": "deal",
-      "badge": "25%",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "25% Off – Save More On Single Orders Over $25",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-8898600",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off - Roaman's Storewide Offer (Minimum Order $50)",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-8898599",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Upgrade Comfort and Style with Roaman's",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-8898598",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Shop Roaman's Storewide Now (Min Order $25)",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-8898597",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off - Refresh Your Wardrobe at Roaman's (Min Order $25)",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-8898596",
-      "type": "deal",
-      "badge": "60%",
-      "badgeSub": "OFF",
-      "title": "60% Off – Shop Roaman's Now (Min Order $150)",
+      "title": "30% Off – Shop Roaman's Storewide Now (Min Order $50)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
       "expires": "2027-01-02",
       "verified": false,
@@ -594,6 +488,30 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "roamans-8898592",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off – Shop Roaman's Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "roamans-8898597",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off - Refresh Your Wardrobe at Roaman's (Min Order $25)",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "roamans-8898594",
       "type": "deal",
       "badge": "$15",
@@ -606,35 +524,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "roamans-8898593",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off – Shop Roaman's Storewide Now (Min Order $50)",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-8898592",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off – Shop Roaman's Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-8898591",
+      "id": "roamans-8898599",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off – Shop Roaman's Now",
+      "title": "20% Off – Upgrade Comfort and Style with Roaman's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
       "expires": "2027-01-02",
       "verified": false,
@@ -642,27 +536,99 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "roamans-8854223",
+      "id": "roamans-8898596",
       "type": "deal",
-      "badge": "50%",
+      "badge": "60%",
       "badgeSub": "OFF",
-      "title": "Grab Cozy Cyber Monday Deals on Sleepwear and Robes - 50% Off at Roaman's",
+      "title": "60% Off – Shop Roaman's Now (Min Order $150)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2026-12-07",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "roamans-8898598",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Shop Roaman's Storewide Now (Min Order $25)",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "roamans-8898601",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Save More On Single Orders Over $25",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "roamans-8854222",
+      "id": "roamans-8898600",
       "type": "deal",
-      "badge": "50%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Shop Cyber Monday at Roaman's and Save 50% Sitewide",
+      "title": "20% Off - Roaman's Storewide Offer (Minimum Order $50)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2026-12-07",
+      "expires": "2027-01-02",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "roamans-8775635",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Your Purchase with Roaman's Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "roamans-8775634",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping on $69+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "roamans-8775633",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping Of Coat, Boot & Sweater Orders At Roaman's",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "roamans-8775632",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Spend $75, Get a Free Gift",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -670,11 +636,23 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Get 25% Off Your Order",
+      "title": "25% Off – Place Your Order Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "roamans-8844033",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Up to 20% Off – Savings on Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -682,11 +660,11 @@
       "type": "deal",
       "badge": "50%",
       "badgeSub": "OFF",
-      "title": "50% Off Storewide at Roaman's",
+      "title": "50% Off Storewide at Roaman's for Savings on Every Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -710,7 +688,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -722,7 +700,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -734,7 +712,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -746,7 +724,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -758,7 +736,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -770,7 +748,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -782,7 +760,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -794,7 +772,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 18,
+      "uses": 16,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -926,7 +904,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -986,7 +964,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -1093,54 +1071,6 @@
       "title": "Extra 40% Off In-Stock Merchandise at Roaman's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-8518349",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Roaman's Discount Code: 50% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-8518348",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "Save 45% on Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-8518347",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Roaman's Coupon Code: 40% Off Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "roamans-8518346",
-      "type": "deal",
-      "badge": "$75",
-      "badgeSub": "OFF",
-      "title": "Free Delivery when Spending $75+ w/ Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Roaman's.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

@@ -1,7 +1,7 @@
 {
   "slug": "lenovo-ca",
   "name": "Lenovo CA",
-  "category": "Electronics",
+  "category": "Laptops",
   "tagline": "Lenovo Canada turns every tech purchase into future savings with their MyLenovo Rewards program.",
   "rating": 4.5,
   "reviews": 479,
@@ -13,7 +13,9 @@
   "returns": "14-day returns",
   "logo": {
     "text": "LC",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/lenovo-ca.webp",
+    "alt": "Lenovo CA logo"
   },
   "offers": [
     {
@@ -25,9 +27,21 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "lenovo-ca-8560901",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Take 5% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "lenovo-ca-8715710",
@@ -38,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +112,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -110,7 +124,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -122,7 +136,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,7 +148,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -143,18 +157,6 @@
       "badge": "50%",
       "badgeSub": "OFF",
       "title": "Lenovo Coupon Code: Up to 50% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 10,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-ca-8560901",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Take 5% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-15",
       "verified": false,
@@ -182,7 +184,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -194,7 +196,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-13",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -218,7 +220,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-13",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -230,7 +232,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-13",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -242,7 +244,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-12",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +256,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-12",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-12",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-12",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,67 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
       "expires": "2026-12-12",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-ca-8517864",
-      "type": "deal",
-      "badge": "37%",
-      "badgeSub": "OFF",
-      "title": "37% Off Yoga 7i 2 In 1 16 Intel at Lenovo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-ca-8517863",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off Storewide at Lenovo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-ca-8517862",
-      "type": "deal",
-      "badge": "14%",
-      "badgeSub": "OFF",
-      "title": "14% Off Logitech C920s Hd Pro Webcam at Lenovo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-ca-8517861",
-      "type": "deal",
-      "badge": "43%",
-      "badgeSub": "OFF",
-      "title": "43% Off Ideapad Slim 3x 15 Snapdragon at Lenovo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lenovo-ca-8517860",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Extra 5% Off with Lenovo Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lenovo CA.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

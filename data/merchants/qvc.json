@@ -9,11 +9,13 @@
   "website": "qvc.com",
   "websiteUrl": "https://www.qvc.com",
   "founded": 1987,
-  "shipping": "Free Shipping on Everything & Take $20 off $40—code",
+  "shipping": "Free Shipping on Your Order for No Delivery Fees",
   "returns": "",
   "logo": {
     "text": "Q",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/qvc.webp",
+    "alt": "QVC logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
       "expires": "2100-01-01",
       "verified": true,
-      "uses": 105,
+      "uses": 61,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 71,
+      "uses": 53,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 324,
+      "uses": 167,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 152,
+      "uses": 93,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -70,24 +72,12 @@
       "type": "deal",
       "badge": "$30",
       "badgeSub": "OFF",
-      "title": "Qvc Promo Code: $30 Off Your Order",
+      "title": "$30 Off – Save on Your Qvc Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 73,
+      "uses": 44,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "qvc-8881059",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "Free Shipping on Everything & Take $20 off $40—code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2026-12-06",
-      "verified": false,
-      "uses": 160,
-      "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
     },
     {
       "id": "qvc-8561549",
@@ -98,7 +88,43 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 47,
+      "uses": 31,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "qvc-8843979",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "$20 Off – Place an Order of $40 or More Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 21,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "qvc-8884137",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop One Item at QVC",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 17,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "qvc-8898524",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Members Save Storewide at QVC (Min $30)",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -110,31 +136,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 20,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "qvc-8884137",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take 20% Off One Item at QVC",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 18,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "qvc-8843979",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "$20 Off Any Order of $40 or More",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 14,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,21 +146,69 @@
       "badgeSub": "OFF",
       "title": "Save $25 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 12,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "qvc-8898524",
+      "id": "qvc-8561548",
       "type": "deal",
-      "badge": "15%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "15% Off – Members Save Storewide at QVC (Min $30)",
+      "title": "Enjoy 20% Off Your Purchase at QVC",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-15",
       "verified": false,
-      "uses": 8,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "qvc-8898522",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop One Item Now in the QVC Mobile App",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "qvc-8561546",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Your Purchase with QVC Coupon Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "qvc-8422086",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Take 20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "qvc-8823961",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Up to 25% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,9 +218,45 @@
       "badgeSub": "OFF",
       "title": "20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 8,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "qvc-8561547",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "Qvc Discount Code: $10 Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "qvc-8843980",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off at QVC",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "qvc-8843977",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Save 15% on Your Purchase With a Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -182,151 +268,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 8,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "qvc-8898522",
+      "id": "qvc-8716021",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off – Shop One Item Now in the QVC Mobile App",
+      "title": "20% Off – Keep More on Every Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-26",
       "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "qvc-8843977",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Get 15% Off Using This Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "qvc-8898523",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off – Save on Any Storewide Order of $100 or More, Members Only at QVC",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "qvc-8843980",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off With This QVC Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "qvc-8906066",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off QVC's Best Proprietary Brands - Max $25 Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 4,
-      "terms": "New customers only. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
-    },
-    {
-      "id": "qvc-8823961",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Up to 25% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "qvc-8898525",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off – Members-Only Storewide Offer at QVC, Max 25 Items Per Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "qvc-8806040",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "New to QVC? Save $20 Off Your $40+ Order During Cyber Monday Deals",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "qvc-8738512",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off — Shop Now and Save on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "qvc-8614852",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off MAX $25 Fashion, Shoe, & Acc",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. This promo code is available for a limited time, starting on 11/17/26 at 12:00am ET and ending 11/30/26 at 11:59pm ET. This promo code may be used toward your first Fashion, Shoe, or Accessory purchase from QVC® and applied using standard checkout. This promo code may be used for merchandise only, excluding gift card purchases, Birkenstock, Dyson, jewelry items, and does not apply to purchases made on QVC+ and HSN+, at QVC or HSN retail locations, or when using Speed Buy® functionality. This promo code may not be redeemed for cash and may not be used as payment on your QCard® or HSN Card account. Maximum savings of $20. The promo code is not transferable. Valid for new customers only. Employees of QVC or any of its affiliates are not eligible for this offer. Limit of one promo code per order. Valid for one use only. Cannot be reused for cancelled or returned orders. QVC reserves the right to change or discontinue this program at any time, without prior notification. If any provision of these terms shall be unlawful or unenforceable, then that provision shall be deemed severable from the terms and shall not affect the validity or enforceability of any other provisions of the terms. Other restrictions may apply."
-    },
-    {
-      "id": "qvc-8561548",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 20% Off Your Purchase at QVC",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "qvc-8898526",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Save More on Cyber Sale Purchases with Your QCard",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -336,7 +290,7 @@
       "badgeSub": "OFF",
       "title": "30% Off – Big Savings on Your First QVC Order Over $60 (Members Only)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -348,10 +302,46 @@
       "badgeSub": "OFF",
       "title": "Save $10 Off at QVC With Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. This promo code is only available for a limited time. This promo code may be used toward your second purchase from QVC® and applied using standard checkout at QVC.com. This promo code may be used for merchandise only, excluding gift card purchases, charitable donations, Birkenstock, Dyson, video games, and video game accessories. This promo code may not be redeemed for cash and may not be used as payment on your QCard®, HSN Card or Zulily credit card account. The promo code is not valid at any QVC retail location and cannot be applied using Speed Buy® functionality. The promo code will be applied to your total transaction amount at checkout. Discount only applies to the first shipment of Auto-Delivery items. A minimum merchandise purchase of $25 USD, excluding shipping, handling, and applicable tax, is required. The promo code is not transferable. Valid for select customers only. Limit of one promo code per transaction. Valid for one use only. Cannot be reused for cancelled or returned orders. If QVC determines that any purchase violated the terms of this offer, then QVC will be entitled to void the promo code issued in connection with such purchase without notice. Auto-Delivery customers are only eligible for one promo code. No additional promo codes will be sent in connection with any subsequent Auto-Delivery shipments. Offer not valid for items ordered on Waitlist. Auto-Delivery items and Advance Order items that are not ordered during the Promotional Period, but subsequently ship during the Promotional Period, are not eligible for this offer. QVC reserves the right to change or discontinue this program at any time, without prior notification. If any provision of these terms shall be unlawful or unenforceable, then that provision shall be deemed severable from the terms and shall not affect the validity or enforceability of any other provisions of the terms. Other restrictions may apply."
+    },
+    {
+      "id": "qvc-8754484",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off - Shop QVC Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "qvc-8738512",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off — Shop Now and Save on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "qvc-8614850",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "$20 Off $60 Beauty, Apparel, Home",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. This promo code is available for a limited time, starting on 11/01/26 at 12:00am ET and ending 11/30/26 at 11:59pm ET. This promo code may be used toward your second Beauty, Fashion, or Home purchase from QVC® and applied using standard checkout. This promo code may be used for merchandise only, excluding gift card purchases, charitable contributions, Birkenstock, Kitchen, Dyson, video games, and video game accessories. This promo code may not be redeemed for cash and may not be used as payment on your QCard® or HSN Card account. The promo code will be applied to the highest priced qualifying item in your order. Discount only applies to the first shipment of Auto-Delivery items. Minimum purchase of $60.00 US, excluding shipping, handling, and applicable tax, is required. The promo code is not transferable. Valid for select customers only. Employees of QVC or any of its affiliates are not eligible for this offer. Limit of one promo code per order. Valid for one use only. Cannot be reused for cancelled or returned orders. QVC reserves the right to change or discontinue this program at any time, without prior notification. If any provision of these terms shall be unlawful or unenforceable, then that provision shall be deemed severable from the terms and shall not affect the validity or enforceability of any other provisions of the terms. Other restrictions may apply."
     },
     {
       "id": "qvc-8636856",
@@ -378,15 +368,39 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "qvc-8898526",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Save More on Cyber Sale Purchases with Your QCard",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "qvc-8422091",
       "type": "deal",
       "badge": "$10",
       "badgeSub": "OFF",
       "title": "$10 Off Your 1st Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "qvc-8898523",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – Save on Any Storewide Order of $100 or More, Members Only at QVC",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -396,7 +410,7 @@
       "badgeSub": "OFF",
       "title": "$15 Off – Grab Storewide Savings Today, New Customers Only at QVC",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -404,25 +418,13 @@
     {
       "id": "qvc-8843981",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping on Your Order",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Enjoy Your Order Without Shipping Costs",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 17,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "qvc-8422086",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take 20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
+      "uses": 16,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -432,21 +434,33 @@
       "badgeSub": "OFF",
       "title": "20% Off – New Customers, Shop QVC Beauty Orders $25+ Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "qvc-8754484",
+      "id": "qvc-8906066",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off - Shop QVC Now",
+      "title": "20% Off QVC's Best Proprietary Brands - Max $25 Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 4,
+      "terms": "New customers only. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
+    },
+    {
+      "id": "qvc-8898525",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – Members-Only Storewide Offer at QVC, Max 25 Items Per Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 14,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 12,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -474,18 +488,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "qvc-8716021",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Keep More on Every Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 18,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "qvc-8614854",
       "type": "deal",
       "badge": "$10",
@@ -494,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -510,6 +512,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "qvc-8614852",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off MAX $25 Fashion, Shoe, & Acc",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. This promo code is available for a limited time, starting on 11/17/26 at 12:00am ET and ending 11/30/26 at 11:59pm ET. This promo code may be used toward your first Fashion, Shoe, or Accessory purchase from QVC® and applied using standard checkout. This promo code may be used for merchandise only, excluding gift card purchases, Birkenstock, Dyson, jewelry items, and does not apply to purchases made on QVC+ and HSN+, at QVC or HSN retail locations, or when using Speed Buy® functionality. This promo code may not be redeemed for cash and may not be used as payment on your QCard® or HSN Card account. Maximum savings of $20. The promo code is not transferable. Valid for new customers only. Employees of QVC or any of its affiliates are not eligible for this offer. Limit of one promo code per order. Valid for one use only. Cannot be reused for cancelled or returned orders. QVC reserves the right to change or discontinue this program at any time, without prior notification. If any provision of these terms shall be unlawful or unenforceable, then that provision shall be deemed severable from the terms and shall not affect the validity or enforceability of any other provisions of the terms. Other restrictions may apply."
+    },
+    {
       "id": "qvc-8614851",
       "type": "deal",
       "badge": "15%",
@@ -518,43 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "qvc-8614850",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "$20 Off $60 Beauty, Apparel, Home",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. This promo code is available for a limited time, starting on 11/01/26 at 12:00am ET and ending 11/30/26 at 11:59pm ET. This promo code may be used toward your second Beauty, Fashion, or Home purchase from QVC® and applied using standard checkout. This promo code may be used for merchandise only, excluding gift card purchases, charitable contributions, Birkenstock, Kitchen, Dyson, video games, and video game accessories. This promo code may not be redeemed for cash and may not be used as payment on your QCard® or HSN Card account. The promo code will be applied to the highest priced qualifying item in your order. Discount only applies to the first shipment of Auto-Delivery items. Minimum purchase of $60.00 US, excluding shipping, handling, and applicable tax, is required. The promo code is not transferable. Valid for select customers only. Employees of QVC or any of its affiliates are not eligible for this offer. Limit of one promo code per order. Valid for one use only. Cannot be reused for cancelled or returned orders. QVC reserves the right to change or discontinue this program at any time, without prior notification. If any provision of these terms shall be unlawful or unenforceable, then that provision shall be deemed severable from the terms and shall not affect the validity or enforceability of any other provisions of the terms. Other restrictions may apply."
-    },
-    {
-      "id": "qvc-8561547",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Qvc Discount Code: $10 Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 64,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "qvc-8561546",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Your Purchase with QVC Coupon Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 40,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,19 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "qvc-8518279",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Get Free Delivery on Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for QVC.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 16,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

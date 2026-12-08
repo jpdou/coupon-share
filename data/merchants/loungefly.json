@@ -1,7 +1,7 @@
 {
   "slug": "loungefly",
   "name": "Loungefly",
-  "category": "Travel",
+  "category": "Luggage",
   "tagline": "Loungefly's all about officially licensed fandom accessories featuring Disney, Star Wars, anime, and pop culture characters.",
   "rating": 4.5,
   "reviews": 15,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "L",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/loungefly.jpg",
+    "alt": "Loungefly logo"
   },
   "offers": [
     {
@@ -23,23 +25,11 @@
       "badgeSub": "OFF",
       "title": "Loungefly Discount: 25% Off Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 8,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "loungefly-8418104",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take 20% Off Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "loungefly-8418102",
@@ -48,21 +38,9 @@
       "badgeSub": "OFF",
       "title": "15% Off With Loungefly Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "loungefly-8418100",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide (minimum Order $100) at Loungefly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide (members Only) at Loungefly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,115 +62,7 @@
       "badgeSub": "OFF",
       "title": "10% Off With Loungefly Coupon Code Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "loungefly-8418101",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Loungefly Discount Code: 10% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "loungefly-8418099",
-      "type": "deal",
-      "badge": "1%",
-      "badgeSub": "OFF",
-      "title": "Get 1% Off Any Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "loungefly-8418098",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off - Loungefly Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "loungefly-8418097",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Save 10% on Any Item",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "loungefly-8418096",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Loungefly Code - Score 10% Off at Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "loungefly-8418095",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Loungefly Coupon: 15% Off At Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "loungefly-8418094",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off With This Coupon Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "loungefly-8418093",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Loungefly Coupon: 5% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "loungefly-8418092",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Loungefly Coupon: 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "25% Off Any Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,7 +86,139 @@
       "badgeSub": "OFF",
       "title": "Loungefly Discount Code: 25% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "loungefly-8418100",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide (minimum Order $100) at Loungefly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "loungefly-8418104",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Take 20% Off Any Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "loungefly-8418101",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Loungefly Discount Code: 10% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "loungefly-8418099",
+      "type": "deal",
+      "badge": "1%",
+      "badgeSub": "OFF",
+      "title": "Get 1% Off Any Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "loungefly-8418098",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off - Loungefly Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "loungefly-8418097",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Save 10% on Any Item",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "loungefly-8418096",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Loungefly Code - Score 10% Off at Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "loungefly-8418095",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Loungefly Coupon: 15% Off At Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "loungefly-8418094",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off With This Coupon Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "loungefly-8418093",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Loungefly Coupon: 5% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "loungefly-8418092",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Loungefly Coupon: 15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,9 +230,9 @@
       "badgeSub": "OFF",
       "title": "Get 25% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -240,7 +242,7 @@
       "badgeSub": "OFF",
       "title": "Loungefly Discount: 20% Off At Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -254,7 +256,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -294,66 +296,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "loungefly-8821770",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off With Loungefly Coupon Code Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "loungefly-8821772",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Loungefly Discount: 25% Off Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "loungefly-8821771",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take 20% Off Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "loungefly-8821774",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide (minimum Order $100) at Loungefly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "loungefly-8821773",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Storewide (members Only) at Loungefly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "loungefly-8821768",
       "type": "deal",
       "badge": "10%",
@@ -362,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -402,6 +344,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "loungefly-8821770",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off With Loungefly Coupon Code Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "loungefly-8821761",
       "type": "deal",
       "badge": "5%",
@@ -426,11 +380,35 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "loungefly-8821772",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Loungefly Discount: 25% Off Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "loungefly-8821763",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
       "title": "Loungefly Coupon: 15% Off At Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "loungefly-8821771",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Take 20% Off Any Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
       "expires": "2026-12-27",
       "verified": false,
@@ -450,11 +428,35 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "loungefly-8821774",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide (minimum Order $100) at Loungefly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "loungefly-8821765",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
       "title": "Save 10% on Any Item",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "loungefly-8821773",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Storewide (members Only) at Loungefly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
       "expires": "2026-12-27",
       "verified": false,
@@ -474,18 +476,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "loungefly-8808308",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Get 15% Off Your First Loungefly Order and Shop Cyber Monday Picks",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "loungefly-8698695",
       "type": "deal",
       "badge": "25%",
@@ -494,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Loungefly.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -1,7 +1,7 @@
 {
   "slug": "le-wand-massager",
   "name": "Le Wand Massager",
-  "category": "Gifts",
+  "category": "Adult",
   "tagline": "Le Wand delivers high-quality wellness products at incredible prices, with clearance sales offering up to 85% off regular prices.",
   "rating": 4.5,
   "reviews": 402,
@@ -13,34 +13,11 @@
   "returns": "",
   "logo": {
     "text": "LW",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/le-wand-massager.webp",
+    "alt": "Le Wand Massager logo"
   },
   "offers": [
-    {
-      "id": "le-wand-massager-8901082",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off – Shop Le Wand Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Le Wand Massager.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "le-wand-massager-8901081",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off – Order Now, Excludes Bundles and Sale Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Le Wand Massager.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
     {
       "id": "le-wand-massager-7349540",
       "type": "deal",
@@ -48,10 +25,11 @@
       "badgeSub": "OFF",
       "title": "30% Off Storewide at Le Wand",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Le Wand Massager.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "le-wand-massager-7349535",
@@ -60,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "5% Off Select Catgories at Le Wand",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Le Wand Massager.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "40% Off (Storewide) at Le Wand",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Le Wand Massager.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "25% Off Regular Price Items at Le Wand",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Le Wand Massager.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "40% Off Storewide at Le Wand",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Le Wand Massager.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,9 +86,33 @@
       "badgeSub": "OFF",
       "title": "25% Off Your Order (Must Order Not Applicable To Bundles And On Sale Items) Limited Time Only at ...",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Le Wand Massager.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "le-wand-massager-8901081",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Order Now, Excludes Bundles and Sale Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Le Wand Massager.",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "le-wand-massager-8901082",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Shop Le Wand Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Le Wand Massager.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -118,11 +120,11 @@
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
-      "title": "40% Off Storewide at Le Wand",
+      "title": "40% Off – Save on Every Le Wand Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Le Wand Massager.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -130,11 +132,11 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Regular Price Items at Le Wand",
+      "title": "25% Off – Shop Regular-Price Items at Le Wand Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Le Wand Massager.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -142,11 +144,11 @@
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
-      "title": "40% Off (Storewide) at Le Wand",
+      "title": "40% Off – Save on Every Le Wand Product",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Le Wand Massager.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -154,11 +156,11 @@
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "5% Off Select Catgories at Le Wand",
+      "title": "5% Off – Select Categories at Le Wand",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Le Wand Massager.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

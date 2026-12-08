@@ -1,7 +1,7 @@
 {
   "slug": "lovehoney",
   "name": "Lovehoney",
-  "category": "Fashion",
+  "category": "Lingerie",
   "tagline": "Lovehoney's sale section is stacked — up to 70% off adult toys, lingerie, bondage gear, and essentials, and that's before the extra 20% off you get just for signing up to emails.",
   "rating": 4.5,
   "reviews": 501,
@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "L",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/lovehoney.jpg",
+    "alt": "Lovehoney logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lovehoney.",
       "expires": "2026-12-08",
       "verified": false,
-      "uses": 4,
+      "uses": 69,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lovehoney.",
       "expires": "2027-01-01",
       "verified": true,
-      "uses": 45,
+      "uses": 21,
       "terms": "T&C: not valid on advent calendars. Product exclusions apply.. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
     },
     {
@@ -50,7 +52,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lovehoney.",
       "expires": "2027-01-01",
       "verified": false,
-      "uses": 14,
+      "uses": 309,
+      "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
+    },
+    {
+      "id": "lovehoney-7146025",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Save 50% Off 1 Full Price Item at Lovehoney",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lovehoney.",
+      "expires": "2027-01-01",
+      "verified": false,
+      "uses": 4,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
     }
   ]

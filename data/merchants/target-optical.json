@@ -1,7 +1,7 @@
 {
   "slug": "target-optical",
   "name": "Target Optical",
-  "category": "Beauty",
+  "category": "Contacts & Glasses",
   "tagline": "Designer eyewear doesn't have to drain your wallet — especially with Target Optical's current flash sale offering 30% off optical frames and designer clearance deals up to 50% off frame-only purchases.",
   "rating": 4.5,
   "reviews": 487,
@@ -13,7 +13,9 @@
   "returns": "90-day returns",
   "logo": {
     "text": "TO",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/target-optical.webp",
+    "alt": "Target Optical logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
       "expires": "2027-01-01",
       "verified": true,
-      "uses": 13,
+      "uses": 12,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
       "featured": true
     },
@@ -36,45 +38,9 @@
       "badgeSub": "OFF",
       "title": "25% Off Any Order Now with Target Optical",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "target-optical-8826004",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 50% off Using This Coupon Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "target-optical-8425637",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 25% Off Order at Target Optical",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "target-optical-8826009",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 25% Off Order at Target Optical",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
+      "uses": 15,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +52,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "target-optical-8826004",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Enjoy 50% off Using This Coupon Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "target-optical-8425637",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Enjoy 25% Off Order at Target Optical",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -97,6 +87,18 @@
       "title": "Get 20% Off Your Target Optical Orfder",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
       "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "target-optical-8425636",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Get 20% Off Your Order Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,33 +122,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Lenses at Target Optical for Clearer Vision",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "target-optical-8775857",
-      "type": "deal",
-      "badge": "7%",
-      "badgeSub": "OFF",
-      "title": "Target Optical Coupon: 7% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "target-optical-8425636",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off Your Order Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,9 +134,9 @@
       "badgeSub": "SHIPPING",
       "title": "Free Shipping with Target Optical Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,9 +146,21 @@
       "badgeSub": "OFF",
       "title": "Enjoy 50% off Using This Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "target-optical-8775857",
+      "type": "deal",
+      "badge": "7%",
+      "badgeSub": "OFF",
+      "title": "Target Optical Coupon: 7% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -194,7 +184,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 12,
+      "uses": 11,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "target-optical-8826009",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Enjoy 25% Off Order at Target Optical",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +256,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Target Optical.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 12,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

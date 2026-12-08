@@ -13,46 +13,11 @@
   "returns": "",
   "logo": {
     "text": "TF",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/titan-fitness.webp",
+    "alt": "Titan Fitness logo"
   },
   "offers": [
-    {
-      "id": "titan-fitness-8775927",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off with Titan Fitness Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "titan-fitness-8426485",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "titan-fitness-8844579",
-      "type": "deal",
-      "badge": "$500",
-      "badgeSub": "OFF",
-      "title": "$500 Off Your Purchase with Titan Fitness Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
     {
       "id": "titan-fitness-7351232",
       "type": "deal",
@@ -60,10 +25,11 @@
       "badgeSub": "OFF",
       "title": "$30 Off Storewide at Titan Fitness",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "titan-fitness-8426491",
@@ -72,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "Score 5% Off Your Purchase at Titan Fitness",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 9,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,7 +50,7 @@
       "badgeSub": "OFF",
       "title": "Enjoy up to 5% Off Your Order at Titan Fitness",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,9 +62,9 @@
       "badgeSub": "OFF",
       "title": "Titan Fitness Discount Code: 10% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +74,21 @@
       "badgeSub": "OFF",
       "title": "Save 10% Off Your Order w/ Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "titan-fitness-8426485",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 15,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +98,21 @@
       "badgeSub": "OFF",
       "title": "Enjoy up to 10% Off Your Order at Titan Fitness",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "titan-fitness-8844579",
+      "type": "deal",
+      "badge": "$500",
+      "badgeSub": "OFF",
+      "title": "$500 Off – Shop Titan Fitness Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "Receive 10% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "Save $225 on TITAN Series Chest-Supported Row at Titan Fitness",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "Titan Fitness Coupon Code: Take 10% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "Titan Fitness Coupon: 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,9 +170,9 @@
       "badgeSub": "OFF",
       "title": "25% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 15,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -195,6 +185,18 @@
       "expires": "2027-01-02",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "titan-fitness-8775927",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off with Titan Fitness Discount Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 17,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Titan Fitness.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

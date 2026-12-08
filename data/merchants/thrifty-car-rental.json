@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "TC",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/thrifty-car-rental.jpg",
+    "alt": "Thrifty Car Rental logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "Get 10% Off Your Purchase Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Thrifty Car Rental.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -34,7 +36,7 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Get 10% Off Your Purchase",
+      "title": "10% Off the Purchase Price",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Thrifty Car Rental.",
       "expires": "2026-12-28",
       "verified": false,

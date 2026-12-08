@@ -1,7 +1,7 @@
 {
   "slug": "verizon",
   "name": "Verizon Home Internet",
-  "category": "Internet",
+  "category": "Electronics",
   "tagline": "Verizon Home Internet turns connectivity into serious savings when you bundle mobile and home services.",
   "rating": 4.5,
   "reviews": 480,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "VH",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/verizon.webp",
+    "alt": "Verizon Home Internet logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "30% Off Storewide (minimum Order $200) at Verizon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Verizon Home Internet.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 15,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,21 +38,9 @@
       "badgeSub": "OFF",
       "title": "$50 Off - New Verizon Customers, Claim Offer Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Verizon Home Internet.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "verizon-8902492",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Thoughtful Dads and Grads Accessories from Verizon (Use VPN for USA)",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Verizon Home Internet.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +50,21 @@
       "badgeSub": "OFF",
       "title": "35% Off – Nokia 2720 V Flip Prepaid: Long Battery Life at Verizon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Verizon Home Internet.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "verizon-8902492",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Thoughtful Dads and Grads Accessories from Verizon (Use VPN for USA)",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Verizon Home Internet.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -1,7 +1,7 @@
 {
   "slug": "wak",
   "name": "We Are Knitters",
-  "category": "Home & Living",
+  "category": "Crafts",
   "tagline": "We Are Knitters offers premium knitting and crochet kits for crafters of all levels.",
   "rating": 4.5,
   "reviews": 482,
@@ -13,19 +13,21 @@
   "returns": "",
   "logo": {
     "text": "WA",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/wak.webp",
+    "alt": "We Are Knitters logo"
   },
   "offers": [
     {
       "id": "wak-8902544",
       "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Usd 0 Point 34 Saved In The Tested Cart On Select Items at We Are Knitters",
+      "badge": "$0",
+      "badgeSub": "OFF",
+      "title": "$0.34 Saved - Auto-Applied in Cart for Select We Are Knitters Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for We Are Knitters.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for We Are Knitters.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,19 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for We Are Knitters.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "wak-8258498",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Selected Kits at We Are Knitters for Cozy Handmade Projects",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for We Are Knitters.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +64,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for We Are Knitters.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "wak-8258498",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Selected Kits at We Are Knitters for Cozy Handmade Projects",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for We Are Knitters.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 13,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -1,7 +1,7 @@
 {
   "slug": "sunglass-hut",
   "name": "Sunglass Hut",
-  "category": "Fashion",
+  "category": "Womens Sunglasses",
   "tagline": "Sunglass Hut is running some seriously good deals right now — selected styles are marked down up to 50% off, Ray-Ban Meta AI Glasses Gen 1 are currently 25% off, and the second-pair promotion takes 40% off your cheaper frame at checkout automatically.",
   "rating": 4.5,
   "reviews": 484,
@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "SH",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/sunglass-hut.jpg",
+    "alt": "Sunglass Hut logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 31,
+      "uses": 37,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,9 +38,57 @@
       "badgeSub": "OFF",
       "title": "Sunglass Hut Code: $75 Off At Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 21,
+      "uses": 23,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sunglass-hut-8425379",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Any Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 19,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sunglass-hut-8844468",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "$25 Off Sunglass Hut Orders of $150+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sunglass-hut-8425369",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Sunglass Hut Coupon: Up to 50% Off Your Order + Extra 10% Off & Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sunglass-hut-8425374",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "Sunglass Hut Coupon: $25 Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,43 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 12,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sunglass-hut-8425379",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sunglass-hut-8844468",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "$25 Off $150+ Using Sunglass Hut Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sunglass-hut-8898997",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Up to 50% Off - Shop Sunglass Hut Now with Extra 10% Off and Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,91 +110,7 @@
       "badgeSub": "OFF",
       "title": "Sunglass Hut Coupon: $75 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sunglass-hut-8825870",
-      "type": "deal",
-      "badge": "$75",
-      "badgeSub": "OFF",
-      "title": "Sunglass Hut Coupon: $75 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sunglass-hut-8637116",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off at Sunglass Hut — Shop Sunglasses Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sunglass-hut-8912003",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "$25 Off – Shop Sunglass Hut Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2027-01-01",
-      "verified": false,
-      "uses": 2,
-      "terms": "Exclusive members-only offer — receive $25 off when your order total is $150 or more. Use the promo at checkout or show it in-store.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sunglass-hut-8425374",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "Sunglass Hut Coupon: $25 Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sunglass-hut-8775843",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off Clearance Items (members Only) at Sunglass Hut",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sunglass-hut-8425370",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Get $25 Off + Free Gift",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sunglass-hut-8425369",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Sunglass Hut Coupon: Up to 50% Off Your Order + Extra 10% Off & Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,9 +122,57 @@
       "badgeSub": "OFF",
       "title": "Save 10% off Using This Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sunglass-hut-8884400",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Shop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sunglass-hut-8898997",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Up to 50% Off - Shop Sunglass Hut Now with Extra 10% Off and Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sunglass-hut-8561887",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Contact Lenses at Sunglass Hut with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sunglass-hut-8924928",
+      "type": "deal",
+      "badge": "11%",
+      "badgeSub": "OFF",
+      "title": "11% Off (Storewide) at Sunglass Hut",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -202,11 +180,11 @@
       "type": "deal",
       "badge": "1%",
       "badgeSub": "OFF",
-      "title": "Sunglass Hut Promo Code: 1% Off Your Order",
+      "title": "1% Off Your Sunglass Hut Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 7,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,9 +194,33 @@
       "badgeSub": "SHIPPING",
       "title": "Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sunglass-hut-8425370",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Get $25 Off + Free Gift",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sunglass-hut-8924927",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Sunglass Hut Coupon: 20% Off All Sunglasses + Extra Savings on Select Brands",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -228,7 +230,31 @@
       "badgeSub": "OFF",
       "title": "Take $60 off Your Second Pair",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sunglass-hut-8912003",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "$25 Off – Shop Sunglass Hut Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
+      "expires": "2027-01-01",
+      "verified": false,
+      "uses": 3,
+      "terms": "Exclusive members-only offer — receive $25 off when your order total is $150 or more. Use the promo at checkout or show it in-store.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sunglass-hut-8775843",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off Clearance Items (members Only) at Sunglass Hut",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -246,15 +272,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "sunglass-hut-8884400",
+      "id": "sunglass-hut-8825870",
       "type": "deal",
-      "badge": "10%",
+      "badge": "$75",
       "badgeSub": "OFF",
-      "title": "Save 10% off Using This Promo Code",
+      "title": "Sunglass Hut Coupon: $75 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2026-12-31",
+      "expires": "2026-12-27",
       "verified": false,
-      "uses": 10,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 6,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 12,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 6,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 40,
+      "uses": 19,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 29,
+      "uses": 13,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 9,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 7,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -351,6 +377,18 @@
       "expires": "2026-12-29",
       "verified": false,
       "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sunglass-hut-8637116",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off at Sunglass Hut — Shop Sunglasses Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 36,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,31 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 10,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sunglass-hut-8561887",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Contact Lenses at Sunglass Hut with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sunglass-hut-8519519",
-      "type": "deal",
-      "badge": "$30",
-      "badgeSub": "OFF",
-      "title": "$30 Off Select AI Glasses For Smarter, Clearer Vision",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sunglass Hut.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 6,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -82,7 +82,7 @@ go run . -brand https://www.groupon.com/coupons/jeulia
   此外，即使进度文件丢失，只要 `data/merchants/<slug>.json` 已存在，也会跳过该商户。
 - **限速**：`-delay` 是全局请求起跑间隔，所有并发 worker 共享；跳过已完成的商户不会等待。
 - **并发**：`-concurrency` 控制同时抓取的商户数。浏览器 Cookie 刷新由所有 worker 共享，同一时刻只会有一个标签页在刷新；进度文件写入也有互斥锁，不会互相覆盖。
-- **强制刷新**：需要更新已有商户数据时加 `-force`，会忽略进度与已有 JSON 重新抓取。
+- **强制刷新**：需要更新已有商户数据时加 `-force`，会忽略进度与已有 JSON 重新抓取。已下载的 logo 会直接复用；需要更新 logo 时手动删除 `public/logos/<slug>.*`。
 - 每次运行结束会打印 `done / empty / failed / blocked / skipped / pending` 汇总；有失败或拦截时进程以非零状态退出。
 
 ## 抓取流程
@@ -133,7 +133,7 @@ go run . -stress -stress-duration 30m \
   - `badge` / `badgeSub`：从“20% Off”“$15 Off”“Free Shipping”等标题或 callout 提取；
   - `expires`：解析 ISO 时间或 `M/D/YYYY` 等格式，统一为 `YYYY-MM-DD`；
   - `shipping` / `returns` / `founded`：优先从以 “Free Shipping” 开头的优惠标题和页面/FAQ 文本中提取，`returns` 形如 `30-day returns`；
-  - `logo`：从商户页解析真实 logo 图片并下载到 `public/logos/<slug>.<ext>`，写入 `logo.imageUrl` / `logo.alt`；原有 `logo.text` / `logo.bg` 保留作为下载失败或无 logo 时的兜底；
+  - `logo`：如果 `public/logos/<slug>.<ext>` 已存在（按 `.jpg/.png/.webp/.gif/.svg/.avif` 探测真实文件），直接复用该路径；否则从商户页解析真实 logo 并下载，写入 `logo.imageUrl` / `logo.alt`；原有 `logo.text` / `logo.bg` 保留作为下载失败或无 logo 时的兜底；
   - `title` / `description` / `terms`：清洗多余空白、去掉句尾追踪编号。
 - **旧结构兜底（仅解析层面）**：Astro 解析不到优惠时，回退到旧版 `coupon-offer-tile` / 内嵌 coupons 的解析逻辑，用于兼容旧版页面结构；这不涉及网络回退，也不会掩盖 Cloudflare 拦截。
 - **优惠码策略**：Groupon 的 code 由浏览器内的 redemption API 动态返回，调用一次就会产生一条真实 redemption 记录。因此爬虫默认**不批量取码**：需要 code 的优惠输出 `type: "deal"`，描述提示用户到 Groupon 页面揭示。

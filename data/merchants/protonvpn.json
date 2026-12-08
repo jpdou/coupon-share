@@ -1,7 +1,7 @@
 {
   "slug": "protonvpn",
   "name": "ProtonVPN",
-  "category": "ProtonVPN",
+  "category": "Electronics",
   "tagline": "ProtonVPN's completely free plan is a game-changer – you'll get unlimited data, zero ads, and rock-solid privacy protection without spending a penny.",
   "rating": 4.4,
   "reviews": 447,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "P",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/protonvpn.webp",
+    "alt": "ProtonVPN logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for ProtonVPN.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 15,
+      "uses": 17,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "70% Off – Secure Your Privacy with Vpn Plus 1 Year Select Option at ProtonVPN",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for ProtonVPN.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 4,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "90% Off 1 Month Plan (members Only) at ProtonVPN",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for ProtonVPN.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -58,45 +60,9 @@
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
-      "title": "40% Off 12 & 24-Month Plans For Members",
+      "title": "40% Off – Choose a 12- or 24-Month Plan",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for ProtonVPN.",
       "expires": "2026-12-31",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "protonvpn-8637846",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "Claim $20 Off with Initial Signup Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for ProtonVPN.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "protonvpn-8885061",
-      "type": "deal",
-      "badge": "58%",
-      "badgeSub": "OFF",
-      "title": "58% Off Pass Bundle",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for ProtonVPN.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "protonvpn-8430006",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "40% Off 12 & 24-Month Plans For Members",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for ProtonVPN.",
-      "expires": "2027-01-03",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -110,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for ProtonVPN.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -118,11 +84,47 @@
       "type": "deal",
       "badge": "DEAL",
       "badgeSub": "OFFER",
-      "title": "Discount On 1 Month Plan (members Only) at ProtonVPN",
+      "title": "Enjoy Member-Only Savings on a 1-Month ProtonVPN Plan",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for ProtonVPN.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 11,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "protonvpn-8885061",
+      "type": "deal",
+      "badge": "58%",
+      "badgeSub": "OFF",
+      "title": "58% Off – Save on a Pass Bundle",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for ProtonVPN.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "protonvpn-8430006",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40% Off 12 & 24-Month Plans For Members",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for ProtonVPN.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "protonvpn-8637846",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "Claim $20 Off with Initial Signup Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for ProtonVPN.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,7 +136,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for ProtonVPN.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

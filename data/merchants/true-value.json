@@ -13,22 +13,11 @@
   "returns": "30-day returns",
   "logo": {
     "text": "TV",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/true-value.webp",
+    "alt": "True Value Hardware logo"
   },
   "offers": [
-    {
-      "id": "true-value-8257322",
-      "type": "deal",
-      "badge": "3%",
-      "badgeSub": "OFF",
-      "title": "3% Off Storewide at Ideal True Value Online",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for True Value Hardware.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "true-value-8649415",
       "type": "deal",
@@ -38,7 +27,20 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for True Value Hardware.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "true-value-8257322",
+      "type": "deal",
+      "badge": "3%",
+      "badgeSub": "OFF",
+      "title": "3% Off Storewide at Ideal True Value Online",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for True Value Hardware.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

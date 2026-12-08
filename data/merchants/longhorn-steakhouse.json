@@ -13,9 +13,24 @@
   "returns": "",
   "logo": {
     "text": "LS",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/longhorn-steakhouse.webp",
+    "alt": "Longhorn Steakhouse logo"
   },
   "offers": [
+    {
+      "id": "longhorn-steakhouse-8716951",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off - Save on Every Online Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Longhorn Steakhouse.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 54,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "longhorn-steakhouse-8716947",
       "type": "deal",
@@ -25,9 +40,8 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Longhorn Steakhouse.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 39,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "uses": 50,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "longhorn-steakhouse-8716953",
@@ -38,19 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Longhorn Steakhouse.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 38,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "longhorn-steakhouse-8716951",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off - Save on Every Online Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Longhorn Steakhouse.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 35,
+      "uses": 30,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Longhorn Steakhouse.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 8,
+      "uses": 16,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +76,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Longhorn Steakhouse.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 8,
+      "uses": 12,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "longhorn-steakhouse-8884991",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Enjoy a Complimentary Dessert at LongHorn Steakhouse",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Longhorn Steakhouse.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,31 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Longhorn Steakhouse.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "longhorn-steakhouse-8884991",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift Dessert at LongHorn Steakhouse",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Longhorn Steakhouse.",
-      "expires": "2027-01-01",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "longhorn-steakhouse-8716952",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Receive a Free Gift with Select Items for Extra Value",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Longhorn Steakhouse.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 5,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -122,19 +112,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Longhorn Steakhouse.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "longhorn-steakhouse-8519789",
+      "id": "longhorn-steakhouse-8716952",
       "type": "deal",
       "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Enjoy Free Delivery Fee on All To-Go Orders",
+      "badgeSub": "GIFT",
+      "title": "Receive a Free Gift with Select Items for Extra Value",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Longhorn Steakhouse.",
-      "expires": "2026-12-08",
+      "expires": "2026-12-26",
       "verified": false,
-      "uses": 5,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

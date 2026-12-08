@@ -1,7 +1,7 @@
 {
   "slug": "riders-share",
   "name": "Riders Share",
-  "category": "Car & Automotive",
+  "category": "Travel",
   "tagline": "Riders Share is the largest peer-to-peer motorcycle rental marketplace in the U.S., with 4,000+ bikes available across 2,048+ cities — from Harley-Davidson cruisers to BMW adventure bikes.",
   "rating": 4.5,
   "reviews": 459,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "RS",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/riders-share.webp",
+    "alt": "Riders Share logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "$50 Off – Sign Up at Riders Share Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Riders Share.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     }

@@ -1,7 +1,7 @@
 {
   "slug": "olympia-sports",
   "name": "Olympia Sports",
-  "category": "Fashion",
+  "category": "Streetwear",
   "tagline": "Push your performance into high gear with the top range of sporting goods and apparel at Olympia Sports and allow the experts to help raise your game.",
   "rating": 4.5,
   "reviews": 452,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "OS",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/olympia-sports.jpg",
+    "alt": "Olympia Sports logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Olympia Sports.",
       "expires": "2026-12-25",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     }

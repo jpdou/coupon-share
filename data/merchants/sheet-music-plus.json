@@ -1,7 +1,7 @@
 {
   "slug": "sheet-music-plus",
   "name": "Sheet Music Plus",
-  "category": "Entertainment",
+  "category": "Textbooks",
   "tagline": "Sheet Music Plus makes it ridiculously easy to save on sheet music with their Digital Ensemble Packs—you'll pay 50% less than buying individual parts.",
   "rating": 4.5,
   "reviews": 473,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "SM",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/sheet-music-plus.webp",
+    "alt": "Sheet Music Plus logo"
   },
   "offers": [
     {
@@ -23,11 +25,23 @@
       "badgeSub": "OFF",
       "title": "30% Off Your Purchase with Sheet Music Plus Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "sheet-music-plus-8423665",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Get Up To 20% Off Select Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "sheet-music-plus-8636978",
@@ -38,19 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sheet-music-plus-8898755",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Applied to Your Order at Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,55 +62,7 @@
       "badgeSub": "OFF",
       "title": "Get 10% off Using This Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sheet-music-plus-8423665",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get Up To 20% Off Select Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sheet-music-plus-8423664",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Sheet Music Plus Coupon: 10% Off Your Entire Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sheet-music-plus-8775704",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide (members Only) at Sheet Music Plus",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sheet-music-plus-8423668",
-      "type": "deal",
-      "badge": "$69",
-      "badgeSub": "OFF",
-      "title": "Take $69.99 off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,9 +74,45 @@
       "badgeSub": "OFF",
       "title": "Sheet Music Plus Promo Code: Get 10% Off Orders $100+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sheet-music-plus-8898755",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Applied to Your Order at Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sheet-music-plus-8423668",
+      "type": "deal",
+      "badge": "$69",
+      "badgeSub": "OFF",
+      "title": "Take $69.99 off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sheet-music-plus-8423664",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Sheet Music Plus Coupon: 10% Off Your Entire Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "Get 15% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Sheet Music Plus Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "Save 10% Off Your Order w/ Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "Get 20% Off $50+ Orders With Sheet Music Plus Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "Sheet Music Plus Discount Code: 10% Off Any Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "10% Off With Sheet Music Plus Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "Save 5% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,9 +206,21 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Order Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sheet-music-plus-8775704",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Storewide (members Only) at Sheet Music Plus",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -230,7 +232,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +256,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -387,18 +389,6 @@
       "expires": "2026-12-15",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sheet-music-plus-8518450",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Purchase with Sheet Music Plus Coupon Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sheet Music Plus.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

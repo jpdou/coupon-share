@@ -1,7 +1,7 @@
 {
   "slug": "performance-bicycle",
   "name": "Performance Bicycle",
-  "category": "Sports & Fitness",
+  "category": "Bikes",
   "tagline": "The Black Friday Sale at Performance Bicycle takes up to 70% off across road, gravel, mountain, and e-bike categories, and the markdowns are real.",
   "rating": 4.5,
   "reviews": 461,
@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "PB",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/performance-bicycle.webp",
+    "alt": "Performance Bicycle logo"
   },
   "offers": [
-    {
-      "id": "performance-bicycle-8902777",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "$5 Off - Save $5 Instantly on Orders $50+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "performance-bicycle-8902776",
       "type": "deal",
@@ -36,10 +25,11 @@
       "badgeSub": "OFF",
       "title": "$50 Off – Save $50 When You Spend $550+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "performance-bicycle-8902775",
@@ -48,105 +38,9 @@
       "badgeSub": "OFF",
       "title": "$30 Off – Save Instantly on $350+ Purchases",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "performance-bicycle-8902774",
-      "type": "deal",
-      "badge": "$12",
-      "badgeSub": "OFF",
-      "title": "$12.50 Off – Save Instantly on $125+ Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "performance-bicycle-8902773",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off – Orders of $100 or More",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "performance-bicycle-8902772",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "$5 Off – Claim Your Discount on $50+ Orders Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "performance-bicycle-8885258",
-      "type": "deal",
-      "badge": "$100",
-      "badgeSub": "OFF",
-      "title": "$100 Off Denago City Model 1 Top-tube Ebike",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "performance-bicycle-8847005",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Black Friday! Extra 10% Off Select Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "performance-bicycle-8755378",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off – Claim Your Savings on Orders $75+ Sitewide Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "performance-bicycle-8852095",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Ride Further This Fall With 25% Off Select Cycling Products at Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "performance-bicycle-8852094",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Stack an Extra 10% Off Eligible Cycling Gear With Cyber Monday Doorbusters",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -158,7 +52,103 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
       "expires": "2026-12-15",
       "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "performance-bicycle-8902777",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 Off - Save $5 Instantly on Orders $50+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "performance-bicycle-8902774",
+      "type": "deal",
+      "badge": "$12",
+      "badgeSub": "OFF",
+      "title": "$12.50 Off – Save Instantly on $125+ Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
+      "expires": "2027-01-06",
+      "verified": false,
       "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "performance-bicycle-8902773",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – Orders of $100 or More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "performance-bicycle-8902772",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 Off – Claim Your Discount on $50+ Orders Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "performance-bicycle-8885258",
+      "type": "deal",
+      "badge": "$100",
+      "badgeSub": "OFF",
+      "title": "$100 Off – Enjoy Electric Rides on the Denago City Model 1 Top-tube Ebike",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "performance-bicycle-8847005",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Extra 10% Off Select Items – More Value This Black Friday",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "performance-bicycle-8852095",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Ride Further This Fall With 25% Off Select Cycling Products at Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "performance-bicycle-8755378",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – Claim Your Savings on Orders $75+ Sitewide Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -170,7 +160,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -182,7 +172,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,7 +196,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Performance Bicycle.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

@@ -1,7 +1,7 @@
 {
   "slug": "razer",
   "name": "Razer",
-  "category": "Entertainment",
+  "category": "Toys Games",
   "tagline": "Let's be real — upgrading your gaming setup isn't cheap, but Razer makes it a little easier on your wallet.",
   "rating": 4.5,
   "reviews": 459,
@@ -13,7 +13,9 @@
   "returns": "14-day returns",
   "logo": {
     "text": "R",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/razer.webp",
+    "alt": "Razer logo"
   },
   "offers": [
     {
@@ -25,20 +27,44 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 7,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
     {
-      "id": "razer-8518297",
+      "id": "razer-8898552",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – Claim Your Order Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "razer-8478608",
+      "type": "deal",
+      "badge": "14%",
+      "badgeSub": "OFF",
+      "title": "14% Off on All Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "razer-8381162",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Take 10% Off US$99+ Orders at Razer",
+      "title": "10% Off Select Items at Razer US — Upgrade Your Setup",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2026-12-08",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,55 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-8898552",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off – Claim Your Order Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-8518296",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Save 10% at Razer with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-8699116",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Grab Razer Gear Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2026-12-26",
-      "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-8381162",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Select Items at Razer US — Upgrade Your Setup",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,7 +86,7 @@
       "badgeSub": "OFF",
       "title": "5% Off Storewide at Razer US",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -118,23 +96,11 @@
       "type": "deal",
       "badge": "$1",
       "badgeSub": "OFF",
-      "title": "$1 Off Select Items at Razer US",
+      "title": "$1 Off – Enjoy Extra Savings on Select Items at Razer US",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-8478608",
-      "type": "deal",
-      "badge": "14%",
-      "badgeSub": "OFF",
-      "title": "14% Off on All Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 22,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Select Razer Blade 14 and 15 Laptops",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "Take $10 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -178,11 +144,23 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Select Items at Razer US",
+      "title": "10% Off – Save on Select Razer Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "razer-8699116",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Grab Razer Gear Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -194,7 +172,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 6,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -205,162 +183,6 @@
       "title": "Get Free Opus Headphones with Order of Enki Pro Automobili Lamborghini Edition Gaming Chair",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-8518301",
-      "type": "deal",
-      "badge": "$200",
-      "badgeSub": "OFF",
-      "title": "$200 Off Select Gaming Laptops",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-7992272",
-      "type": "deal",
-      "badge": "28%",
-      "badgeSub": "OFF",
-      "title": "Grab 28% Off Select Items at Razer US Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 13,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-8518299",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Razer Freyja or Kraken V4 Pro with Free Silent Hill 2 Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-8518298",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Silent Hill 2 Game Code at Razer with Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-8518295",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off at Razer with Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-8518294",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Razer New Year 10% Off Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-8518293",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Save 10% at Razer with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-8518292",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "US$10 Off US$99+ at Razer for Silver Rewards Members",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-8518291",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Take Free Item With Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-8518290",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Razer 10% Off Coupon Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-8518289",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Take US$10 Off US$99+ at Razer for Silver Rewards Members",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-8518288",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Razer Single's Day 10% Off Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "razer-8518287",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Razer 10% Off Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Razer.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

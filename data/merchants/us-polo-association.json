@@ -13,9 +13,24 @@
   "returns": "28-day returns",
   "logo": {
     "text": "UP",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/us-polo-association.jpg",
+    "alt": "US Polo Assn. logo"
   },
   "offers": [
+    {
+      "id": "us-polo-association-8884557",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Shop the Black Friday Sale Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "us-polo-association-8427418",
       "type": "deal",
@@ -23,22 +38,9 @@
       "badgeSub": "SHIPPING",
       "title": "Extra 25% Off Sitewide + Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "us-polo-association-8884557",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Black Friday Sale! Extra 30% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,21 +50,21 @@
       "badgeSub": "OFF",
       "title": "Today Only! 15% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "us-polo-association-8379830",
+      "id": "us-polo-association-7990645",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping Storewide at U. S. Polo Assn.",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off (Storewide) at U. S. Polo Assn.",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +74,9 @@
       "badgeSub": "OFF",
       "title": "15% Off – Grab US Polo Assn Styles Now with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,271 +88,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8256190",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "US Polo Assn Coupon: 25% Off Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-7351519",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping On Storewide at U. S. Polo Assn.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8075791",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at U. S. Polo Assn.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8075793",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off (Storewide) at U. S. Polo Assn.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8479303",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Storewide (minimum Order $250) at U. S. Polo Assn.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 18,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8479301",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Storewide (minimum Order $150) at U. S. Polo Assn.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-7990645",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off (Storewide) at U. S. Polo Assn.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "us-polo-association-8075789",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Storewide (minimum Order $225) at U. S. Polo Assn.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8075787",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Storewide (minimum Order $125) at U. S. Polo Assn.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-7990647",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off (Storewide) at U. S. Polo Assn.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8427424",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8427423",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8427422",
-      "type": "deal",
-      "badge": "26%",
-      "badgeSub": "OFF",
-      "title": "Score 26% Off Your Order w/ Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8427421",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Up to 20% Off with Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8427420",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Any Order of $150+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8427419",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Take Up To 5% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8479302",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Using Code: US Polo Assn Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8844696",
+      "id": "us-polo-association-8379830",
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "U.S. Polo Ass Coupon: Extra 30% Off Your Order + Free Shipping on $50+",
+      "title": "Free Shipping Storewide at U. S. Polo Assn.",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8427417",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Purchase with US Polo Assn Coupon Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8427416",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Up to 20% Off Your Order with US Polo Assn Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8899362",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Shop Now with Free Shipping Storewide at U. S. Polo Assn.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8899361",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Save on All Styles Storewide at U. S. Polo Assn.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,31 +112,259 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2027-01-02",
       "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-7351519",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping On Storewide at U. S. Polo Assn.",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8075791",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off (Storewide) at U. S. Polo Assn.",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8075793",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off (Storewide) at U. S. Polo Assn.",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8925132",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Storewide at U. S. Polo Assn.",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8925131",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Storewide (minimum Order $175) at U. S. Polo Assn.",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8925130",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Storewide (Minimum Order: $125) at U. S. Polo Assn.",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8479303",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Storewide (minimum Order $250) at U. S. Polo Assn.",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8479301",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Storewide (minimum Order $150) at U. S. Polo Assn.",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8075789",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Storewide (minimum Order $225) at U. S. Polo Assn.",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8075787",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Storewide (minimum Order $125) at U. S. Polo Assn.",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-7990647",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off (Storewide) at U. S. Polo Assn.",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8427424",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Take 10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8427423",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Get 10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8427422",
+      "type": "deal",
+      "badge": "26%",
+      "badgeSub": "OFF",
+      "title": "Score 26% Off Your Order w/ Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8427421",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Up to 20% Off with Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8427420",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Any Order of $150+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8427419",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Take Up To 5% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8479302",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Using Code: US Polo Assn Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8844696",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Extra 30% Off – Shop U.S. Polo Ass and Get Free Shipping on Orders of $50+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8427417",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Your Purchase with US Polo Assn Coupon Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-07",
+      "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "us-polo-association-8899359",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off – U. S. Polo Assn. Storewide Offer, Minimum Order $250",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8899358",
+      "id": "us-polo-association-8427416",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off – Refresh Your Wardrobe at U. S. Polo Assn. on $150+ Orders",
+      "title": "Up to 20% Off Your Order with US Polo Assn Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2027-01-02",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -414,6 +392,54 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "us-polo-association-8899359",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – U. S. Polo Assn. Storewide Offer, Minimum Order $250",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8899358",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Refresh Your Wardrobe at U. S. Polo Assn. on $150+ Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8899361",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Save on All Styles Storewide at U. S. Polo Assn.",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "us-polo-association-8899362",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Shop Now with Free Shipping Storewide at U. S. Polo Assn.",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "us-polo-association-8844698",
       "type": "deal",
       "badge": "25%",
@@ -422,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -430,11 +456,11 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Free Shipping Storewide at U. S. Polo Assn.",
+      "title": "Get Free Shipping on Every U. S. Polo Assn. Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -442,11 +468,11 @@
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "5% Off (Storewide) at U. S. Polo Assn.",
+      "title": "5% Off – Enjoy Savings Across U. S. Polo Assn. Storewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +568,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +592,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -626,7 +652,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -654,6 +680,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "us-polo-association-8256190",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "US Polo Assn Coupon: 25% Off Any Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 16,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "us-polo-association-8648262",
       "type": "deal",
       "badge": "15%",
@@ -674,7 +712,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -698,19 +736,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "us-polo-association-8518782",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Save 15% Off on Orders Over $100at U. S. Polo Assn.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for US Polo Assn..",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

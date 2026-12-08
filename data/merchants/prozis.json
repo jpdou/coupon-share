@@ -13,34 +13,11 @@
   "returns": "",
   "logo": {
     "text": "P",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/prozis.webp",
+    "alt": "Prozis logo"
   },
   "offers": [
-    {
-      "id": "prozis-8901716",
-      "type": "deal",
-      "badge": "11%",
-      "badgeSub": "OFF",
-      "title": "11% Off – Shop Prozis Storewide Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Prozis.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "prozis-7354061",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide (members Only) at Prozis",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Prozis.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
     {
       "id": "prozis-8901715",
       "type": "deal",
@@ -50,7 +27,20 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Prozis.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 0,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "prozis-8901716",
+      "type": "deal",
+      "badge": "11%",
+      "badgeSub": "OFF",
+      "title": "11% Off – Shop Prozis Storewide Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Prozis.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +52,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Prozis.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 8,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "prozis-7354061",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide (members Only) at Prozis",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Prozis.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "prozis-8543420",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Discount Sitewide + Free Creatine on Orders Above $60",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Prozis.",
+      "expires": "2031-12-22",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,20 +88,8 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Prozis.",
       "expires": "2031-12-22",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "Terms and Exclusions Apply,See Site for Details,Cannot be Combined. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "prozis-8544220",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% off Sitewide + Free Butter on Orders Above $40",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Prozis.",
-      "expires": "2031-12-22",
-      "verified": false,
-      "uses": 0,
-      "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "prozis-8543448",
@@ -98,7 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Prozis.",
       "expires": "2031-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -138,16 +140,16 @@
       "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "prozis-8543420",
+      "id": "prozis-8544220",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Discount Sitewide + Free Creatine on Orders Above $60",
+      "title": "10% off Sitewide + Free Butter on Orders Above $40",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Prozis.",
       "expires": "2031-12-22",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 0,
+      "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "prozis-5534526",
@@ -194,18 +196,6 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Prozis.",
       "expires": "2032-08-19",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "prozis-6030626",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Everything + Free Granola on Orders Over $40",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Prozis.",
-      "expires": "2031-12-05",
-      "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
@@ -215,6 +205,18 @@
       "badge": "10%",
       "badgeSub": "OFF",
       "title": "Savor Savings: 10% Off Sitewide & Free Cappuccino with $60 Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Prozis.",
+      "expires": "2031-12-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "prozis-6030626",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Everything + Free Granola on Orders Over $40",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Prozis.",
       "expires": "2031-12-05",
       "verified": false,

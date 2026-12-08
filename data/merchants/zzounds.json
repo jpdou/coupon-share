@@ -1,7 +1,7 @@
 {
   "slug": "zzounds",
   "name": "zZounds",
-  "category": "Electronics",
+  "category": "Music",
   "tagline": "Music fans get ready to make your money work harder - zZounds has the solution to all your music-making needs for prices that won’t break the bank.",
   "rating": 4.5,
   "reviews": 448,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "Z",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/zzounds.png",
+    "alt": "zZounds logo"
   },
   "offers": [
     {
@@ -25,9 +27,21 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for zZounds.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 9,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "zzounds-8717052",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off – Save on Your Order Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for zZounds.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "zzounds-8717053",
@@ -39,18 +53,6 @@
       "expires": "2026-12-26",
       "verified": false,
       "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zzounds-8717052",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off – Save on Your Order Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for zZounds.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

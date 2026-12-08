@@ -1,7 +1,7 @@
 {
   "slug": "michaels",
   "name": "Michaels",
-  "category": "Home & Living",
+  "category": "Crafts",
   "tagline": "Michaels practically pays you to feed your crafting habit with their revamped rewards program that earns you up to 9% back on every purchase.",
   "rating": 4.5,
   "reviews": 466,
@@ -13,34 +13,11 @@
   "returns": "",
   "logo": {
     "text": "M",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/michaels.jpg",
+    "alt": "Michaels logo"
   },
   "offers": [
-    {
-      "id": "michaels-8517979",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 20% Off Your Order at Michaels",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 586,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "michaels-8517982",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Michaels Discount Code: 40% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 376,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
     {
       "id": "michaels-8561041",
       "type": "deal",
@@ -50,8 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 139,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 67,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "michaels-8636649",
@@ -62,19 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 85,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "michaels-8636650",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Claim 30% Off Michaels Online — Use Promo Code Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 41,
+      "uses": 42,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +52,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 39,
+      "uses": 40,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "michaels-8636650",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Claim 30% Off Michaels Online — Use Promo Code Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 23,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "michaels-8843283",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "Get 40% Off Regular-Price Purchases at Michaels",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,67 +88,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 23,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "michaels-8614579",
+      "id": "michaels-8738371",
       "type": "deal",
-      "badge": "20%",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Score 20% Off Your Order",
+      "title": "30% Off – Shop Online at Michaels Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
-      "expires": "2026-12-19",
+      "expires": "2026-12-31",
       "verified": false,
-      "uses": 20,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "michaels-8517980",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Get 25% Off Your Order with Michaels Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 14,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "michaels-8843283",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Get 40% Off Regular-Price Purchases at Michaels",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "michaels-8614578",
-      "type": "deal",
-      "badge": "6%",
-      "badgeSub": "OFF",
-      "title": "6% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "michaels-8561039",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Receive 20% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 6,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -170,53 +112,17 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "michaels-8807487",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Take 30% Off Every Regular-Price Order Online All Cyber Monday Long",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
-      "expires": "2026-12-07",
-      "verified": false,
       "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "michaels-8698724",
+      "id": "michaels-8614579",
       "type": "deal",
-      "badge": "40%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "40% Off - Shop Regular-Price Purchases at Michaels Now",
+      "title": "Score 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
-      "expires": "2026-12-25",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "michaels-8517981",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 30% Off Your Order at Michaels",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "michaels-8738371",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off – Shop Online at Michaels Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
-      "expires": "2026-12-31",
+      "expires": "2026-12-19",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -230,19 +136,43 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
       "expires": "2026-12-15",
       "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "michaels-8561039",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Receive 20% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "michaels-8614578",
+      "type": "deal",
+      "badge": "6%",
+      "badgeSub": "OFF",
+      "title": "6% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
+      "expires": "2026-12-19",
+      "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "michaels-8517983",
+      "id": "michaels-8698724",
       "type": "deal",
-      "badge": "30%",
+      "badge": "40%",
       "badgeSub": "OFF",
-      "title": "30% Off Your Order: Michaels Coupon",
+      "title": "40% Off - Shop Regular-Price Purchases at Michaels Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michaels.",
-      "expires": "2026-12-08",
+      "expires": "2026-12-25",
       "verified": false,
-      "uses": 28,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "KS",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/katesomerville.webp",
+    "alt": "Kate Somerville logo"
   },
   "offers": [
     {
@@ -23,35 +25,11 @@
       "badgeSub": "SHIPPING",
       "title": "Today Only! Free Shipping On Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "katesomerville-8897339",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at Kate Somerville",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "katesomerville-8883633",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Kate Somerville Skincare Discount Code: 20% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "katesomerville-8416707",
@@ -60,9 +38,21 @@
       "badgeSub": "OFF",
       "title": "20% Off Skincare Serums at Kate Somerville",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "katesomerville-8897339",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Shop Kate Somerville Storewide Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "15% Off (Storewide) at Kate Somerville",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,21 +74,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Select Items at Kate Somerville",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "katesomerville-8332629",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Receive 15% Off with Coupon Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +86,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +98,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Order w/ Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,33 +110,21 @@
       "badgeSub": "OFF",
       "title": "Kate Somerville Skincare Promo Code: 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "katesomerville-8332628",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Item on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "katesomerville-8775213",
+      "id": "katesomerville-8883633",
       "type": "deal",
-      "badge": "40%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Kate Somerville Coupon: 40% Off Your Order",
+      "title": "20% Off – Kate Somerville Skincare",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 0,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -166,9 +132,9 @@
       "type": "deal",
       "badge": "$50",
       "badgeSub": "OFF",
-      "title": "Kate Somerville Code: $50 Off Your $200+ Orders",
+      "title": "$50 Off Your $200+ Orders — Shop Kate Somerville Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,43 +146,19 @@
       "badgeSub": "OFF",
       "title": "Kate Somerville Skincare Promo Code: Get Up to 25% Off Retinol Firming Eye Cream",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "katesomerville-8332630",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off with Kate Somerville Skincare Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "katesomerville-8775211",
+      "id": "katesomerville-8923767",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Kate Somerville Skincare Coupon Code: Free Gift on Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "katesomerville-8775210",
-      "type": "deal",
-      "badge": "30%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Take 30% Off Sitewide at Kate Somerville with Promo Code",
+      "title": "Kate Somerville Skincare Coupon: 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,9 +170,9 @@
       "badgeSub": "OFF",
       "title": "Kate Somerville Coupon: $15 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -238,19 +180,7 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Skincare Serums at Kate Somerville",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "katesomerville-8897338",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at Kate Somerville",
+      "title": "20% Off – Shop Kate Somerville Serums Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2027-01-02",
       "verified": false,
@@ -262,11 +192,95 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Select Items at Kate Somerville",
+      "title": "20% Off – Reveal Smoother, Brighter Skin with Kate Somerville",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "katesomerville-8897338",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Get Radiant Skin with Kate Somerville",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2027-01-02",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "katesomerville-8332629",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Receive 15% Off with Coupon Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "katesomerville-8332628",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Free Item on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "katesomerville-8775213",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "Kate Somerville Coupon: 40% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "katesomerville-8332630",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off with Kate Somerville Skincare Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "katesomerville-8775211",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Kate Somerville Skincare Coupon Code: Free Gift on Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "katesomerville-8775210",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Take 30% Off Sitewide at Kate Somerville with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -322,11 +336,11 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Today Only! Free Shipping On Your Order",
+      "title": "Enjoy Free Shipping on Your Order Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,19 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "katesomerville-8853492",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Cyber Monday Savings With 30% Off Sitewide Plus Free Gifts at $100 and $250",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-25",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +568,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kate Somerville.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

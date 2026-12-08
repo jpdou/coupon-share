@@ -13,34 +13,11 @@
   "returns": "",
   "logo": {
     "text": "W",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/winzip.webp",
+    "alt": "WinZip logo"
   },
   "offers": [
-    {
-      "id": "winzip-8075894",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off WinZip Pro Suite at WinZip",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for WinZip.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "winzip-8902596",
-      "type": "deal",
-      "badge": "$45",
-      "badgeSub": "OFF",
-      "title": "$45 Off – Get Plan Ultimate (ssss) at WinZip for Premium Features and Protection",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for WinZip.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
     {
       "id": "winzip-8902595",
       "type": "deal",
@@ -48,10 +25,11 @@
       "badgeSub": "OFF",
       "title": "83% Off – Grab WinZip Ultimate Suite Now (Special Restrictions Apply)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for WinZip.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "winzip-8902594",
@@ -62,7 +40,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for WinZip.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 0,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "winzip-8902596",
+      "type": "deal",
+      "badge": "$45",
+      "badgeSub": "OFF",
+      "title": "$45 Off – Get Plan Ultimate (ssss) at WinZip for Premium Features and Protection",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for WinZip.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "winzip-8075894",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off WinZip Pro Suite at WinZip",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for WinZip.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

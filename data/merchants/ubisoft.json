@@ -1,7 +1,7 @@
 {
   "slug": "ubisoft",
   "name": "Ubisoft",
-  "category": "Entertainment",
+  "category": "Toys Games",
   "tagline": "Ubisoft, a leader in the gaming industry, offers an extensive collection of thrilling titles.",
   "rating": 4.5,
   "reviews": 458,
@@ -13,21 +13,35 @@
   "returns": "",
   "logo": {
     "text": "U",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/ubisoft.webp",
+    "alt": "Ubisoft logo"
   },
   "offers": [
     {
-      "id": "ubisoft-8854660",
+      "id": "ubisoft-7990520",
       "type": "deal",
-      "badge": "20%",
+      "badge": "$1",
       "badgeSub": "OFF",
-      "title": "Cyber Monday Is On - Extra 20% Off Ubisoft Games",
+      "title": "$1 Off Select Items at Ubisoft",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
-      "expires": "2026-12-07",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "ubisoft-7990521",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "1 Cent Off Storewide at Ubisoft",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "ubisoft-8902312",
@@ -36,31 +50,7 @@
       "badgeSub": "OFFER",
       "title": "Save on Assassins Creed Mirage Deluxe Edition at Ubisoft with Deluxe Extras",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ubisoft-7351287",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping Storewide at Ubisoft",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ubisoft-7990519",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift Storewide at Ubisoft",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,21 +62,81 @@
       "badgeSub": "GIFT",
       "title": "Claim a Free Gift Storewide at Ubisoft Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "ubisoft-7990520",
+      "id": "ubisoft-8846664",
       "type": "deal",
       "badge": "$1",
       "badgeSub": "OFF",
-      "title": "$1 Off Select Items at Ubisoft",
+      "title": "$1 Off – Shop Select Items at Ubisoft",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
-      "expires": "2027-01-03",
+      "expires": "2026-12-28",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ubisoft-7351287",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping Storewide at Ubisoft",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ubisoft-7990519",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Free Gift Storewide at Ubisoft",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ubisoft-8846665",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Enjoy a Free Gift Across the Ubisoft Store",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ubisoft-8846666",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping on All Items at Ubisoft",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ubisoft-8846667",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "1 Cent Off – Shop Ubisoft Storewide Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +148,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -110,67 +160,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
       "expires": "2027-02-12",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ubisoft-7990521",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "1 Cent Off Storewide at Ubisoft",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ubisoft-8846666",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping Storewide at Ubisoft",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
-      "expires": "2026-12-28",
-      "verified": false,
       "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ubisoft-8846667",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "1 Cent Off Storewide at Ubisoft",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ubisoft-8846664",
-      "type": "deal",
-      "badge": "$1",
-      "badgeSub": "OFF",
-      "title": "$1 Off Select Items at Ubisoft",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ubisoft-8846665",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift Storewide at Ubisoft",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ubisoft.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

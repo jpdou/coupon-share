@@ -1,7 +1,7 @@
 {
   "slug": "schwinn",
   "name": "Schwinn",
-  "category": "Sports & Fitness",
+  "category": "Bikes",
   "tagline": "Schwinn is running a sale that knocks up to 50% off select bikes while supplies last, and that covers Cruiser, Hybrid, Kids, Mountain, and Road categories.",
   "rating": 4.5,
   "reviews": 482,
@@ -13,7 +13,9 @@
   "returns": "Free returns",
   "logo": {
     "text": "S",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/schwinn.webp",
+    "alt": "Schwinn logo"
   },
   "offers": [
     {

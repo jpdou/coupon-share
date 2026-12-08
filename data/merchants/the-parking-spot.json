@@ -1,7 +1,7 @@
 {
   "slug": "the-parking-spot",
   "name": "The Parking Spot",
-  "category": "Car & Automotive",
+  "category": "Parking",
   "tagline": "The Parking Spot makes airport parking actually rewarding with their free Spot Club loyalty program.",
   "rating": 4.5,
   "reviews": 476,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "TP",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/the-parking-spot.webp",
+    "alt": "The Parking Spot logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
       "expires": "2027-01-05",
       "verified": false,
-      "uses": 18,
+      "uses": 26,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 6,
+      "uses": 19,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,31 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "the-parking-spot-8426129",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Airport Parking Reservations 30% Off at The Parking Spot",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "the-parking-spot-8426133",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Parking",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 2,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,7 +74,67 @@
       "badgeSub": "OFF",
       "title": "25% Off – Keep More Money at Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "the-parking-spot-8426129",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Airport Parking Reservations 30% Off at The Parking Spot",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "the-parking-spot-8426133",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Parking",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "the-parking-spot-8479118",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Take 25% Off Parking Reservations at The Parking Spot",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "the-parking-spot-8899150",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Reserve Cyber Monday Pay-Now Parking Today at The Parking Spot",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "the-parking-spot-8738691",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Save More on Travel in Select Markets",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
+      "expires": "2026-12-31",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,21 +146,9 @@
       "badgeSub": "OFF",
       "title": "Take 20% Off - The Parking Spot Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "the-parking-spot-8775903",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "The Parking Spot Discount Code: 15% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,33 +158,9 @@
       "badgeSub": "OFF",
       "title": "20% Off With Code: The Parking Spot Discount",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "the-parking-spot-8479118",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Take 25% Off Parking Reservations at The Parking Spot",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "the-parking-spot-8899150",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off – Reserve Cyber Monday Pay-Now Parking Today at The Parking Spot",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -167,6 +169,18 @@
       "badge": "25%",
       "badgeSub": "OFF",
       "title": "The Parking Spot Coupon: 25% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "the-parking-spot-8775903",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "The Parking Spot Discount Code: 15% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
       "expires": "2027-01-05",
       "verified": false,
@@ -207,18 +221,6 @@
       "expires": "2026-12-31",
       "verified": false,
       "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "the-parking-spot-8738691",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off – Save More on Travel in Select Markets",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 6,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Parking Spot.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 7,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

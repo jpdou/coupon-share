@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "W",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/wondercide.webp",
+    "alt": "Wondercide logo"
   },
   "offers": [
     {
@@ -25,21 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Wondercide.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "wondercide-8700634",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Save on Everything You Buy",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Wondercide.",
-      "expires": "2026-12-24",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "wondercide-7351696",
@@ -47,6 +37,18 @@
       "badge": "15%",
       "badgeSub": "OFF",
       "title": "15% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Wondercide.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "wondercide-8700634",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Save on Everything You Buy",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Wondercide.",
       "expires": "2026-12-24",
       "verified": false,

@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "L",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/lodge.webp",
+    "alt": "Lodge logo"
   },
   "offers": [
-    {
-      "id": "lodge-7989497",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off (Storewide) at Lodge Cast Iron",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "lodge-8378322",
       "type": "deal",
@@ -36,9 +25,22 @@
       "badgeSub": "OFF",
       "title": "20% Off (Storewide) at Lodge Cast Iron",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "lodge-7989497",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off (Storewide) at Lodge Cast Iron",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +50,93 @@
       "badgeSub": "OFF",
       "title": "5% Off (Storewide) at Lodge Cast Iron",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lodge-7349608",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off Storewide at Lodge Cast Iron",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lodge-7349611",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide at Lodge Cast Iron",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lodge-7349603",
+      "type": "deal",
+      "badge": "17%",
+      "badgeSub": "OFF",
+      "title": "17% Off Storewide at Lodge Cast Iron",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lodge-7989495",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off (Storewide) at Lodge Cast Iron",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lodge-8901103",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off - Enjoy Even Heating with Lodge Cast Iron",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lodge-7349604",
+      "type": "deal",
+      "badge": "11%",
+      "badgeSub": "OFF",
+      "title": "11% Off Storewide at Lodge Cast Iron",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lodge-7349607",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Essential Enamel Dutch Oven at Lodge Cast Iron",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,7 +146,19 @@
       "badgeSub": "OFF",
       "title": "15% Off Select Items at Lodge Cast Iron",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lodge-7989496",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off (Storewide) at Lodge Cast Iron",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -73,114 +171,6 @@
       "title": "17% Off – Storewide Savings on Lodge Cast Iron",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
       "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lodge-8615675",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Up To 20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
-      "expires": "2026-12-17",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lodge-7349608",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off Storewide at Lodge Cast Iron",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lodge-7349611",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at Lodge Cast Iron",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lodge-7349603",
-      "type": "deal",
-      "badge": "17%",
-      "badgeSub": "OFF",
-      "title": "17% Off Storewide at Lodge Cast Iron",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lodge-7989495",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off (Storewide) at Lodge Cast Iron",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lodge-8901103",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off - Enjoy Even Heating with Lodge Cast Iron",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lodge-7349604",
-      "type": "deal",
-      "badge": "11%",
-      "badgeSub": "OFF",
-      "title": "11% Off Storewide at Lodge Cast Iron",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lodge-7349607",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Essential Enamel Dutch Oven at Lodge Cast Iron",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lodge-7989496",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at Lodge Cast Iron",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
-      "expires": "2027-01-04",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -234,27 +224,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "lodge-8854534",
+      "id": "lodge-8845940",
       "type": "deal",
-      "badge": "20%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Cyber Monday Is Here: 20% Off Lodge Orders Over $100",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lodge-8845943",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off (Storewide) at Lodge Cast Iron",
+      "title": "10% Off Storewide at Lodge Cast Iron – Upgrade Your Cookware",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -262,23 +240,11 @@
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "5% Off (Storewide) at Lodge Cast Iron",
+      "title": "5% Off – Shop Lodge Cast Iron Storewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lodge-8845945",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "2 Days Only! 20% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 10,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -286,23 +252,35 @@
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "5% Off (Storewide) at Lodge Cast Iron",
+      "title": "5% Off – Shop Lodge Cast Iron Storewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "lodge-8845940",
+      "id": "lodge-8845943",
       "type": "deal",
-      "badge": "10%",
+      "badge": "$10",
       "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at Lodge Cast Iron",
+      "title": "$10 Off – Shop Storewide at Lodge Cast Iron Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lodge-8845945",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop Sitewide for 2 Days Only",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,19 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lodge-8649657",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Select Items at Lodge Cast Iron",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +304,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 7,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lodge-8649657",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Select Items at Lodge Cast Iron",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
+      "expires": "2026-12-10",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +364,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lodge-8615675",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Up To 20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
+      "expires": "2026-12-17",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lodge.",
       "expires": "2100-01-01",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

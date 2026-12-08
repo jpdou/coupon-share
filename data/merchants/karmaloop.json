@@ -9,49 +9,27 @@
   "website": "karmaloop.com",
   "websiteUrl": "https://www.karmaloop.com",
   "founded": 0,
-  "shipping": "Free Shipping on $100+",
+  "shipping": "",
   "returns": "",
   "logo": {
     "text": "K",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/karmaloop.webp",
+    "alt": "Karmaloop logo"
   },
   "offers": [
     {
-      "id": "karmaloop-8883631",
+      "id": "karmaloop-8820980",
       "type": "deal",
-      "badge": "20%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Karmaloop Coupon Code: 20% Off Your Order",
+      "title": "15% Off Selected Products at Karmaloop",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "karmaloop-8897333",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping on $100+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "karmaloop-8897332",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 10% Discount Using This Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "karmaloop-8416654",
@@ -60,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "25% Off Lilianas Shoes at Karmaloop",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +50,33 @@
       "badgeSub": "OFF",
       "title": "40% Off Clearance Items at Karmaloop",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "karmaloop-8416655",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "karmaloop-8416653",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Karmaloop Coupon Code: 25% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,9 +86,45 @@
       "badgeSub": "OFF",
       "title": "Up to 50% Off Your Purchase w/ Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "karmaloop-8416651",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Karmaloop.com Coupon: Extra 30% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "karmaloop-8416650",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Karmaloop Coupon: 25% Off All Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "karmaloop-8883631",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop Karmaloop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +134,21 @@
       "badgeSub": "OFF",
       "title": "Karmaloop.com Promo Code: Extra 25% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "karmaloop-8897333",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "$100+ Free Shipping — Shop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "Karmaloop Coupon: 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "Karmaloop.com Promo Code: Extra 30% Off Select Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "Get 5% Off With Promo Code Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "Karmaloop Coupon: 30% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "Karmaloop.com Promo Code: 25% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +218,7 @@
       "badgeSub": "OFF",
       "title": "Enjoy 10% Discount Using This Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +230,7 @@
       "badgeSub": "OFF",
       "title": "Take 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,7 +242,7 @@
       "badgeSub": "OFF",
       "title": "Save Up To 30% With The Discount Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,7 +254,7 @@
       "badgeSub": "OFF",
       "title": "$25 Off $100+ at Karmaloop with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,7 +266,7 @@
       "badgeSub": "OFF",
       "title": "Get 25% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,7 +278,7 @@
       "badgeSub": "OFF",
       "title": "Karmaloop Coupon: 30% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -238,57 +288,33 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Get 15% Discount On $100+ Looped In Orders",
+      "title": "15% Off $100+ Orders at Looped In",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "karmaloop-8842968",
+      "id": "karmaloop-8897332",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Redeem Now and Save Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "karmaloop-8820979",
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Get 25% Off Your Order",
+      "title": "25% Off Lilianas Shoes at Karmaloop",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "karmaloop-8842967",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Karmaloop Coupon: 30% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "karmaloop-8842980",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Karmaloop Coupon Code: 25% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "karmaloop-8842981",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2026-12-28",
+      "expires": "2026-12-27",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -330,11 +356,35 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "karmaloop-8842968",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Get 25% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "karmaloop-8842974",
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
       "title": "Karmaloop.com Promo Code: Extra 30% Off Select Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "karmaloop-8842967",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Karmaloop Coupon: 30% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
       "expires": "2026-12-28",
       "verified": false,
@@ -414,73 +464,25 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "karmaloop-8646893",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "Save $25 on Orders $75+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "karmaloop-8820980",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Selected Products at Karmaloop",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "karmaloop-8416655",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "karmaloop-8416653",
+      "id": "karmaloop-8842980",
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
       "title": "Karmaloop Coupon Code: 25% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "karmaloop-8416651",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Karmaloop.com Coupon: Extra 30% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-28",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "karmaloop-8416650",
+      "id": "karmaloop-8842981",
       "type": "deal",
-      "badge": "25%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Karmaloop Coupon: 25% Off All Orders",
+      "title": "20% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-28",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -498,15 +500,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "karmaloop-8820979",
+      "id": "karmaloop-8646893",
       "type": "deal",
-      "badge": "25%",
+      "badge": "$25",
       "badgeSub": "OFF",
-      "title": "25% Off Lilianas Shoes at Karmaloop",
+      "title": "Save $25 on Orders $75+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Karmaloop.",
-      "expires": "2026-12-27",
+      "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

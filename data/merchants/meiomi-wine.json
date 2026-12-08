@@ -1,7 +1,7 @@
 {
   "slug": "meiomi-wine",
   "name": "Meiomi Wine",
-  "category": "Food & Drink",
+  "category": "Wine Alcohol",
   "tagline": "Meiomi's Wine Club takes 15% to 20% off every order, and that's the kind of deal that makes sense if you already have a favorite bottle.",
   "rating": 4.5,
   "reviews": 480,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "MW",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/meiomi-wine.webp",
+    "alt": "Meiomi Wine logo"
   },
   "offers": [
     {

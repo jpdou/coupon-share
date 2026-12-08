@@ -1,7 +1,7 @@
 {
   "slug": "isotonix",
   "name": "Isotonix",
-  "category": "Beauty",
+  "category": "Vitamins Supplements",
   "tagline": "Get 20% off the first $100 of your first Isotonix order — that's up to $20 back in your pocket when you register.",
   "rating": 4.5,
   "reviews": 455,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "I",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/isotonix.webp",
+    "alt": "Isotonix logo"
   },
   "offers": [
     {
@@ -23,7 +25,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Isotonix",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Isotonix.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
@@ -36,33 +38,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Isotonix",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Isotonix.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "isotonix-8845762",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at Isotonix",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Isotonix.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "isotonix-8845761",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at Isotonix",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Isotonix.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +52,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Isotonix.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "isotonix-8845762",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Across Isotonix",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Isotonix.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "isotonix-8845761",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Across Isotonix",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Isotonix.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Isotonix.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

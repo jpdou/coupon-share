@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "M",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/moonbrew.webp",
+    "alt": "MoonBrew logo"
   },
   "offers": [
     {
@@ -25,21 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MoonBrew.",
       "expires": "2027-01-01",
       "verified": true,
-      "uses": 5,
+      "uses": 2,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
       "featured": true
-    },
-    {
-      "id": "moonbrew-8854446",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Save 30% Sitewide on MoonBrew Sleep Treats This Cyber Monday",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for MoonBrew.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "moonbrew-8378537",
@@ -48,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "$5 Off Storewide at MoonBrew",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MoonBrew.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -58,11 +48,11 @@
       "type": "deal",
       "badge": "$5",
       "badgeSub": "OFF",
-      "title": "$5 Off Storewide at MoonBrew",
+      "title": "$5 Off – Shop MoonBrew Storewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MoonBrew.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MoonBrew.",
       "expires": "2027-01-22",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
     },
     {
@@ -86,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MoonBrew.",
       "expires": "2027-01-08",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
     }
   ]

@@ -13,34 +13,11 @@
   "returns": "",
   "logo": {
     "text": "R",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/ritani.jpg",
+    "alt": "Ritani logo"
   },
   "offers": [
-    {
-      "id": "ritani-8776448",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off – Shop Select Ritani Items Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ritani.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "ritani-8255924",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "$25 Off Storewide - Claim Your Ritani Deal Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ritani.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
     {
       "id": "ritani-8778306",
       "type": "deal",
@@ -50,8 +27,33 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ritani.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 2,
-      "terms": "Enjoy 45% off select styles at Ritani with promo code BFCM45. This limited-time offer applies to select items only and exclusions may apply.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 1,
+      "terms": "Enjoy 45% off select styles at Ritani with promo code BFCM45. This limited-time offer applies to select items only and exclusions may apply.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "ritani-8776448",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Shop Select Ritani Items Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ritani.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ritani-8255924",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "$25 Off Storewide - Claim Your Ritani Deal Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ritani.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "ritani-8739260",
@@ -62,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ritani.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ritani.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "Get a combined discount on eligible natural diamonds — 2% reflected in price and an additional 3% off with promo code SAVE3 at checkout.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -90,18 +92,6 @@
       "terms": "Enjoy 40% off select IGI certified lab-grown diamond jewelry at Ritani using promo code BFCM40. Restrictions and exclusions apply.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "ritani-8778308",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off – Save on Timeless Ritani Jewelry",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ritani.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 0,
-      "terms": "Enjoy 30% off qualifying lab-grown diamonds, settings, wedding rings, and select jewelry at Ritani using promo code BFCM30. Offer excludes certain natural diamonds and gemstones.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "ritani-8776447",
       "type": "deal",
       "badge": "$25",
@@ -114,6 +104,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "ritani-8778308",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Save on Timeless Ritani Jewelry",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ritani.",
+      "expires": "2026-12-10",
+      "verified": false,
+      "uses": 0,
+      "terms": "Enjoy 30% off qualifying lab-grown diamonds, settings, wedding rings, and select jewelry at Ritani using promo code BFCM30. Offer excludes certain natural diamonds and gemstones.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "ritani-8650940",
       "type": "deal",
       "badge": "30%",
@@ -122,7 +124,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ritani.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

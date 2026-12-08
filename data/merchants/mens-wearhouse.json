@@ -1,7 +1,7 @@
 {
   "slug": "mens-wearhouse",
   "name": "Men's Wearhouse",
-  "category": "Fashion",
+  "category": "Suits Mens Formal",
   "tagline": "Men's Wearhouse makes looking sharp surprisingly affordable with clearance items up to 70% off original prices and everyday online deals like suits for $129.99.",
   "rating": 4.5,
   "reviews": 454,
@@ -13,7 +13,9 @@
   "returns": "90-day returns",
   "logo": {
     "text": "MW",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/mens-wearhouse.webp",
+    "alt": "Men's Wearhouse logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 13,
+      "uses": 41,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 20,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -46,95 +48,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Storewide at Men's Wearhouse",
+      "title": "15% Off – Upgrade Your Workwear at Men's Wearhouse",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8517974",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Take 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8897846",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Take 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8883844",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Take 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8822175",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "$15 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8561033",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Men's Wearhouse",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8418845",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Up to 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8418841",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Score 15% Off Your Purchase at Men's Wearhouse",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,7 +62,43 @@
       "badgeSub": "OFF",
       "title": "Men's Wearhouse Promo Code: 15% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8418845",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Up to 10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8418839",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Take 15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8418841",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Score 15% Off Your Purchase at Men's Wearhouse",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -154,9 +108,9 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Select Items at Men's Wearhouse",
+      "title": "15% Off – Refresh Your Wardrobe at Men's Wearhouse",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,103 +122,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Select Items at Men's Wearhouse",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8418839",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Take 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8477955",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Men's Wearhouse Promo Code:",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8418842",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Purchase with Men's Wearhouse Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8883846",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Take 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8843273",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Men's Wearhouse Discount Code: 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-7987693",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Select Items at Men's Wearhouse",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8418835",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Men's Wearhouse Discount Code: Get Free Shipping on Any Item",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8843272",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Order with Men's Wearhouse Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -274,81 +132,9 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Get 15% Off Your Purchase",
+      "title": "15% Off – Save on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8332214",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Men's Wearhouse: Shop Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8883843",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8418828",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Men's Wearhouse Coupon: 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8883845",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Take 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8843274",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Select Items at Men's Wearhouse",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8822170",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Men's Wearhouse Coupon: 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -359,42 +145,6 @@
       "badge": "15%",
       "badgeSub": "OFF",
       "title": "Take 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8822173",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Take 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8822174",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Purchase with Men's Wearhouse Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8822176",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Select Styles Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-27",
       "verified": false,
@@ -414,6 +164,258 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "mens-wearhouse-8477955",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Men's Wearhouse Promo Code:",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8897846",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off - Cut Your Order Total Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8418842",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Purchase with Men's Wearhouse Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8883846",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Order, More Savings for You",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8843273",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Shop Men's Wearhouse Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-7987693",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Select Items at Men's Wearhouse",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8418835",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Men's Wearhouse Discount Code: Get Free Shipping on Any Item",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8843272",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Shop Men's Wearhouse Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8332214",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Storewide at Men's Wearhouse: Shop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8883844",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Order, More Savings for You",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 12,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8924060",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Refresh Your Wardrobe at Men's Wearhouse",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8924059",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Order for More Savings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8883843",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Order – Keep More in Your Pocket",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8418828",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Men's Wearhouse Coupon: 10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8883845",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Discount on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8843274",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Refresh Your Wardrobe at Men's Wearhouse",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8822170",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Men's Wearhouse Coupon: 10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8822173",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Take 15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8822174",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Purchase with Men's Wearhouse Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8822176",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Select Styles Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8822175",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "$15 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "mens-wearhouse-8254889",
       "type": "deal",
       "badge": "15%",
@@ -422,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +472,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mens-wearhouse-8561033",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Storewide at Men's Wearhouse",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 31,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +568,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,7 +592,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -590,7 +604,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -602,7 +616,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -614,7 +628,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -626,31 +640,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8517973",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off with Men's Wearhouse Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mens-wearhouse-8517972",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Enjoy 15% Off Your Purchase at Men's Wearhouse Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Men's Wearhouse.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

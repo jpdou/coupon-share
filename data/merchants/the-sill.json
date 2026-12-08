@@ -13,9 +13,24 @@
   "returns": "",
   "logo": {
     "text": "TS",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/the-sill.webp",
+    "alt": "The Sill logo"
   },
   "offers": [
+    {
+      "id": "the-sill-8727843",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Order Now and Save",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Sill.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "the-sill-8776796",
       "type": "deal",
@@ -23,11 +38,10 @@
       "badgeSub": "OFF",
       "title": "25% Off – Grab 5 Unique Plants This Black Friday",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Sill.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "the-sill-8727846",
@@ -59,18 +73,6 @@
       "badge": "60%",
       "badgeSub": "OFF",
       "title": "60% Off – First Order With Free Delivery",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Sill.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "the-sill-8727843",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Order Now and Save",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Sill.",
       "expires": "2026-12-29",
       "verified": false,

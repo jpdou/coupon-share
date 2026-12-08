@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "T",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/travelocity.webp",
+    "alt": "Travelocity logo"
   },
   "offers": [
     {
@@ -25,21 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Travelocity.",
       "expires": "2027-01-01",
       "verified": true,
-      "uses": 6,
+      "uses": 5,
       "terms": "This coupon code discount applies only to a qualifying stand-alone hotel (not a hotel booking in combination with any other product such as flight + hotel, or flight + hotel + car) booked on the Travelocity app that are pre-paid at the time of booking (subject to the restrictions set out in the terms and conditions below).. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
       "featured": true
-    },
-    {
-      "id": "travelocity-8902799",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "15 Off – Select Hotels With Free Gift Included",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Travelocity.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "travelocity-8902798",
@@ -48,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "20% Off - Save on Everything Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Travelocity.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +50,21 @@
       "badgeSub": "OFF",
       "title": "8% Off – Enjoy Extra Savings on Select Hotels",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Travelocity.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "travelocity-8902799",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "15 Off – Select Hotels With Free Gift Included",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Travelocity.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

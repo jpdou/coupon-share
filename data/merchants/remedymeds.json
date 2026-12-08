@@ -1,7 +1,7 @@
 {
   "slug": "remedymeds",
   "name": "RemedyMeds",
-  "category": "Beauty",
+  "category": "Diet Fitness",
   "tagline": "RemedyMeds is a US-based online health service that runs on a simple month-to-month basis.",
   "rating": 4.5,
   "reviews": 251,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "R",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/remedymeds.jpg",
+    "alt": "RemedyMeds logo"
   },
   "offers": [
     {

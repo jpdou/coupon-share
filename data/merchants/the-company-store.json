@@ -1,7 +1,7 @@
 {
   "slug": "the-company-store",
   "name": "The Company Store",
-  "category": "Home & Living",
+  "category": "Bedding",
   "tagline": "The Company Store is running a Friends & Family Event with 25% off almost everything, and their clearance section goes even further, with savings up to 75% on home essentials.",
   "rating": 4.5,
   "reviews": 488,
@@ -13,17 +13,19 @@
   "returns": "100-day returns",
   "logo": {
     "text": "TC",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/the-company-store.webp",
+    "alt": "The Company Store logo"
   },
   "offers": [
     {
-      "id": "the-company-store-8884438",
+      "id": "the-company-store-8884436",
       "type": "deal",
-      "badge": "60%",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Up To 60% Off Epic Deals + 30% Off Everything Else",
+      "title": "30% Off – Enjoy Extra Savings at The Company Store",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
@@ -36,33 +38,9 @@
       "badgeSub": "OFF",
       "title": "Get 40% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "the-company-store-8884436",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off With The Company Store Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "the-company-store-8727248",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Your Purchase at The Company Store",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,7 +50,7 @@
       "badgeSub": "OFF",
       "title": "30% Off: The Company Store Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -82,11 +60,23 @@
       "type": "deal",
       "badge": "60%",
       "badgeSub": "OFF",
-      "title": "Up To 60% Off Cyber Deals + 30% Off Everything Else",
+      "title": "Up to 60% Off Cyber Deals + 30% Off Everything Else—Shop Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "the-company-store-8884438",
+      "type": "deal",
+      "badge": "60%",
+      "badgeSub": "OFF",
+      "title": "Up To 60% Off Epic Deals + 30% Off Everything Else",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,7 +86,7 @@
       "badgeSub": "OFF",
       "title": "Take 30% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +98,7 @@
       "badgeSub": "OFFER",
       "title": "Save Money The Company Store Company Cotton Voile Quilt Full Queen at The Company Store",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,7 +110,7 @@
       "badgeSub": "OFF",
       "title": "Up to 15% Off Your Order with Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -130,11 +120,11 @@
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Take 30% Off Select Items",
+      "title": "30% Off – Select Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +134,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Select Items at The Company Store",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -154,23 +144,11 @@
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
-      "title": "Score Up to 40% Off Your Order",
+      "title": "Up to 40% Off – Save More on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "the-company-store-8775873",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Score 10% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -194,29 +172,29 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "the-company-store-8809494",
+      "id": "the-company-store-8775873",
       "type": "deal",
-      "badge": "30%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Save on Bedding and Bath with Extra 30% Off Orders of $100+ This Cyber Monday",
+      "title": "Score 10% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
-      "expires": "2026-12-07",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "the-company-store-8826203",
+      "id": "the-company-store-8844549",
       "type": "deal",
-      "badge": "15%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Up to 15% Off Your Order with Discount Code",
+      "title": "20% Off – Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
-      "expires": "2026-12-27",
+      "expires": "2026-12-28",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -242,7 +220,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -258,13 +236,13 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "the-company-store-8844549",
+      "id": "the-company-store-8826203",
       "type": "deal",
-      "badge": "20%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Get 20% Off Your Purchase",
+      "title": "Up to 15% Off Your Order with Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
-      "expires": "2026-12-28",
+      "expires": "2026-12-27",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -315,6 +293,18 @@
       "expires": "2026-12-29",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "the-company-store-8727248",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Your Purchase at The Company Store",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Company Store.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

@@ -1,7 +1,7 @@
 {
   "slug": "pipsticks",
   "name": "Pipsticks",
-  "category": "Gifts",
+  "category": "Party Supplies",
   "tagline": "Pipsticks is the sticker subscription that actually delivers, literally.",
   "rating": 4.5,
   "reviews": 479,
@@ -13,33 +13,23 @@
   "returns": "30-day returns",
   "logo": {
     "text": "P",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/pipsticks.webp",
+    "alt": "Pipsticks logo"
   },
   "offers": [
-    {
-      "id": "pipsticks-8901620",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Refresh Your Sticker Supplies at Pipsticks",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "pipsticks-8846278",
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "30% Off Subscriptions at Pipsticks",
+      "title": "30% Off – Get Pipsticks Stickers Delivered With a Subscription",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "pipsticks-7353929",
@@ -48,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Pipsticks",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,7 +50,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Subscription at Pipsticks",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Pipsticks",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "20% Off On Your First Month at Pipsticks",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,7 +86,7 @@
       "badgeSub": "OFF",
       "title": "30% Off Storewide at Pipsticks",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,9 +98,21 @@
       "badgeSub": "OFF",
       "title": "25% Off Select Catgories at Pipsticks",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pipsticks-8901620",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Refresh Your Sticker Supplies at Pipsticks",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide (Non-gift) at Pipsticks",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at Pipsticks",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at Pipsticks",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "20% Off (Storewide) at Pipsticks",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Pipsticks",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Pipsticks",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "$5 Off Your Subscription at Pipsticks",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "$10 Off Any Subscription Plans at Pipsticks",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,7 +218,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Pipsticks",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,21 +230,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Subscription at Pipsticks",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pipsticks-8901625",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Shop Pipsticks Storewide Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -258,7 +248,127 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "pipsticks-8901623",
+      "id": "pipsticks-8901625",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Shop Pipsticks Storewide Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pipsticks-8901618",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Refresh Your Sticker Stash at Pipsticks",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pipsticks-8901619",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off - Refresh Your Pipsticks Craft Stash Storewide (Excludes Gifts)",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pipsticks-8901612",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – Subscribe to Any Pipsticks Plan Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pipsticks-8901613",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 Off – Claim Your Pipsticks Subscription Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pipsticks-8901610",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off - Get Monthly Sticker Packs to Spark Creativity with Pipsticks",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pipsticks-8901611",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Save on Pipsticks Supplies for More Creative Fun",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pipsticks-8901616",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Refresh Your Sticker Supplies at Pipsticks",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pipsticks-8901617",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Refresh Your Sticker Stash at Pipsticks",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pipsticks-8901614",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Save on All Pipsticks Stickers and Kits",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pipsticks-8901615",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
@@ -282,6 +392,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "pipsticks-8901623",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Shop Pipsticks Storewide Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "pipsticks-8901621",
       "type": "deal",
       "badge": "25%",
@@ -294,147 +416,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "pipsticks-8901619",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off - Refresh Your Pipsticks Craft Stash Storewide (Excludes Gifts)",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pipsticks-8901618",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Refresh Your Sticker Stash at Pipsticks",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pipsticks-8901617",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Refresh Your Sticker Stash at Pipsticks",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pipsticks-8901616",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Refresh Your Sticker Supplies at Pipsticks",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pipsticks-8901615",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Shop Pipsticks Storewide Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pipsticks-8901614",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Save on All Pipsticks Stickers and Kits",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pipsticks-8901613",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "$5 Off – Claim Your Pipsticks Subscription Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pipsticks-8901612",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off – Subscribe to Any Pipsticks Plan Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pipsticks-8901611",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Save on Pipsticks Supplies for More Creative Fun",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pipsticks-8901610",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off - Get Monthly Sticker Packs to Spark Creativity with Pipsticks",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pipsticks-8853666",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Get 30% Off Your First 3 Months of Pipsticks Clubs on Cyber Monday",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "pipsticks-8846277",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off On Your First Month at Pipsticks",
+      "title": "20% Off – Start Your First Month at Pipsticks Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
       "expires": "2026-12-25",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -457,18 +447,6 @@
       "title": "20% Off First Month at Pipsticks",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pipsticks-8519463",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Claim 10% Off Pipsticks Stationery Club Monthly Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pipsticks.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

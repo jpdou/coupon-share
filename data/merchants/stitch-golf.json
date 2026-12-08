@@ -13,21 +13,35 @@
   "returns": "",
   "logo": {
     "text": "SG",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/stitch-golf.webp",
+    "alt": "STITCH Golf logo"
   },
   "offers": [
     {
-      "id": "stitch-golf-8713525",
+      "id": "stitch-golf-7351023",
       "type": "deal",
-      "badge": "30%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "30% Off – Save On Holiday Gifts For Everyone",
+      "title": "15% Off Storewide (minimum Order $150) at STITCH Golf",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for STITCH Golf.",
-      "expires": "2026-12-26",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "stitch-golf-8902045",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Extra 10% Off - Shop $500+ Orders Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for STITCH Golf.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "stitch-golf-8902046",
@@ -38,30 +52,6 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for STITCH Golf.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "stitch-golf-7351023",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide (minimum Order $150) at STITCH Golf",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for STITCH Golf.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "stitch-golf-8902045",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Extra 10% Off - Shop $500+ Orders Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for STITCH Golf.",
-      "expires": "2027-01-04",
-      "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
@@ -71,6 +61,18 @@
       "badge": "10%",
       "badgeSub": "OFF",
       "title": "10% Off – Extra Discount When You Buy 3 Sale Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for STITCH Golf.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "stitch-golf-8713525",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Save On Holiday Gifts For Everyone",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for STITCH Golf.",
       "expires": "2026-12-26",
       "verified": false,

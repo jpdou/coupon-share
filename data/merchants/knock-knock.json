@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "KK",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/knock-knock.webp",
+    "alt": "Knock Knock logo"
   },
   "offers": [
     {
@@ -23,11 +25,23 @@
       "badgeSub": "OFF",
       "title": "25% Off - Shop Knock Knock Mother's Day Gifts Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Knock Knock.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "knock-knock-7353327",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Select Items at Knock Knock",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Knock Knock.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "knock-knock-7353328",
@@ -42,18 +56,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "knock-knock-8649593",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Select Items at Knock Knock",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Knock Knock.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "knock-knock-8649592",
       "type": "deal",
       "badge": "20%",
@@ -62,19 +64,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Knock Knock.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "knock-knock-7353327",
+      "id": "knock-knock-8649593",
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
       "title": "25% Off Select Items at Knock Knock",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Knock Knock.",
-      "expires": "2026-12-22",
+      "expires": "2026-12-10",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

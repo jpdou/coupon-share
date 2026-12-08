@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "V",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/vistaprint.webp",
+    "alt": "VistaPrint logo"
   },
   "offers": [
-    {
-      "id": "vistaprint-8806048",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Shop Cyber Monday Deals and Take 20% Off Your First Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for VistaPrint.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 43,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "vistaprint-8801277",
       "type": "deal",
@@ -38,8 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for VistaPrint.",
       "expires": "2026-12-23",
       "verified": false,
-      "uses": 25,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 35,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "vistaprint-8800770",
@@ -50,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for VistaPrint.",
       "expires": "2027-01-01",
       "verified": false,
-      "uses": 32,
+      "uses": 45,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
     },
     {
@@ -62,31 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for VistaPrint.",
       "expires": "2027-01-01",
       "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "vistaprint-8800450",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off 1 Item, 20% Off 2 Items, 25% Off 3 Items — Save More With Every Extra Item",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for VistaPrint.",
-      "expires": "2027-01-01",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "vistaprint-8806049",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Grab Up to 50% Off Invitations on Cyber Monday",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for VistaPrint.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 4,
+      "uses": 22,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,8 +64,20 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for VistaPrint.",
       "expires": "2026-12-13",
       "verified": false,
-      "uses": 1,
+      "uses": 11,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
+    },
+    {
+      "id": "vistaprint-8800450",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off 1 Item, 20% Off 2 Items, 25% Off 3 Items — Save More With Every Extra Item",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for VistaPrint.",
+      "expires": "2027-01-01",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]
 }

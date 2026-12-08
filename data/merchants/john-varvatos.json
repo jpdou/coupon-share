@@ -13,17 +13,19 @@
   "returns": "30-day returns",
   "logo": {
     "text": "JV",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/john-varvatos.webp",
+    "alt": "John Varvatos logo"
   },
   "offers": [
     {
-      "id": "john-varvatos-8820844",
+      "id": "john-varvatos-8416410",
       "type": "deal",
-      "badge": "25%",
+      "badge": "40%",
       "badgeSub": "OFF",
-      "title": "25% Off Leather Clothing at John Varvatos",
+      "title": "Up to 40% Off at John Varvatos with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
@@ -36,57 +38,9 @@
       "badgeSub": "OFF",
       "title": "Take 15% Off Select Orders at John Varvatos",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "john-varvatos-8646863",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Order with John Varvatos Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "john-varvatos-8416405",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "John Varvatos 20% Off Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "john-varvatos-8416417",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Shoes at John Varvatos",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "john-varvatos-8416410",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Up to 40% Off at John Varvatos with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,7 +50,55 @@
       "badgeSub": "OFF",
       "title": "Enjoy 30% Savings With Promotional Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "john-varvatos-8416420",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40% Off Select Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "john-varvatos-8416419",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Take 25% off Using This Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "john-varvatos-8416418",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Take 30% Off On Select John Varvatos Products",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "john-varvatos-8416417",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Shoes at John Varvatos",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +110,127 @@
       "badgeSub": "OFF",
       "title": "30% Off John Varvatos Pants",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "john-varvatos-8416415",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Extra 25% Discount On Sale Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "john-varvatos-8416414",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Leather Clothing at John Varvatos",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "john-varvatos-8416413",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Take 30% Off Jackets",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "john-varvatos-8416412",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping w/ Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "john-varvatos-8416411",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "john-varvatos-8416409",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "John Varvatos Coupon: 30% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "john-varvatos-8416408",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "John Varvatos Discount: 25% Off At Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "john-varvatos-8416407",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Save 30% with John Varvatos Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "john-varvatos-8416405",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "John Varvatos 20% Off Discount Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "john-varvatos-8416403",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Sitewide with John Varvatos Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -122,30 +244,6 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "john-varvatos-8416420",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "40% Off Select Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "john-varvatos-8416419",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Take 25% off Using This Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
-      "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
@@ -157,18 +255,6 @@
       "title": "John Varvatos 20% Off Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "john-varvatos-8416418",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Take 30% Off On Select John Varvatos Products",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -182,18 +268,6 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "john-varvatos-8416415",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Extra 25% Discount On Sale Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
-      "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
@@ -205,18 +279,6 @@
       "title": "John Varvatos Discount: 25% Off At Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "john-varvatos-8416414",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Leather Clothing at John Varvatos",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -230,18 +292,6 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "john-varvatos-8416413",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Take 30% Off Jackets",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
-      "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
@@ -254,19 +304,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "john-varvatos-8416412",
+      "id": "john-varvatos-8820844",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping w/ Promo Code",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Leather Clothing at John Varvatos",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-27",
       "verified": false,
-      "uses": 0,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -277,18 +327,6 @@
       "title": "Extra 25% Discount On Sale Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "john-varvatos-8416411",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -302,18 +340,6 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "john-varvatos-8416409",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "John Varvatos Coupon: 30% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
-      "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
@@ -325,18 +351,6 @@
       "title": "Take 30% Off Jackets",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "john-varvatos-8416408",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "John Varvatos Discount: 25% Off At Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -350,18 +364,6 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "john-varvatos-8416407",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Save 30% with John Varvatos Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
-      "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
@@ -373,18 +375,6 @@
       "title": "50% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "john-varvatos-8416403",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Sitewide with John Varvatos Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2027-01-04",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -398,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 8,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -471,6 +461,18 @@
       "expires": "2026-12-22",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "john-varvatos-8646863",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Order with John Varvatos Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -541,18 +543,6 @@
       "title": "15% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
       "expires": "2026-12-19",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "john-varvatos-8519302",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at John Varvatos",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for John Varvatos.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

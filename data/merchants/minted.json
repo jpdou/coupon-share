@@ -1,7 +1,7 @@
 {
   "slug": "minted",
   "name": "minted",
-  "category": "minted",
+  "category": "Other",
   "tagline": "Minted connects you with independent artists worldwide for premium wedding invitations, art prints, and personalized stationery.",
   "rating": 4.5,
   "reviews": 460,
@@ -13,32 +13,34 @@
   "returns": "",
   "logo": {
     "text": "M",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/minted.jpg",
+    "alt": "minted logo"
   },
   "offers": [
-    {
-      "id": "minted-8843315",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Storewide at Minted",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "minted-8897870",
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Get 30% Off Your Order",
+      "title": "30% Off - Shop Now and Save",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 4,
+      "uses": 27,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "minted-8843315",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Save on Every Find at Minted",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 15,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -46,35 +48,11 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Cyber Monday Extended! Get 25% Off + Free Shipping",
+      "title": "25% Off – Cyber Monday Extended Sale with Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "minted-8897878",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Storewide at Minted",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "minted-8378463",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Select Items at Minted",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +64,55 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2026-12-10",
       "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "minted-8255643",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Holiday Collection at Minted — Shop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
+      "expires": "2026-12-22",
+      "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "minted-8924072",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "25% Off 1st Order + Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "minted-8378463",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Select Items at Minted",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "minted-8924071",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off (Storewide) at Minted",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Select Items at Minted",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "Grab 20% Off Stationery & Gifts + 10% Off Art Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,21 +146,21 @@
       "badgeSub": "OFF",
       "title": "25% Off Storewide at Minted",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 0,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "minted-8897877",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "25 Off Wedding 20 Off Other Minted Stationery and Gifts Free Shipping Storewide at Minted",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Wedding, 20% Off Other – Shop Minted Now with Free Storewide Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 2,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +170,21 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at Minted",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "minted-8924070",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off (Storewide) at Minted",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at Minted",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at Minted",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +218,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Minted",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,9 +230,33 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at Minted",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "minted-8924069",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Storewide at Minted",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "minted-8924068",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Storewide at Minted",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,7 +266,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at Minted",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,7 +278,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Minted",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,7 +290,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide (New Customers Only) at Minted",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -240,7 +302,7 @@
       "badgeSub": "OFF",
       "title": "Save 20% on Your First Birth Announcement Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -250,9 +312,9 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off (Storewide) at Minted",
+      "title": "20% Off – Refresh Your Home with Minted Art & Stationery",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -264,7 +326,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at Minted",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -274,9 +336,9 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Wedding + 25% Off Save The Dates",
+      "title": "10% Off – Wedding Invitations + 25% Off Save The Dates for Stress-Free Planning",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -288,7 +350,7 @@
       "badgeSub": "OFF",
       "title": "Get 15% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -298,11 +360,23 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Minted Coupon: 15% Off Your Order",
+      "title": "15% Off – Redeem Your Minted Coupon Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "minted-8924067",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Save 25% on Save-the-Date Cards at Minted with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -312,9 +386,9 @@
       "badgeSub": "OFF",
       "title": "Minted Coupon: Up to 20% Off Your Cards",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -324,7 +398,31 @@
       "badgeSub": "OFF",
       "title": "Get 10% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "minted-4799427",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% off Your First Birth Announcement Order.",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 0,
+      "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "minted-8922059",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Get 20% Off – Order Your First Birth Announcement Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
+      "expires": "2026-12-15",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -334,7 +432,7 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Select Items at Minted",
+      "title": "10% Off – Shop Select Items at Minted Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2027-01-02",
       "verified": false,
@@ -342,11 +440,23 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "minted-8897878",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Elevate Your Space with Minted Art and Gifts",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "minted-8897876",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Storewide at Minted",
+      "title": "20% Off Storewide – Shop Minted Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2027-01-02",
       "verified": false,
@@ -358,7 +468,7 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Get 15% Off Your Purchase",
+      "title": "15% Off – Save Instantly on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2027-01-02",
       "verified": false,
@@ -410,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -418,11 +528,11 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Select Items at Minted",
+      "title": "25% Off – Shop Select Items at Minted Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -430,11 +540,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Storewide at Minted",
+      "title": "20% Off Everything at Minted for More Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -442,11 +552,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Select Items at Minted",
+      "title": "20% Off – Enjoy Select Minted Items for Less",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -454,11 +564,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Storewide at Minted",
+      "title": "15% Off All Products at Minted",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -466,11 +576,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Storewide at Minted",
+      "title": "20% Off – Shop Everything at Minted Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -478,11 +588,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Storewide at Minted",
+      "title": "20% Off – Shop Everything at Minted Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -490,11 +600,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Storewide at Minted",
+      "title": "20% Off Everything at Minted for More Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -502,11 +612,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Storewide (new Customers Only) at Minted",
+      "title": "20% Off – Shop Storewide at Minted as a New Customer",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -514,11 +624,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Storewide at Minted",
+      "title": "20% Off All Minted Products",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +640,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +652,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +664,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,7 +688,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -726,18 +836,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "minted-8255643",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Holiday Collection at Minted — Shop Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 30,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "minted-8647168",
       "type": "deal",
       "badge": "15%",
@@ -818,7 +916,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for minted.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 0,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "P",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/popeyes.webp",
+    "alt": "Popeyes logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Popeyes.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 84,
+      "uses": 89,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -34,11 +36,11 @@
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "30% Off (Storewide) at Popeyes",
+      "title": "30% Off – Order From Popeyes Storewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Popeyes.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 81,
+      "uses": 53,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "30% Off (Storewide) at Popeyes",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Popeyes.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 30,
+      "uses": 31,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,19 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Popeyes.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 14,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "popeyes-8823696",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Popeyes Promo Code: Get 15% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Popeyes.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 11,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,45 +74,9 @@
       "badgeSub": "OFF",
       "title": "Get 20% Off All Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Popeyes.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "popeyes-8421614",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Popeyes Coupon Code: Free Products on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Popeyes.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "popeyes-8823698",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "Popeyes Coupon Code: Get Free 6 Piece Wings on Orders $5+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Popeyes.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "popeyes-8421616",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "Get Free Wrap Orders $5+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Popeyes.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,33 +86,33 @@
       "badgeSub": "OFF",
       "title": "Popeyes Coupon Code: Get Free 6 Piece Wings on Orders $5+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Popeyes.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "popeyes-8421613",
+      "id": "popeyes-8421614",
       "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Popeyes Promo Code: Get 15% Off Sitewide",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Popeyes Coupon Code: Free Products on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Popeyes.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "popeyes-8823699",
+      "id": "popeyes-8421616",
       "type": "deal",
       "badge": "$5",
       "badgeSub": "OFF",
       "title": "Get Free Wrap Orders $5+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Popeyes.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -170,7 +124,55 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Popeyes.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 42,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "popeyes-8421613",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Popeyes Promo Code: Get 15% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Popeyes.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 20,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "popeyes-8823698",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "Popeyes Coupon Code: Get Free 6 Piece Wings on Orders $5+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Popeyes.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 39,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "popeyes-8823699",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "Get Free Wrap Orders $5+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Popeyes.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "popeyes-8823696",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Popeyes Promo Code: Get 15% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Popeyes.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 95,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

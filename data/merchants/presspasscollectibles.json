@@ -1,7 +1,7 @@
 {
   "slug": "presspasscollectibles",
   "name": "Press Pass Collectibles",
-  "category": "Fashion",
+  "category": "Streetwear",
   "tagline": "Take home a little piece of history - or a big one - from the fine folks at Press Pass Collectibles.",
   "rating": 4.5,
   "reviews": 453,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "PP",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/presspasscollectibles.webp",
+    "alt": "Press Pass Collectibles logo"
   },
   "offers": [
     {
@@ -23,7 +25,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Press Pass Collectibles",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Press Pass Collectibles.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Press Pass Collectibles.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

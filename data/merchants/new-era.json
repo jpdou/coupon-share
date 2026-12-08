@@ -1,7 +1,7 @@
 {
   "slug": "new-era",
   "name": "New Era",
-  "category": "Fashion",
+  "category": "Streetwear",
   "tagline": "New Era Cap delivers over 100 years of authentic sports heritage with their iconic 59FIFTY fitted caps and exclusive licensing deals across MLB, NFL, NBA, and more.",
   "rating": 4.5,
   "reviews": 487,
@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "NE",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/new-era.webp",
+    "alt": "New Era logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "SHIPPING",
       "title": "30% Off Sitewide + Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 100,
+      "uses": 99,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 64,
+      "uses": 60,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "40% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 33,
+      "uses": 39,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +62,9 @@
       "badgeSub": "OFF",
       "title": "50% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 18,
+      "uses": 22,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 13,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,21 +86,9 @@
       "badgeSub": "SHIPPING",
       "title": "Today Only! 30% Off Sitewide + Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 10,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "new-era-8518098",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Up to 20% Off Your Order with Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 8,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -106,9 +96,21 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off",
+      "title": "20% Off for Extra Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 11,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "new-era-8883935",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Your Order at New Era Cap",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -118,83 +120,11 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Your Cart at New Era Cap",
+      "title": "25% Off – Shop Your New Era Cap Cart Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "new-era-8822831",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "new-era-8822827",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "30% Off Sitewide + Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "new-era-8726942",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Up to 25% Off – New Era Cap Discount on Purchases",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "new-era-8419963",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take 20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "new-era-8822825",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "30% Off Sitewide + Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "new-era-8822824",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "30% Off Your Order + Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,31 +134,31 @@
       "badgeSub": "SHIPPING",
       "title": "30% Off New Era + Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "new-era-7989732",
+      "id": "new-era-8822820",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Select Items with New Era Cap's Mobile App",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "new-era-8822825",
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Free Shipping On Full Price at New Era Cap",
+      "title": "30% Off Sitewide + Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "new-era-8883935",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "New Era Cap Promo Code: 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -238,33 +168,21 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Get 10% Off Your Purchase",
+      "title": "10% Off – Save on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "new-era-8738416",
+      "id": "new-era-8419951",
       "type": "deal",
-      "badge": "10%",
+      "badge": "25%",
       "badgeSub": "OFF",
-      "title": "10% Off – New Era Cap Coupon",
+      "title": "Up to 25% Off with New Era Cap Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "new-era-8843549",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off Your Order with New Era Cap Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2026-12-28",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -282,7 +200,7 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "new-era-8822815",
+      "id": "new-era-8822818",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
@@ -294,15 +212,75 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "new-era-8636719",
+      "id": "new-era-8726942",
       "type": "deal",
-      "badge": "15%",
+      "badge": "25%",
       "badgeSub": "OFF",
-      "title": "15% Off Your Order — Get It Now",
+      "title": "Up to 25% Off – New Era Cap Discount on Purchases",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "new-era-8614652",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Get 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
       "expires": "2026-12-19",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "new-era-8419963",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Take 20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "new-era-8822831",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "new-era-8822827",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "30% Off Sitewide + Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "new-era-8822824",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "30% Off Your Order + Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -312,9 +290,21 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Order with New Era Cap",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "new-era-7989732",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping On Full Price at New Era Cap",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -324,7 +314,7 @@
       "badgeSub": "OFF",
       "title": "Save 20% Off Using This Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -336,7 +326,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Purchase at New Era Cap",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -348,7 +338,7 @@
       "badgeSub": "OFF",
       "title": "Take 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -360,9 +350,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 3,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -372,9 +362,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Order with Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -384,9 +374,9 @@
       "badgeSub": "OFF",
       "title": "Score 10% Off Your Purchase Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -394,11 +384,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "New Era Cap Coupon: 20% Off Your Order",
+      "title": "20% Off New Era Cap Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -408,7 +398,7 @@
       "badgeSub": "OFF",
       "title": "Take 10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -420,21 +410,9 @@
       "badgeSub": "OFF",
       "title": "5% Off (Storewide) at New Era Cap",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "new-era-8419951",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Up to 25% Off with New Era Cap Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +424,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "new-era-8738416",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – New Era Cap Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,19 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "new-era-8822820",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Select Items with New Era Cap's Mobile App",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,11 +496,23 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "new-era-8822818",
+      "id": "new-era-8843549",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off – New Era Cap Order Discount",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "new-era-8822815",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
@@ -530,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +544,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 14,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "new-era-8636719",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Order — Get It Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,31 +568,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "new-era-8614652",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 17,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "new-era-8518097",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Save Up to 15% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for New Era.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

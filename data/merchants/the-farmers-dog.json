@@ -1,7 +1,7 @@
 {
   "slug": "the-farmers-dog",
   "name": "The Farmer's Dog",
-  "category": "Home & Living",
+  "category": "Pets",
   "tagline": "The Farmer's Dog delivers freshly cooked, pre-portioned meals straight to your door—and new customers save 50% on their first box.",
   "rating": 4.5,
   "reviews": 451,
@@ -13,9 +13,24 @@
   "returns": "",
   "logo": {
     "text": "TF",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/the-farmers-dog.webp",
+    "alt": "The Farmer's Dog logo"
   },
   "offers": [
+    {
+      "id": "the-farmers-dog-8431285",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Free Gift Storewide (new Customers Only) at The Farmer's Dog",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Farmer's Dog.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "the-farmers-dog-8902206",
       "type": "deal",
@@ -25,20 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Farmer's Dog.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "the-farmers-dog-8431285",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift Storewide (new Customers Only) at The Farmer's Dog",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Farmer's Dog.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

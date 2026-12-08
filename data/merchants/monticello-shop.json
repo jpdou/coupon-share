@@ -2,10 +2,10 @@
   "slug": "monticello-shop",
   "name": "Monticello Shop",
   "category": "Home & Living",
-  "tagline": "Will the BLUETTI Apex 200 run your fridge?",
+  "tagline": "Tired of antivirus that slows your laptop to a crawl?",
   "rating": 4.5,
   "reviews": 460,
-  "about": "Will the BLUETTI Apex 200 run your fridge? See what it powers, how it charges, and how to get an extra 5% off during the launch.",
+  "about": "Tired of antivirus that slows your laptop to a crawl? Here's what Webroot protects, how it stacks up, and how to save an extra 22%.",
   "website": "monticelloshop.org",
   "websiteUrl": "https://www.monticelloshop.org",
   "founded": 0,
@@ -13,33 +13,23 @@
   "returns": "",
   "logo": {
     "text": "MS",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/monticello-shop.webp",
+    "alt": "Monticello Shop logo"
   },
   "offers": [
-    {
-      "id": "monticello-shop-8431037",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Orders Over $125",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "monticello-shop-8846982",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off All Clearance",
+      "title": "15% Off – Save More on Clearance Finds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "monticello-shop-8431039",
@@ -48,9 +38,21 @@
       "badgeSub": "OFF",
       "title": "Up To 10% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "monticello-shop-8431037",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Orders Over $125",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +62,9 @@
       "badgeSub": "SHIPPING",
       "title": "Free Shipping On Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "Extra 15% Off Orders $100+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,9 +86,9 @@
       "badgeSub": "SHIPPING",
       "title": "Free Shipping On Orders $100+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +98,9 @@
       "badgeSub": "OFF",
       "title": "20% Off $150+ Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "Annual Fall Sale! 20% Off Orders Of $150 Or More",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Orders Of $100 Or More",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +134,9 @@
       "badgeSub": "SHIPPING",
       "title": "Free Shipping On $75 Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +146,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Purchases Of $100 Or More",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -154,11 +156,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Purchases Of $100 Or More",
+      "title": "15% Off – Shop Purchases of $100 or More Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -166,11 +168,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Orders Of $100 Or More",
+      "title": "15% Off – Shop Orders of $100 or More Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -178,11 +180,11 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Free Shipping On $75 Orders",
+      "title": "Enjoy Free Shipping on Orders of $75 or More",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -190,11 +192,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off $150+ Orders",
+      "title": "20% Off – Orders of $150 or More",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -202,11 +204,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Annual Fall Sale! 20% Off Orders Of $150 Or More",
+      "title": "20% Off Orders of $150 or More During the Annual Fall Sale",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -214,11 +216,11 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Free Shipping On Orders $100+",
+      "title": "Free Shipping – Reach $100+ in Your Cart and Order Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -226,11 +228,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Orders Over $125",
+      "title": "20% Off – Shop Orders Over $125 Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -238,11 +240,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Up To 10% Off Sitewide",
+      "title": "Up to 10% Off – Shop Sitewide Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -250,23 +252,23 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Extra 15% Off Orders $100+",
+      "title": "Extra 15% Off – Shop Orders $100+ Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "monticello-shop-8846979",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping On Your Purchase",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Enjoy Shipping at No Extra Cost With Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -277,18 +279,6 @@
       "title": "15% Off – Shop Orders Over $100 Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
       "expires": "2026-12-22",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "monticello-shop-8519804",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Sale Items — Shop Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Monticello Shop.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

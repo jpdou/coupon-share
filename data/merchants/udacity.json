@@ -1,7 +1,7 @@
 {
   "slug": "udacity",
   "name": "Udacity",
-  "category": "Udacity",
+  "category": "Other",
   "tagline": "Udacity is running a back-to-school sale that makes a genuine AI Master's degree feel surprisingly reachable, with pricing under $2,500 for a Nanodegree in Artificial Intelligence.",
   "rating": 4.5,
   "reviews": 390,
@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "U",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/udacity.jpg",
+    "alt": "Udacity logo"
   },
   "offers": [
-    {
-      "id": "udacity-8724190",
-      "type": "deal",
-      "badge": "55%",
-      "badgeSub": "OFF",
-      "title": "55% Off Udacity Courses - Black Friday Deal Through 12/7",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Udacity.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 8,
-      "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
-      "featured": true
-    },
     {
       "id": "udacity-8427097",
       "type": "deal",
@@ -36,10 +25,11 @@
       "badgeSub": "OFF",
       "title": "50% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Udacity.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "udacity-8427096",
@@ -48,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Udacity.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,7 +50,7 @@
       "badgeSub": "OFF",
       "title": "48% Off: Udacity Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Udacity.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -70,9 +60,9 @@
       "type": "deal",
       "badge": "50%",
       "badgeSub": "OFF",
-      "title": "Udacity Coupon: 50% Off Your Order",
+      "title": "50% Off Your Udacity Order – Learn for Less",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Udacity.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "40% Off Generative Ai at Udacity",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Udacity.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,7 +86,7 @@
       "badgeSub": "OFF",
       "title": "Score 48% Off Your Order w/ Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Udacity.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -106,9 +96,9 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Enjoy up to 10% Off Storewide at Udacity",
+      "title": "Up to 10% Off – Shop Udacity Storewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Udacity.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -118,9 +108,9 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Score 15% Off Your Order",
+      "title": "15% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Udacity.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "Udacity Coupon: 40% Off Your Subscriptions",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Udacity.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -142,9 +132,9 @@
       "type": "deal",
       "badge": "50%",
       "badgeSub": "OFF",
-      "title": "Udacity Promo Code: Get 50% Off Your Purchase",
+      "title": "50% Off – Save on Your Udacity Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Udacity.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -154,9 +144,9 @@
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
-      "title": "40% Off Your Order with Udacity Promo Code",
+      "title": "40% Off Your Udacity Order—Learn for Less",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Udacity.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "Take 40% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Udacity.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "Score Up to 50% Off Your Order w/ Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Udacity.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "Take 48% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Udacity.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -303,18 +293,6 @@
       "expires": "2026-12-27",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "udacity-8807767",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Ready to Level Up Your Tech Career? Cyber Monday Savings on Udacity Programs",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Udacity.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

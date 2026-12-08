@@ -13,7 +13,9 @@
   "returns": "60-day returns",
   "logo": {
     "text": "T",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/technics.webp",
+    "alt": "Technics logo"
   },
   "offers": [
     {
@@ -25,9 +27,21 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Technics.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "technics-7992605",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Select Technics Products",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Technics.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "technics-8902428",
@@ -38,19 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Technics.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "technics-7992605",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Select Technics Products",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Technics.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +62,9 @@
       "badgeSub": "OFF",
       "title": "Reference Class Hifi True Wireless Earbuds — 10% Off at Technics",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Technics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +74,9 @@
       "badgeSub": "OFF",
       "title": "25% Off Technics Reference Class",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Technics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,9 +86,9 @@
       "badgeSub": "SHIPPING",
       "title": "Claim Free Shipping Storewide at Technics Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Technics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -106,11 +108,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Select Items at Technics",
+      "title": "20% Off – Save on Select Technics Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Technics.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "S",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/spotify.jpg",
+    "alt": "Spotify logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFFER",
       "title": "6 Months Free – Get Music Premium Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Spotify.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 549,
+      "uses": 336,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,9 +38,9 @@
       "badgeSub": "OFFER",
       "title": "Free 6-Month Subscription – Unlock Premium Features and Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Spotify.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 217,
+      "uses": 123,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +50,9 @@
       "badgeSub": "SHIPPING",
       "title": "20% Off – 12 Months Premium Subscription with Free Shipping (Today Only)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Spotify.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 79,
+      "uses": 51,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +62,9 @@
       "badgeSub": "OFFER",
       "title": "Claim Free Spotify Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Spotify.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 55,
+      "uses": 48,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +74,9 @@
       "badgeSub": "OFFER",
       "title": "Enjoy Instant Access with a Free Subscription",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Spotify.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 40,
+      "uses": 15,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,7 +86,7 @@
       "badgeSub": "OFF",
       "title": "25% Off – Members Save on Every Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Spotify.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,19 +98,7 @@
       "badgeSub": "OFF",
       "title": "10% Off - Simplify Car Care with Car Thing",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Spotify.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "spotify-8776767",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off – Lower Your Order Total Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Spotify.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,9 +110,21 @@
       "badgeSub": "OFF",
       "title": "$10 Off – Experience More Live Music with Jukely Membership",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Spotify.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 14,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "spotify-8776767",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off – Lower Your Order Total Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Spotify.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

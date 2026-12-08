@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "OH",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/oyo-hotels.webp",
+    "alt": "OYO Hotels logo"
   },
   "offers": [
     {
@@ -23,23 +25,11 @@
       "badgeSub": "OFF",
       "title": "34% Off Storewide at OYO Hotels USA",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for OYO Hotels.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "oyo-hotels-8776393",
-      "type": "deal",
-      "badge": "$30",
-      "badgeSub": "OFF",
-      "title": "$30 Off – Stretch Your Travel Budget at OYO Hotels USA",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for OYO Hotels.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "oyo-hotels-8378792",
@@ -48,9 +38,21 @@
       "badgeSub": "OFF",
       "title": "40% Off 7 or More Days at OYO Hotels USA",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for OYO Hotels.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "oyo-hotels-8776393",
+      "type": "deal",
+      "badge": "$30",
+      "badgeSub": "OFF",
+      "title": "$30 Off – Stretch Your Travel Budget at OYO Hotels USA",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for OYO Hotels.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Select Items at OYO Hotels USA",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for OYO Hotels.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -74,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for OYO Hotels.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

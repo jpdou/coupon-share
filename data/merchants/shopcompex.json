@@ -13,9 +13,24 @@
   "returns": "",
   "logo": {
     "text": "C",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/shopcompex.webp",
+    "alt": "Compex logo"
   },
   "offers": [
+    {
+      "id": "shopcompex-8409742",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Up to 15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "shopcompex-7991282",
       "type": "deal",
@@ -23,20 +38,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at Compex",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "shopcompex-7991286",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at Compex",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -48,55 +50,7 @@
       "badgeSub": "OFF",
       "title": "30% Off Storewide at Compex",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopcompex-8409747",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Compex Offer: 10% Off at Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopcompex-8409746",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Compex Promo Code: 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopcompex-8409742",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Up to 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopcompex-8409741",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take 10% Off With Compex Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,19 +62,7 @@
       "badgeSub": "OFF",
       "title": "Enjoy Extra 15% Discount Using Promotional Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopcompex-8409739",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Compex Coupon: 15% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,7 +74,139 @@
       "badgeSub": "SHIPPING",
       "title": "Enjoy 25% Off Everything Plus Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shopcompex-8841932",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "45% Off Using Compex Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shopcompex-8841931",
+      "type": "deal",
+      "badge": "33%",
+      "badgeSub": "OFF",
+      "title": "Get 33% Discount & Complimentary Shipping On $50+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shopcompex-8841933",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Enjoy 25% Off Everything Plus Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shopcompex-8827915",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Storewide at Compex",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shopcompex-8645922",
+      "type": "deal",
+      "badge": "35%",
+      "badgeSub": "OFF",
+      "title": "35% Off Storewide at Compex",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
+      "expires": "2026-12-10",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shopcompex-8645921",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Storewide at Compex",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
+      "expires": "2026-12-10",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shopcompex-7991286",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide at Compex",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shopcompex-8409747",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Compex Offer: 10% Off at Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shopcompex-8409746",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Compex Promo Code: 10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shopcompex-8409741",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Take 10% Off With Compex Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shopcompex-8409739",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Compex Coupon: 15% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +218,7 @@
       "badgeSub": "OFF",
       "title": "45% Off Using Compex Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +230,7 @@
       "badgeSub": "OFF",
       "title": "Get 33% Discount & Complimentary Shipping On $50+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +242,7 @@
       "badgeSub": "OFF",
       "title": "5% Off Your Shopping Cart at Compex",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -178,11 +252,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at Compex",
+      "title": "10% Off - Shop Compex Storewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,31 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopcompex-8841932",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off Using Compex Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopcompex-8841931",
-      "type": "deal",
-      "badge": "33%",
-      "badgeSub": "OFF",
-      "title": "Get 33% Discount & Complimentary Shipping On $50+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -242,19 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopcompex-8841933",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Enjoy 25% Off Everything Plus Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,19 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopcompex-8827915",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Storewide at Compex",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -402,30 +428,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "shopcompex-8645922",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "35% Off Storewide at Compex",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopcompex-8645921",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Storewide at Compex",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "shopcompex-8645923",
       "type": "deal",
       "badge": "10%",
@@ -445,18 +447,6 @@
       "title": "10% Off – Faster Recovery and Better Performance with Compex",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
       "expires": "2026-12-19",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopcompex-8517064",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Compex Code - Save 10% Off at Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Compex.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

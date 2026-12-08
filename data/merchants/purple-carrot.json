@@ -13,46 +13,11 @@
   "returns": "",
   "logo": {
     "text": "PC",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/purple-carrot.webp",
+    "alt": "Purple Carrot logo"
   },
   "offers": [
-    {
-      "id": "purple-carrot-8637616",
-      "type": "deal",
-      "badge": "$100",
-      "badgeSub": "OFF",
-      "title": "$100 Off Your First 2 Boxes — Claim Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Carrot.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "purple-carrot-8615743",
-      "type": "deal",
-      "badge": "$200",
-      "badgeSub": "OFF",
-      "title": "$200 Off 1st 8 Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Carrot.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "purple-carrot-5565934",
-      "type": "deal",
-      "badge": "$100",
-      "badgeSub": "OFF",
-      "title": "Get $100 off Your First 4 Boxes.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Carrot.",
-      "expires": "2027-12-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "NO CODE NEEDED. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
     {
       "id": "purple-carrot-8901744",
       "type": "deal",
@@ -60,10 +25,11 @@
       "badgeSub": "OFF",
       "title": "$25 Off - Order Purple Carrot Meals Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Carrot.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "purple-carrot-8901743",
@@ -72,7 +38,7 @@
       "badgeSub": "OFF",
       "title": "50% Off – Grab Select Items at Purple Carrot Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Carrot.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -86,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Carrot.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Carrot.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -110,7 +76,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Carrot.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "purple-carrot-8637616",
+      "type": "deal",
+      "badge": "$100",
+      "badgeSub": "OFF",
+      "title": "$100 Off Your First 2 Boxes — Claim Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Carrot.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -122,7 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Carrot.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -162,6 +140,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "purple-carrot-8615743",
+      "type": "deal",
+      "badge": "$200",
+      "badgeSub": "OFF",
+      "title": "$200 Off 1st 8 Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Carrot.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "purple-carrot-8637613",
       "type": "deal",
       "badge": "FREE",
@@ -186,16 +176,16 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "purple-carrot-8519469",
+      "id": "purple-carrot-5565934",
       "type": "deal",
-      "badge": "50%",
+      "badge": "$100",
       "badgeSub": "OFF",
-      "title": "50% Off Storewide at Purple Carrot - Save on Healthy Meal Kits",
+      "title": "Get $100 off Your First 4 Boxes.",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Purple Carrot.",
-      "expires": "2026-12-08",
+      "expires": "2027-12-04",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 2,
+      "terms": "NO CODE NEEDED. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]
 }

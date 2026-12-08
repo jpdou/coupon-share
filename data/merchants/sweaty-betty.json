@@ -1,7 +1,7 @@
 {
   "slug": "sweaty-betty",
   "name": "Sweaty Betty",
-  "category": "Fashion",
+  "category": "Womens Athletic Leisure",
   "tagline": "Sweaty Betty makes saving on premium activewear surprisingly simple.",
   "rating": 4.5,
   "reviews": 458,
@@ -13,33 +13,23 @@
   "returns": "Free returns",
   "logo": {
     "text": "SB",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/sweaty-betty.webp",
+    "alt": "Sweaty Betty logo"
   },
   "offers": [
     {
-      "id": "sweaty-betty-8844475",
+      "id": "sweaty-betty-8425527",
       "type": "deal",
-      "badge": "10%",
+      "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Get 10% Off Your Purchase",
+      "title": "Sweaty Betty Coupon: 25% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "sweaty-betty-8852865",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Sweaty Betty Shoppers Get an Extra 10% Off Everything on Sale",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "sweaty-betty-8425526",
@@ -48,7 +38,31 @@
       "badgeSub": "OFF",
       "title": "Sweaty Betty Coupon: 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sweaty-betty-8425525",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Up to 20% Off Using Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sweaty-betty-8844475",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Shop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,33 +86,9 @@
       "badgeSub": "OFF",
       "title": "Enjoy 25% Savings Using Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sweaty-betty-8425527",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Sweaty Betty Coupon: 25% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sweaty-betty-8425525",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Up to 20% Off Using Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +98,9 @@
       "badgeSub": "OFF",
       "title": "Get 15% Discount Using The Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "40% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +134,9 @@
       "badgeSub": "OFF",
       "title": "Save 25% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,9 +146,9 @@
       "badgeSub": "OFF",
       "title": "Sweaty Betty Coupon: 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,9 +158,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Power Leggings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,9 +170,9 @@
       "badgeSub": "OFF",
       "title": "Sweaty Betty Coupon: Score 15% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,9 +182,9 @@
       "badgeSub": "OFF",
       "title": "Take 15% Off Select Items with Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,9 +194,21 @@
       "badgeSub": "OFF",
       "title": "15% Off On Any Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "sweaty-betty-8852865",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Sweaty Betty Shoppers Get an Extra 10% Off Everything on Sale",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sweaty Betty.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

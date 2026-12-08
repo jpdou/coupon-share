@@ -13,19 +13,21 @@
   "returns": "Free returns",
   "logo": {
     "text": "N",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/nordstrom.webp",
+    "alt": "Nordstrom logo"
   },
   "offers": [
     {
-      "id": "nordstrom-8649989",
+      "id": "nordstrom-8420132",
       "type": "deal",
-      "badge": "$100",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "$100 Off Your First Skinspirit Treatment at Nordstrom",
+      "title": "Save 20% Off Dyson at Nordstrom With Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nordstrom.",
-      "expires": "2026-12-22",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,19 +40,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nordstrom.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 6,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "nordstrom-8420132",
+      "id": "nordstrom-8649989",
       "type": "deal",
-      "badge": "20%",
+      "badge": "$100",
       "badgeSub": "OFF",
-      "title": "Save 20% Off Dyson at Nordstrom With Code",
+      "title": "$100 Off Your First Skinspirit Treatment at Nordstrom",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nordstrom.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-22",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

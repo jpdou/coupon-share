@@ -1,7 +1,7 @@
 {
   "slug": "peloton",
   "name": "Peloton",
-  "category": "Sports & Fitness",
+  "category": "Bikes",
   "tagline": "Let's be real—Peloton is an investment, but there are actually quite a few ways to soften the blow to your wallet.",
   "rating": 4.5,
   "reviews": 474,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "P",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/peloton.webp",
+    "alt": "Peloton logo"
   },
   "offers": [
     {
@@ -25,30 +27,18 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Peloton.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
     {
-      "id": "peloton-8648597",
+      "id": "peloton-8648598",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Peloton Apparel",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Peloton.",
       "expires": "2026-12-10",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "peloton-8519026",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide — Shop Peloton Apparel Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Peloton.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -62,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Peloton.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Peloton.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -102,18 +92,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "peloton-8648598",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at Peloton Apparel",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Peloton.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "peloton-8648599",
       "type": "deal",
       "badge": "10%",
@@ -126,15 +104,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "peloton-8519027",
+      "id": "peloton-8648597",
       "type": "deal",
-      "badge": "50%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "50% Off Storewide at Peloton Apparel — Refresh Your Workout Wardrobe",
+      "title": "10% Off Storewide at Peloton Apparel",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Peloton.",
-      "expires": "2026-12-08",
+      "expires": "2026-12-10",
       "verified": false,
-      "uses": 0,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

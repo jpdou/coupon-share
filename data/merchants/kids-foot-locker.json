@@ -9,11 +9,13 @@
   "website": "kidsfootlocker.com",
   "websiteUrl": "https://www.kidsfootlocker.com",
   "founded": 0,
-  "shipping": "Free Shipping w/ Promo Code",
+  "shipping": "Free shipping with no minimum",
   "returns": "",
   "logo": {
     "text": "KF",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/kids-foot-locker.webp",
+    "alt": "Kids Foot Locker logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 54,
+      "uses": 47,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,33 +38,21 @@
       "badgeSub": "OFF",
       "title": "25% Off Your Order of $99+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 12,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "kids-foot-locker-8897380",
+      "id": "kids-foot-locker-8416923",
       "type": "deal",
-      "badge": "20%",
+      "badge": "25%",
       "badgeSub": "OFF",
-      "title": "20% Off +Free Delivery w/ Code",
+      "title": "25% Off Your Cart",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "kids-foot-locker-8883649",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off With Code For Select Users",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -70,11 +60,11 @@
       "type": "deal",
       "badge": "60%",
       "badgeSub": "OFF",
-      "title": "Kids Foot Locker Coupon: Up to 60% Off Your Order, Plus an Extra 10% Off",
+      "title": "Up to 60% Off – Shop Kids Foot Locker for an Extra 10% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,9 +74,69 @@
       "badgeSub": "OFF",
       "title": "Take $15 Off $150+ Sitewide at Kids Foot Locker",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "kids-foot-locker-8897380",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Free Delivery Included",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "kids-foot-locker-8715637",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – Keep Kids' Essentials Affordable at Kids Foot Locker on $100+ Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "kids-foot-locker-8883649",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Select Users, Apply Your Code to Save",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 20,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "kids-foot-locker-8897384",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "$15 Off - Save on Select Kids Foot Locker Styles with $150 Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "kids-foot-locker-8897383",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "$10 Off – Save On Select Kids Gear When You Spend $100+ at Kids Foot Locker",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,45 +146,9 @@
       "badgeSub": "OFF",
       "title": "Get 20% Off With Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "kids-foot-locker-8416930",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Receive 20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "kids-foot-locker-8897384",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "$15 Off Select Items (Minimum Order: $150) at Kids Foot Locker",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "kids-foot-locker-8897383",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off Select Items (Minimum Order: $100) at Kids Foot Locker",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +158,21 @@
       "badgeSub": "OFF",
       "title": "$15 Off Eligible Items (Special Restrictions Apply) at Kids Foot Locker",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "kids-foot-locker-8416930",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Receive 20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,9 +182,9 @@
       "badgeSub": "OFF",
       "title": "Take $10 Off $150+ Sitewide at Kids Foot Locker",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -166,9 +192,9 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Free Shipping w/ Promo Code",
+      "title": "Get Free Shipping Now with a Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,21 +206,9 @@
       "badgeSub": "OFF",
       "title": "Kids Foot Locker 25% Off $200+ Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "kids-foot-locker-8416923",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Your Cart",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,9 +218,9 @@
       "badgeSub": "OFF",
       "title": "Extra 25% Off Sale Styles at Kids Foot Locker",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,9 +230,9 @@
       "badgeSub": "OFF",
       "title": "$15 Off $150+ Orders at Kids Foot Locker",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -228,9 +242,9 @@
       "badgeSub": "OFF",
       "title": "$10 Off Sitewide Orders $150+ at Kids Foot Locker",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -240,9 +254,9 @@
       "badgeSub": "OFF",
       "title": "Kids Foot Locker Coupon: $20 Off Your Orders over $100",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -250,9 +264,21 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Take 10% Off Your Order",
+      "title": "10% Off – Place Your Order Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "kids-foot-locker-8897382",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Youth Comfort and Iconic Style with Jordan Flight Club '91 at Kids Foot Locker",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -282,35 +308,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "kids-foot-locker-8897382",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Jordan Flight Club '91 at Kids Foot Locker",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "kids-foot-locker-8754235",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Shop Kids Foot Locker Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "kids-foot-locker-8897379",
       "type": "deal",
       "badge": "$15",
       "badgeSub": "OFF",
-      "title": "$15 Off $150+ Orders at Kids Foot Locker",
+      "title": "$15 Off – Save on Kids Shoes When You Spend $150+ at Kids Foot Locker",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2027-01-02",
       "verified": false,
@@ -334,11 +336,23 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Black Friday Sale! Extra 15% Off",
+      "title": "Extra 15% Off – Get More From the Black Friday Sale",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-31",
       "verified": false,
       "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "kids-foot-locker-8754235",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Shop Kids Foot Locker Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,19 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "kids-foot-locker-8715637",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "$10 Off – Keep Kids' Essentials Affordable at Kids Foot Locker on $100+ Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 14,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,7 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +568,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -590,7 +592,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-17",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -602,7 +604,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -614,31 +616,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "kids-foot-locker-8517757",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "kids-foot-locker-8517756",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Kids Foot Locker.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

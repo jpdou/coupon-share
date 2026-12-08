@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "DA",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/storedrtimsaquatics.webp",
+    "alt": "DrTim's Aquatics logo"
   },
   "offers": [
     {
@@ -23,7 +25,7 @@
       "badgeSub": "OFF",
       "title": "20% Off (Storewide) at Dr. Tim's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DrTim's Aquatics.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
@@ -36,7 +38,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Select Items at Dr. Tim's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DrTim's Aquatics.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -48,7 +50,7 @@
       "badgeSub": "OFF",
       "title": "10% Off (Storewide) at Dr. Tim's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DrTim's Aquatics.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,31 +62,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Dr. Tim's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DrTim's Aquatics.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "storedrtimsaquatics-8845428",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Dr. Tim's",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DrTim's Aquatics.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "storedrtimsaquatics-8845429",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at Dr. Tim's",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for DrTim's Aquatics.",
-      "expires": "2026-12-28",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -102,11 +80,35 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "storedrtimsaquatics-8845428",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Save on Every Dr. Tim's Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for DrTim's Aquatics.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "storedrtimsaquatics-8845431",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off (Storewide) at Dr. Tim's",
+      "title": "20% Off – Dr. Tim's Storewide Offer",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for DrTim's Aquatics.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "storedrtimsaquatics-8845429",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Save on Everything at Dr. Tim's",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for DrTim's Aquatics.",
       "expires": "2026-12-28",
       "verified": false,

@@ -1,7 +1,7 @@
 {
   "slug": "youmail",
   "name": "YouMail",
-  "category": "YouMail",
+  "category": "Other",
   "tagline": "YouMail is a phone privacy and voicemail service trusted by over 13 million users to block spam calls, screen robocalls, and replace carrier voicemail with something far smarter.",
   "rating": 4.5,
   "reviews": 451,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "Y",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/youmail.jpg",
+    "alt": "YouMail logo"
   },
   "offers": [
     {

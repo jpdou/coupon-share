@@ -1,7 +1,7 @@
 {
   "slug": "shipstation",
   "name": "ShipStation",
-  "category": "ShipStation",
+  "category": "Other",
   "tagline": "Ready to slash your shipping costs?",
   "rating": 4.5,
   "reviews": 500,
@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "S",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/shipstation.webp",
+    "alt": "ShipStation logo"
   },
   "offers": [
-    {
-      "id": "shipstation-8885070",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off 1st 2 Months",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for ShipStation.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "shipstation-8379238",
       "type": "deal",
@@ -36,21 +25,22 @@
       "badgeSub": "OFF",
       "title": "50% Off Your First 3 Months at ShipStation",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for ShipStation.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "shipstation-8846461",
       "type": "deal",
       "badge": "50%",
       "badgeSub": "OFF",
-      "title": "50% Off Your First 3 Months at ShipStation",
+      "title": "50% Off – Join ShipStation and Save for 3 Months",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for ShipStation.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +52,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for ShipStation.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shipstation-8885070",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Your 1st 2 Months – Sign Up Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for ShipStation.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for ShipStation.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for ShipStation.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for ShipStation.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

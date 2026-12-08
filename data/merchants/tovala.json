@@ -13,22 +13,11 @@
   "returns": "100-day returns",
   "logo": {
     "text": "T",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/tovala.jpg",
+    "alt": "Tovala logo"
   },
   "offers": [
-    {
-      "id": "tovala-8727867",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Smart Oven and Free Oven Mitt for Effortless, Hands-Free Cooking",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tovala.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "tovala-7990489",
       "type": "deal",
@@ -36,10 +25,11 @@
       "badgeSub": "OFF",
       "title": "$199 Off Select Items at Tovala",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tovala.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "tovala-7990492",
@@ -48,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "$300 Off Tovala Smart Oven Pro at Tovala",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tovala.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,7 +50,7 @@
       "badgeSub": "OFF",
       "title": "25% Off Tovala Smart Oven (Members Only) at Tovala",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tovala.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "$299 Off Select Items (Members Only) CODE AUTOMATICALLY APPLIED at Tovala",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tovala.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,9 +74,9 @@
       "badgeSub": "OFF",
       "title": "10% Off – Save on Easy, Chef-Quality Tovala Meals",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tovala.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -94,7 +84,7 @@
       "type": "deal",
       "badge": "$300",
       "badgeSub": "OFF",
-      "title": "$300 Off Tovala Smart Oven Pro at Tovala",
+      "title": "$300 Off – Enjoy Convenient Cooking With the Tovala Smart Oven Pro at Tovala",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tovala.",
       "expires": "2026-12-28",
       "verified": false,
@@ -106,11 +96,11 @@
       "type": "deal",
       "badge": "$199",
       "badgeSub": "OFF",
-      "title": "$199 Off Select Items at Tovala",
+      "title": "$199 Off – Save on Select Tovala Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tovala.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -118,7 +108,7 @@
       "type": "deal",
       "badge": "$299",
       "badgeSub": "OFF",
-      "title": "$299 Off Select Items (Members Only) CODE AUTOMATICALLY APPLIED at Tovala",
+      "title": "$299 Off – Shop Select Tovala Items; Automatically Applied for Members",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tovala.",
       "expires": "2026-12-28",
       "verified": false,
@@ -130,11 +120,23 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Tovala Smart Oven (Members Only) at Tovala",
+      "title": "25% Off – Save on the Tovala Smart Oven as a Tovala Member",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tovala.",
       "expires": "2026-12-28",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "tovala-8727867",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Free Smart Oven and Free Oven Mitt for Effortless, Hands-Free Cooking",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tovala.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -146,7 +148,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tovala.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 9,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -158,7 +160,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tovala.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -170,7 +172,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tovala.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -182,7 +184,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tovala.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

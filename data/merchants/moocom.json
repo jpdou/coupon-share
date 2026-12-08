@@ -1,7 +1,7 @@
 {
   "slug": "moocom",
   "name": "MOO",
-  "category": "MOO",
+  "category": "Other",
   "tagline": "MOO is your go-to for eye-catching custom printing that makes a lasting impression.",
   "rating": 4.5,
   "reviews": 470,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "M",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/moocom.webp",
+    "alt": "MOO logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2027-01-01",
       "verified": true,
-      "uses": 2,
+      "uses": 8,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
       "featured": true
     },
@@ -36,9 +38,9 @@
       "badgeSub": "SHIPPING",
       "title": "25% Off + Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 7,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,33 +50,9 @@
       "badgeSub": "OFF",
       "title": "15% Savings at MOO.com",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "moocom-8843373",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "3 Days Left! Up To 30% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "moocom-8419203",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Receive 25% Off at MOO",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,45 +62,33 @@
       "badgeSub": "OFF",
       "title": "18% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "moocom-8419217",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "moocom-8897931",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Eligible Products",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "moocom-8843369",
+      "id": "moocom-8419203",
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Up To 25% Off Print Products & Merch",
+      "title": "Receive 25% Off at MOO",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "moocom-8843373",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Up to 30% Off Sitewide – Shop Before the 3 Days Are Up",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -130,59 +96,11 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Sitewide",
+      "title": "25% Off All Sitewide Purchases",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "moocom-8883856",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Using MOO Coupon at Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "moocom-8897930",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "Save Up to 35% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "moocom-8822379",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Enjoy Up to 25% Off Your Order at MOO",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "moocom-8822378",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get 10% Off Your Next Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "25% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "30% Off $100+ Sitewide For New Customer",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,7 +134,43 @@
       "badgeSub": "OFF",
       "title": "25% Off For New Customer Orders Of $75+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "moocom-8419217",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "moocom-8897931",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Grab Eligible Products Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "moocom-8843369",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Up to 25% Off – Get Print Products and Merch for Less",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "10% Off 2+ MOO Branded Merch Designs",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -240,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "Enjoy $20 Discount Using Their Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -252,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "MOO's Promo Code: Get Up to 20% Off on Orders $40+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -264,7 +218,7 @@
       "badgeSub": "OFF",
       "title": "Take 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -276,7 +230,7 @@
       "badgeSub": "OFF",
       "title": "25% Off Your First Order Over $100",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -288,7 +242,7 @@
       "badgeSub": "OFF",
       "title": "Up to 70% Off Marketing with MOO Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -300,7 +254,7 @@
       "badgeSub": "OFF",
       "title": "Take 15% Off Your Order w/ Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -310,11 +264,11 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Eligible Products Sitewide at MOO with Promo Code",
+      "title": "25% Off – Shop Eligible Products at MOO Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -324,7 +278,7 @@
       "badgeSub": "OFF",
       "title": "MOO Coupon Code: Take Up to 20% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -336,7 +290,7 @@
       "badgeSub": "OFF",
       "title": "Enjoy Up to 25% Off Your Order at MOO",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -348,7 +302,19 @@
       "badgeSub": "OFF",
       "title": "35% Off Your Purchase — Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "moocom-8883856",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Save on Your MOO Order With a Coupon at Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -360,7 +326,7 @@
       "badgeSub": "OFF",
       "title": "Get 10% Off Your Next Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -372,7 +338,7 @@
       "badgeSub": "OFF",
       "title": "Receive 25% Off Your Order at MOO",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -382,11 +348,23 @@
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Get 30% Off Your Order",
+      "title": "30% Off – Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "moocom-8897930",
+      "type": "deal",
+      "badge": "35%",
+      "badgeSub": "OFF",
+      "title": "Up to 35% Off – Shop Now and Save Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -394,11 +372,11 @@
       "type": "deal",
       "badge": "18%",
       "badgeSub": "OFF",
-      "title": "18% Off Sitewide",
+      "title": "18% Off - Save Instantly on Every Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -430,11 +408,11 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Spring Sale! 25% Off + Free Delivery",
+      "title": "25% Off + Free Delivery for Easy Spring Shopping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -442,11 +420,11 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off For New Customer Orders Of $75+",
+      "title": "25% Off – Save on Your First $75+ Order as a New Customer",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -454,11 +432,11 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Sitewide",
+      "title": "25% Off Sitewide to Make Every Purchase Go Further",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -466,11 +444,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Your Order",
+      "title": "15% Off – Place Your Order Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -478,11 +456,11 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "25% Off + Free Shipping",
+      "title": "25% Off + Free Shipping – Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -490,11 +468,11 @@
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "30% Off $100+ Sitewide For New Customer",
+      "title": "30% Off – Save on $100+ Sitewide Orders as a New Customer",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -502,11 +480,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off 2+ MOO Branded Merch Designs",
+      "title": "10% Off – Pick 2+ MOO Branded Merch Designs Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -514,11 +492,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Sitewide",
+      "title": "15% Off – Shop the Entire Site Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -526,11 +504,11 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Your First Order Over $100",
+      "title": "25% Off – Place Your First Order Over $100 Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -546,6 +524,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "moocom-8822379",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Enjoy Up to 25% Off Your Order at MOO",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "moocom-8822380",
       "type": "deal",
       "badge": "20%",
@@ -554,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -566,7 +556,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "moocom-8822378",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Get 10% Off Your Next Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -590,7 +592,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -602,7 +604,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -614,7 +616,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -626,7 +628,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for MOO.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

@@ -1,7 +1,7 @@
 {
   "slug": "oshacampus",
   "name": "OSHAcampus.com",
-  "category": "OSHAcampus.com",
+  "category": "Other",
   "tagline": "OSHAcampus.com are the one-stop-shop for workplace safety training!",
   "rating": 4.5,
   "reviews": 466,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "O",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/oshacampus.jpg",
+    "alt": "OSHAcampus.com logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for OSHAcampus.com.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },

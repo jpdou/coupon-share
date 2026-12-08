@@ -1,7 +1,7 @@
 {
   "slug": "vans",
   "name": "Vans",
-  "category": "Fashion",
+  "category": "Sneakers",
   "tagline": "Vans is the California-born brand behind some of the most recognizable sneakers on the planet — the Old Skool, Authentic, and Slip-On — and right now the Vans outlet is stacked with discounts of up to 50% off and beyond across shoes, clothing, and accessories for the whole family.",
   "rating": 4.4,
   "reviews": 474,
@@ -13,7 +13,9 @@
   "returns": "Free returns",
   "logo": {
     "text": "V",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/vans.webp",
+    "alt": "Vans logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Vans.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 273,
+      "uses": 267,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Vans.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 136,
+      "uses": 105,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,19 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Vans.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 70,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "vans-8519852",
-      "type": "deal",
-      "badge": "$15",
-      "badgeSub": "OFF",
-      "title": "$15 Off $75+ Orders Sitewide - Stretch Your Budget",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Vans.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 42,
+      "uses": 58,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Vans.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 29,
+      "uses": 21,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

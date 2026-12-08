@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "P",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/pura.webp",
+    "alt": "Pura logo"
   },
   "offers": [
     {
@@ -23,23 +25,11 @@
       "badgeSub": "OFF",
       "title": "Pura Discount Code: 15% OFf Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "pura-8379669",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Pura Coupon: 25% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "pura-8421835",
@@ -48,7 +38,7 @@
       "badgeSub": "OFF",
       "title": "Pura Promo Code: Get 10% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,9 +50,21 @@
       "badgeSub": "OFF",
       "title": "Get 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pura-8379669",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Pura Coupon: 25% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "Pura Promo Code: 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,7 +86,7 @@
       "badgeSub": "OFF",
       "title": "Pura Coupon: 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "30% Off Your Order with Pura Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +110,7 @@
       "badgeSub": "OFF",
       "title": "Get 15% Off Your Entire Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "Pura Coupon Code: Take 30% Off Any Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -130,11 +132,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Take 15% Off Your Order",
+      "title": "15% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -142,11 +144,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Your Order",
+      "title": "15% Off – Save on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "Enjoy 15% Off at Pura Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "Score Up to 10% Off Your Purchase at Pura",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "Take 15% Off Your Order w/ Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "Take $10 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -210,39 +212,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "pura-8843890",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Your Order with Pura Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "pura-8843883",
       "type": "deal",
       "badge": "$10",
       "badgeSub": "OFF",
-      "title": "Take $10 Off Your Order",
+      "title": "$10 Off – Order Now and Save",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pura-8843891",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Pura Coupon: 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -250,23 +228,23 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Take 15% Off Your Order w/ Promo Code",
+      "title": "15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "pura-8843892",
+      "id": "pura-8843890",
       "type": "deal",
-      "badge": "20%",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Pura Promo Code: 20% Off Your Order",
+      "title": "30% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -274,23 +252,23 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Score Up to 10% Off Your Purchase at Pura",
+      "title": "Up to 10% Off Your Purchase at Pura",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "pura-8843893",
+      "id": "pura-8843891",
       "type": "deal",
-      "badge": "25%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Pura Coupon: 25% Off Your Purchase",
+      "title": "15% Off – Save on Your Pura Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -298,23 +276,23 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Get 15% Off Your Order",
+      "title": "15% Discount on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "pura-8843894",
+      "id": "pura-8843892",
       "type": "deal",
-      "badge": "15%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Get 15% Off Your Order",
+      "title": "20% Off – Shop Pura Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -322,23 +300,23 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Enjoy 15% Off at Pura Checkout",
+      "title": "15% Off – Shop Pura and Save at Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "pura-8843895",
+      "id": "pura-8843893",
       "type": "deal",
-      "badge": "10%",
+      "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Pura Promo Code: Get 10% Off Your Purchase",
+      "title": "25% Off – Shop Pura Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -346,23 +324,23 @@
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Pura Coupon Code: Take 30% Off Any Purchase",
+      "title": "30% Off Any Pura Purchase for Instant Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "pura-8843896",
+      "id": "pura-8843894",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Pura Discount Code: 15% OFf Your Order",
+      "title": "15% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -370,11 +348,35 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Get 15% Off Your Entire Purchase",
+      "title": "15% Off – Savings on Your Entire Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pura-8843895",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Pura Purchases",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pura-8843896",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Shop Pura Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -385,42 +387,6 @@
       "title": "15% Off Storewide at Pura",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
       "expires": "2026-12-26",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pura-8518268",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pura-8518267",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Pura Discount Code: 30% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pura-8518266",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Select Sets at Pura with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pura.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

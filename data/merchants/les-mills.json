@@ -1,7 +1,7 @@
 {
   "slug": "les-mills",
   "name": "Les Mills",
-  "category": "Sports & Fitness",
+  "category": "Sports Equipment",
   "tagline": "Looking to get fit without breaking the bank?",
   "rating": 4.5,
   "reviews": 452,
@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "LM",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/les-mills.webp",
+    "alt": "Les Mills logo"
   },
   "offers": [
-    {
-      "id": "les-mills-8775268",
-      "type": "deal",
-      "badge": "$75",
-      "badgeSub": "OFF",
-      "title": "$75 Off Any Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "les-mills-8560910",
       "type": "deal",
@@ -38,8 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "les-mills-8715732",
@@ -54,39 +44,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "les-mills-8775269",
+      "id": "les-mills-8417580",
       "type": "deal",
-      "badge": "$350",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Free Wall Storage When You Spend $350+",
+      "title": "Save Up to 20% Off at Les Mills With Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "les-mills-8897562",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide at Les Mills",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "les-mills-7989407",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at Les Mills",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,93 +62,9 @@
       "badgeSub": "OFF",
       "title": "Flash Sale! 15% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "les-mills-8775274",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "les-mills-8775273",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "les-mills-8775272",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Any Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "les-mills-8775271",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Up To 20% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "les-mills-8775270",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off All Smart Tech Fitness Equipment",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "les-mills-8775267",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Any Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "les-mills-8775266",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Any Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,9 +74,33 @@
       "badgeSub": "OFF",
       "title": "Save 10% Off Your Purchase with Les Mills Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "les-mills-8477767",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Les Mills Coupon Code: Take 10% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "les-mills-7989407",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Storewide at Les Mills",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,19 +110,7 @@
       "badgeSub": "OFF",
       "title": "Take up to 10% Off Your Purchase at Les Mills",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "les-mills-8417580",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Save Up to 20% Off at Les Mills With Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "Save 20% Using Les Mills Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -240,9 +134,129 @@
       "badgeSub": "OFF",
       "title": "Les Mills Coupon Code: 15% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "les-mills-8775274",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "les-mills-8775273",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "les-mills-8775272",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Any Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "les-mills-8775271",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Up To 20% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "les-mills-8775270",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off All Smart Tech Fitness Equipment",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "les-mills-8775269",
+      "type": "deal",
+      "badge": "$350",
+      "badgeSub": "OFF",
+      "title": "Free Wall Storage When You Spend $350+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "les-mills-8775268",
+      "type": "deal",
+      "badge": "$75",
+      "badgeSub": "OFF",
+      "title": "$75 Off Any Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 16,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "les-mills-8775267",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Any Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "les-mills-8775266",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Any Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "les-mills-8897562",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Improve Your Fitness with Les Mills",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -373,18 +387,6 @@
       "title": "10% Off Storewide at Les Mills",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
       "expires": "2026-12-10",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "les-mills-8517868",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Eligible Equipment Orders at Les Mills",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Les Mills.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

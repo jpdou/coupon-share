@@ -1,7 +1,7 @@
 {
   "slug": "spot-and-tango",
   "name": "Spot and Tango",
-  "category": "Home & Living",
+  "category": "Pets",
   "tagline": "Spot & Tango is currently offering 50% off your first order — a strong entry point into human-grade dog food that starts at just $1.06 per meal.",
   "rating": 4.4,
   "reviews": 15,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "SA",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/spot-and-tango.jpg",
+    "alt": "Spot and Tango logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Spot and Tango.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Spot and Tango.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

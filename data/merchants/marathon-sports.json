@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "MS",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/marathon-sports.jpg",
+    "alt": "Marathon Sports logo"
   },
   "offers": [
     {
@@ -23,59 +25,11 @@
       "badgeSub": "OFF",
       "title": "15% Off - Shop Marathon Sports Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Marathon Sports.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "marathon-sports-8727792",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Cut Your Order Total Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Marathon Sports.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "marathon-sports-8901198",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Select Items at Marathon Sports",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Marathon Sports.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "marathon-sports-8519382",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off Sitewide — Shop Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Marathon Sports.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "marathon-sports-8519381",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Extra Savings on All Sale Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Marathon Sports.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "marathon-sports-8901200",
@@ -84,7 +38,7 @@
       "badgeSub": "SHIPPING",
       "title": "$150 Minimum – Enjoy Free Shipping on Orders of $150+ at Marathon Sports",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Marathon Sports.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,9 +50,33 @@
       "badgeSub": "OFF",
       "title": "25% Off Select Items (validate of Search the Select Item) at Marathon Sports",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Marathon Sports.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "marathon-sports-8901198",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Select Items at Marathon Sports",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Marathon Sports.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "marathon-sports-8727792",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Cut Your Order Total Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Marathon Sports.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

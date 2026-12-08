@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "Z",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/zulily.webp",
+    "alt": "Zulily logo"
   },
   "offers": [
     {
@@ -21,11 +23,11 @@
       "type": "deal",
       "badge": "$25",
       "badgeSub": "OFF",
-      "title": "$25 Off with Zulily Promo Code",
+      "title": "$25 Off Your Zulily Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 2,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "$10 Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 1,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -46,131 +48,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Sitewide",
+      "title": "10% Off All Sitewide Purchases",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zulily-8827810",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Up to 10% Off – Save Instantly on Orders $50+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zulily-8727436",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "$20 Off Your Order at Zulily - Coupon Offer",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
-      "expires": "2026-12-29",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zulily-8562312",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Qualifying Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zulily-7992751",
-      "type": "deal",
-      "badge": "GIFT",
-      "badgeSub": "CARD",
-      "title": "$25 For $50 Gift Card",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zulily-7992752",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Select Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zulily-8884680",
-      "type": "deal",
-      "badge": "$50",
-      "badgeSub": "OFF",
-      "title": "Extra $50 Off Designer Sunglasses at Zulily with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zulily-8899643",
-      "type": "deal",
-      "badge": "$30",
-      "badgeSub": "OFF",
-      "title": "$30 Off – Upgrade Your Look With New Ray-Ban and Oakley Styles at Zulily",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zulily-8844905",
-      "type": "deal",
-      "badge": "$50",
-      "badgeSub": "OFF",
-      "title": "Item for Only $50.99 with Zulily Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zulily-8844904",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Enjoy Up to 30% Off Your Purchase at Zulily",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zulily-8899642",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Enjoy Free Shipping on Your Zulily Order for Instant Savings",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -182,7 +64,139 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
       "expires": "2027-01-02",
       "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zulily-8562312",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Qualifying Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zulily-7992752",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Select Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zulily-8844904",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Up to 30% Off – Shop Zulily Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zulily-8827810",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Up to 10% Off – Save Instantly on Orders $50+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zulily-8754801",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Claim Your Zulily Discount Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zulily-8727437",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Save on Top Brands and Styles at Zulily",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
+      "expires": "2026-12-29",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zulily-7992751",
+      "type": "deal",
+      "badge": "GIFT",
+      "badgeSub": "CARD",
+      "title": "$25 For $50 Gift Card",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zulily-8884680",
+      "type": "deal",
+      "badge": "$50",
+      "badgeSub": "OFF",
+      "title": "Extra $50 Off – Shop Designer Sunglasses at Zulily Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zulily-8899643",
+      "type": "deal",
+      "badge": "$30",
+      "badgeSub": "OFF",
+      "title": "$30 Off – Upgrade Your Look With New Ray-Ban and Oakley Styles at Zulily",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zulily-8844905",
+      "type": "deal",
+      "badge": "$50",
+      "badgeSub": "OFF",
+      "title": "$50.99 – Shop This Item at Zulily Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
+      "expires": "2027-01-07",
+      "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "zulily-8899642",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Enjoy Free Shipping on Your Zulily Order for Instant Savings",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -194,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -222,18 +236,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "zulily-8754801",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Claim Your Zulily Discount Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "zulily-8827811",
       "type": "deal",
       "badge": "$11",
@@ -250,11 +252,11 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Select Items",
+      "title": "25% Off Select Items to Stretch Your Budget",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -262,11 +264,11 @@
       "type": "deal",
       "badge": "$10",
       "badgeSub": "OFF",
-      "title": "$10 Off Sitewide",
+      "title": "$10 Off – Shop the Site Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -274,11 +276,11 @@
       "type": "deal",
       "badge": "GIFT",
       "badgeSub": "CARD",
-      "title": "$25 For $50 Gift Card",
+      "title": "$25 for $50 – Get Double the Gift Card Value",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -306,15 +308,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "zulily-8727437",
+      "id": "zulily-8727436",
       "type": "deal",
-      "badge": "10%",
+      "badge": "$20",
       "badgeSub": "OFF",
-      "title": "10% Off – Save on Top Brands and Styles at Zulily",
+      "title": "$20 Off Your Order at Zulily - Coupon Offer",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 0,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -649,30 +651,6 @@
       "title": "Score 25% Off Using Zulily Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zulily-8518987",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Select Items at Zulily: Save on Styles You Love",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "zulily-8518986",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off Your Order at Zulily for Instant Savings",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Zulily.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

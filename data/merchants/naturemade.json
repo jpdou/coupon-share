@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "N",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/naturemade.jpg",
+    "alt": "NatureMade logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for NatureMade.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -150,18 +152,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "naturemade-8739227",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Sitewide Discount on All Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for NatureMade.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "naturemade-8739235",
       "type": "deal",
       "badge": "25%",
@@ -191,6 +181,18 @@
       "badge": "FREE",
       "badgeSub": "SHIPPING",
       "title": "25% Off – Shop Now, Free Shipping on $25+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for NatureMade.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "naturemade-8739227",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Sitewide Discount on All Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for NatureMade.",
       "expires": "2026-12-19",
       "verified": false,
@@ -246,18 +248,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "naturemade-5134768",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% off New Zero Sugar Gummies First Order of $30.",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for NatureMade.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 0,
-      "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "naturemade-5516979",
       "type": "deal",
       "badge": "25%",
@@ -292,6 +282,18 @@
       "verified": false,
       "uses": 0,
       "terms": "must spend $30 to redeem code. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "naturemade-5134768",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% off New Zero Sugar Gummies First Order of $30.",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for NatureMade.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 0,
+      "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]
 }

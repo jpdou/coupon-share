@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "JP",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/jets-pizza.jpg",
+    "alt": "Jet's Pizza logo"
   },
   "offers": [
-    {
-      "id": "jets-pizza-8519294",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off Regular Menu Orders — Save Big Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Jet's Pizza.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 77,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "jets-pizza-8616093",
       "type": "deal",
@@ -38,8 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jet's Pizza.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 49,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 29,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "jets-pizza-8637778",
@@ -50,19 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jet's Pizza.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 21,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "jets-pizza-8616090",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "45% Off Menu Price 4 Corner & 8 Corner Pizza",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Jet's Pizza.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 12,
+      "uses": 15,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,19 +52,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jet's Pizza.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 9,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "jets-pizza-8332616",
+      "id": "jets-pizza-8616090",
       "type": "deal",
-      "badge": "$5",
+      "badge": "45%",
       "badgeSub": "OFF",
-      "title": "$5 Off Storewide — Enjoy Hot, Fresh Pizza at Jet's Pizza",
+      "title": "45% Off Menu Price 4 Corner & 8 Corner Pizza",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jet's Pizza.",
-      "expires": "2027-01-01",
+      "expires": "2026-12-19",
       "verified": false,
-      "uses": 7,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,7 +76,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jet's Pizza.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 5,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "jets-pizza-8332616",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 Off Storewide — Enjoy Hot, Fresh Pizza at Jet's Pizza",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Jet's Pizza.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -106,11 +96,11 @@
       "type": "deal",
       "badge": "$5",
       "badgeSub": "OFF",
-      "title": "$5 Off Storewide at Jet's Pizza",
+      "title": "$5 Off Storewide – Order From Jet's Pizza Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jet's Pizza.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "$5 Off Storewide at Jet's Pizza",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jet's Pizza.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,7 +124,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jet's Pizza.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -146,7 +136,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jet's Pizza.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 25,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -158,7 +148,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jet's Pizza.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -170,7 +160,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jet's Pizza.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 15,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -182,7 +172,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jet's Pizza.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

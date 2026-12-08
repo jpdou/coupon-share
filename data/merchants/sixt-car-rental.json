@@ -1,7 +1,7 @@
 {
   "slug": "sixt-car-rental",
   "name": "Sixt Car Rental",
-  "category": "Car & Automotive",
+  "category": "Travel",
   "tagline": "Sixt Car Rental lets you slide into a BMW, Mercedes-Benz, or Audi without paying luxury prices.",
   "rating": 4.4,
   "reviews": 458,
@@ -13,46 +13,11 @@
   "returns": "",
   "logo": {
     "text": "SC",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/sixt-car-rental.jpg",
+    "alt": "Sixt Car Rental logo"
   },
   "offers": [
-    {
-      "id": "sixt-car-rental-8519821",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off with Code — Save Instantly on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sixt Car Rental.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 78,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "sixt-car-rental-8519822",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Register to Receive 40% Off Your Next Rental",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sixt Car Rental.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 34,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sixt-car-rental-8519823",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off in App for Instant Savings",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sixt Car Rental.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 19,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
     {
       "id": "sixt-car-rental-8727824",
       "type": "deal",
@@ -62,20 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sixt Car Rental.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "sixt-car-rental-8519820",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Extra 15% Off Next 2 Bookings Per Registered Sixt Account",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sixt Car Rental.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 12,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     }
   ]
 }

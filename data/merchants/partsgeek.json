@@ -1,7 +1,7 @@
 {
   "slug": "partsgeek",
   "name": "PartsGeek",
-  "category": "Car & Automotive",
+  "category": "Car Parts",
   "tagline": "PartsGeek delivers millions of auto parts at prices that beat local shops by hundreds of dollars.",
   "rating": 4.4,
   "reviews": 471,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "P",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/partsgeek.webp",
+    "alt": "PartsGeek logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 35,
+      "uses": 37,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 30,
+      "uses": 24,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -54,18 +56,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "partsgeek-8420885",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Take 30% Off Sitewide at PartsGeek",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "partsgeek-8715937",
       "type": "deal",
       "badge": "5%",
@@ -74,29 +64,41 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 5,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "partsgeek-8420889",
+      "id": "partsgeek-8420885",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Take 30% Off Sitewide at PartsGeek",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "partsgeek-8420884",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Save 10% on Orders at PartsGeek with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "partsgeek-8420882",
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "5% Off Car Components at PartsGeek",
+      "title": "Save 5% on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "partsgeek-8420886",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Get Free Shipping on All Orders with PartsGeek Coupon Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -114,49 +116,13 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "partsgeek-8420892",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "PartsGeek Discount Code for 10% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "partsgeek-8420882",
+      "id": "partsgeek-8420889",
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
-      "title": "Save 5% on Your Order",
+      "title": "5% Off Car Components at PartsGeek",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "partsgeek-8823289",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "PartsGeek Promo Code: Get 5% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "partsgeek-8823291",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Save 5% on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "5% Off – Save on Repairs with Storewide Parts at Parts Geek",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,89 +146,29 @@
       "badgeSub": "OFF",
       "title": "Save $3 at PartsGeek",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "partsgeek-8420884",
+      "id": "partsgeek-8420886",
       "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Save 10% on Orders at PartsGeek with Promo Code",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Get Free Shipping on All Orders with PartsGeek Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "partsgeek-8420881",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off with Parts Geek Coupon Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "partsgeek-8420880",
+      "id": "partsgeek-8823289",
       "type": "deal",
       "badge": "5%",
       "badgeSub": "OFF",
       "title": "PartsGeek Promo Code: Get 5% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "partsgeek-8420879",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off Your Order with Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "partsgeek-8823288",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off at PartsGeek with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "partsgeek-8823295",
-      "type": "deal",
-      "badge": "$3",
-      "badgeSub": "OFF",
-      "title": "Save $3 at PartsGeek",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "partsgeek-8823296",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "5% Off Car Components at PartsGeek",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
       "expires": "2026-12-27",
       "verified": false,
@@ -282,15 +188,99 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "partsgeek-8518185",
+      "id": "partsgeek-8420892",
       "type": "deal",
-      "badge": "$5",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Score $5 Off Your Order w/ Promo Code",
+      "title": "PartsGeek Discount Code for 10% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
-      "expires": "2026-12-08",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 22,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "partsgeek-8420881",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off with Parts Geek Coupon Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "partsgeek-8420880",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "PartsGeek Promo Code: Get 5% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "partsgeek-8420879",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off Your Order with Discount Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "partsgeek-8823288",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off at PartsGeek with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "partsgeek-8823295",
+      "type": "deal",
+      "badge": "$3",
+      "badgeSub": "OFF",
+      "title": "Save $3 at PartsGeek",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "partsgeek-8823296",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "5% Off Car Components at PartsGeek",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 11,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "partsgeek-8823291",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Save 5% on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for PartsGeek.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 13,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

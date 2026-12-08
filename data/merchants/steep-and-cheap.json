@@ -1,7 +1,7 @@
 {
   "slug": "steep-and-cheap",
   "name": "Steep and Cheap",
-  "category": "Sports & Fitness",
+  "category": "Camping Outdoor",
   "tagline": "Steep and Cheap is where serious outdoor gear meets seriously good prices.",
   "rating": 4.4,
   "reviews": 473,
@@ -9,11 +9,13 @@
   "website": "steepandcheap.com",
   "websiteUrl": "https://www.steepandcheap.com",
   "founded": 0,
-  "shipping": "Free Shipping On $125+",
+  "shipping": "",
   "returns": "30-day returns",
   "logo": {
     "text": "SA",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/steep-and-cheap.webp",
+    "alt": "Steep and Cheap logo"
   },
   "offers": [
     {
@@ -25,21 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 24,
+      "uses": 22,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "steep-and-cheap-8885304",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping On $125+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "steep-and-cheap-8700562",
@@ -50,7 +40,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 13,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "steep-and-cheap-8885304",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Enjoy Free Shipping When You Spend $125+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -66,15 +68,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "steep-and-cheap-8700560",
+      "id": "steep-and-cheap-8755397",
       "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Refresh Your Wardrobe with Select Styles",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "$100+ Free Shipping on Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
-      "expires": "2026-12-26",
+      "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -83,6 +85,30 @@
       "badge": "20%",
       "badgeSub": "OFF",
       "title": "Extra 20% Off - Stretch Your Budget on Every Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "steep-and-cheap-8700561",
+      "type": "deal",
+      "badge": "$30",
+      "badgeSub": "OFF",
+      "title": "$30 Off – Save Instantly on $150+ Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "steep-and-cheap-8700558",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "$100+ Orders - Save with Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
       "expires": "2026-12-26",
       "verified": false,
@@ -98,31 +124,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 12,
+      "uses": 13,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "steep-and-cheap-8755397",
+      "id": "steep-and-cheap-8700560",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "$100+ Free Shipping on Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "steep-and-cheap-8700561",
-      "type": "deal",
-      "badge": "$30",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "$30 Off – Save Instantly on $150+ Orders",
+      "title": "20% Off – Refresh Your Wardrobe with Select Styles",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 21,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,7 +148,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -146,19 +160,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "steep-and-cheap-8700558",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "$100+ Orders - Save with Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -170,7 +172,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 9,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -182,7 +184,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -194,7 +196,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 7,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -218,7 +220,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Steep and Cheap.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

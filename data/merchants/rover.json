@@ -1,7 +1,7 @@
 {
   "slug": "rover",
   "name": "Rover",
-  "category": "Home & Living",
+  "category": "Pets",
   "tagline": "Rover takes the stress out of finding pet care by building protection right into every booking.",
   "rating": 4.5,
   "reviews": 476,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "R",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/rover.webp",
+    "alt": "Rover logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 64,
+      "uses": 200,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 25,
+      "uses": 66,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 23,
+      "uses": 53,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +62,9 @@
       "badgeSub": "OFF",
       "title": "Rover Offer: $25 Off at Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 8,
+      "uses": 31,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,19 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rover-8824541",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Rover Promo Code: Save 25% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 5,
+      "uses": 21,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,19 +88,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 4,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "rover-8898619",
+      "id": "rover-8824541",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Rover Promo Code: Save 25% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 13,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rover-8422957",
       "type": "deal",
       "badge": "$20",
       "badgeSub": "OFF",
-      "title": "$20 Off - Storewide Offer for New Rover Customers",
+      "title": "Save $20 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -122,6 +124,66 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
       "expires": "2026-12-26",
       "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rover-8422967",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Grab 10% Savings Using Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rover-8824537",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Rover Offer: 10% Off at Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rover-8647713",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Get 5% Off All Rover Purchases With Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rover-8422960",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Rover Promo Code: Save 25% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rover-8422966",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "Get $20 Off Your Purchase with Rover Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
+      "expires": "2027-01-06",
+      "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
@@ -132,9 +194,81 @@
       "badgeSub": "OFF",
       "title": "Rover Discount Code: 35% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rover-8898619",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "$20 Off - Storewide Offer for New Rover Customers",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rover-7990112",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "$25 Off Storewide (Members Only) at Rover",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rover-8824544",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "Take $20 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rover-8824547",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Grab 10% Savings Using Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rover-8824538",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "Rover Offer: $25 Off at Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "rover-8478690",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "Score $20 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,41 +278,17 @@
       "badgeSub": "OFF",
       "title": "Take $15 Off Star Sitter Connor D",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "rover-8422957",
+      "id": "rover-8824548",
       "type": "deal",
-      "badge": "$20",
+      "badge": "$35",
       "badgeSub": "OFF",
-      "title": "Save $20 Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rover-8824545",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "Get $20 Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rover-8824538",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "Rover Offer: $25 Off at Checkout",
+      "title": "Take Extra $35 Off Any Purchase with Account Sign Up",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
       "expires": "2026-12-27",
       "verified": false,
@@ -192,45 +302,9 @@
       "badgeSub": "OFF",
       "title": "Take Extra $35 Off Any Purchase with Account Sign Up",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rover-8422967",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Grab 10% Savings Using Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 14,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rover-8422966",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "Get $20 Off Your Purchase with Rover Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rover-8478690",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "Score $20 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 20,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -240,9 +314,9 @@
       "badgeSub": "OFF",
       "title": "Get $20 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -252,33 +326,9 @@
       "badgeSub": "OFF",
       "title": "Take $20 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rover-8422960",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Rover Promo Code: Save 25% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 18,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rover-7990112",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "$25 Off Storewide (Members Only) at Rover",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 11,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -288,9 +338,9 @@
       "badgeSub": "OFF",
       "title": "Rover Offer: 10% Off at Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 11,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -306,18 +356,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "rover-8824548",
-      "type": "deal",
-      "badge": "$35",
-      "badgeSub": "OFF",
-      "title": "Take Extra $35 Off Any Purchase with Account Sign Up",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "rover-8824542",
       "type": "deal",
       "badge": "$15",
@@ -326,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,31 +388,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 11,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "rover-8824544",
+      "id": "rover-8824545",
       "type": "deal",
       "badge": "$20",
       "badgeSub": "OFF",
-      "title": "Take $20 Off Your Order",
+      "title": "Get $20 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rover-8824547",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Grab 10% Savings Using Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 4,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,31 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rover-8824537",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Rover Offer: 10% Off at Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "rover-8647713",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Get 5% Off All Rover Purchases With Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Rover.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 6,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

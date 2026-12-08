@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "S",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/shopbop.webp",
+    "alt": "Shopbop logo"
   },
   "offers": [
     {
@@ -25,9 +27,21 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 20,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "shopbop-8423867",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Shopbop Coupon: 20% Off Any Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "shopbop-8825074",
@@ -38,79 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopbop-8423867",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Shopbop Coupon: 20% Off Any Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopbop-8898792",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Order via App Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
-      "verified": false,
       "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopbop-8898787",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your 1st Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopbop-8423862",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get 10% Off With Their Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopbop-8807492",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Get 25% Off Fashion Office Favorites During Cyber Monday",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopbop-8898791",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Refresh Your Wardrobe With Select Styles",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,7 +62,43 @@
       "badgeSub": "OFF",
       "title": "20% Off – Save Instantly on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shopbop-8898788",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off - Save Instantly on Your First Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shopbop-8898792",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Order via App Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shopbop-8898791",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Refresh Your Wardrobe With Select Styles",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,19 +110,19 @@
       "badgeSub": "OFF",
       "title": "25% Off – Prime Members, Grab Select Must-Haves Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "shopbop-8898788",
+      "id": "shopbop-8898787",
       "type": "deal",
-      "badge": "20%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "20% Off - Save Instantly on Your First Purchase",
+      "title": "15% Off Your 1st Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "20% Off – Stretch Your Budget Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "Shopbop Promo Code: 15% Off Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "Save 15% Using The Discount Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "25% Off on All Purchase Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "Enjoy 15% Off Sitewide At Shopbop With Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,7 +194,19 @@
       "badgeSub": "OFF",
       "title": "Get A 15% Discount On Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shopbop-8423862",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Get 10% Off With Their Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,7 +218,7 @@
       "badgeSub": "OFF",
       "title": "Shopbop Coupon: 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -240,7 +230,7 @@
       "badgeSub": "OFF",
       "title": "20% Off On Any Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -252,7 +242,7 @@
       "badgeSub": "OFF",
       "title": "Save 15% Off Any Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -264,7 +254,7 @@
       "badgeSub": "OFF",
       "title": "Get 40% Off Any Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -276,7 +266,7 @@
       "badgeSub": "OFF",
       "title": "15% Off - Shopbop Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -288,7 +278,7 @@
       "badgeSub": "OFF",
       "title": "15% Off with Shopbop Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -426,18 +416,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "shopbop-8807495",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Save 25% on Fashion Office Favorites During Cyber Monday",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "shopbop-8614991",
       "type": "deal",
       "badge": "25%",
@@ -457,18 +435,6 @@
       "title": "Enjoy A 15% Discount On Your Shopping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shopbop-8518465",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Get Up to 10% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shopbop.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

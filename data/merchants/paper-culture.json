@@ -1,7 +1,7 @@
 {
   "slug": "paper-culture",
   "name": "Paper Culture",
-  "category": "Gifts",
+  "category": "Greeting Cards",
   "tagline": "Paper Culture makes sustainable celebrations affordable with up to 50% off wedding invitations, stationery, and photo books.",
   "rating": 4.4,
   "reviews": 428,
@@ -9,11 +9,13 @@
   "website": "paperculture.com",
   "websiteUrl": "https://www.paperculture.com",
   "founded": 0,
-  "shipping": "Free Shipping Holiday Cards",
+  "shipping": "Free Shipping – Shop Holiday Cards",
   "returns": "60-day returns",
   "logo": {
     "text": "PC",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/paper-culture.webp",
+    "alt": "Paper Culture logo"
   },
   "offers": [
     {
@@ -21,37 +23,13 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Free Shipping Holiday Cards at Paper Culture",
+      "title": "Free Shipping – Shop Holiday Cards at Paper Culture",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Paper Culture.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "paper-culture-8901572",
-      "type": "deal",
-      "badge": "60%",
-      "badgeSub": "OFF",
-      "title": "60% Off – Buy One Set of Prints, Get Second Set at Paper Culture Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Paper Culture.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "paper-culture-8739032",
-      "type": "deal",
-      "badge": "BOGO",
-      "badgeSub": "DEAL",
-      "title": "Buy One Get One Free Return Address Labels at Paper Culture",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Paper Culture.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "paper-culture-8637590",
@@ -62,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Paper Culture.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +50,9 @@
       "badgeSub": "OFFER",
       "title": "Buy One_get_one Gift Tag Set, Gift Label Set at Paper Culture",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Paper Culture.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 10,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,7 +62,31 @@
       "badgeSub": "OFFER",
       "title": "Buy 1 Get the Second at 60 Percent Off Set of Prints at Paper Culture",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Paper Culture.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "paper-culture-8901572",
+      "type": "deal",
+      "badge": "60%",
+      "badgeSub": "OFF",
+      "title": "60% Off – Buy One Set of Prints, Get Second Set at Paper Culture Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Paper Culture.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "paper-culture-8739032",
+      "type": "deal",
+      "badge": "BOGO",
+      "badgeSub": "DEAL",
+      "title": "Buy One Get One Free Return Address Labels at Paper Culture",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Paper Culture.",
+      "expires": "2026-12-31",
       "verified": false,
       "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -98,7 +100,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Paper Culture.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 8,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

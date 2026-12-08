@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "NC",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/national-car-rental.webp",
+    "alt": "National Car Rental logo"
   },
   "offers": [
     {
@@ -21,11 +23,11 @@
       "type": "deal",
       "badge": "$30",
       "badgeSub": "OFF",
-      "title": "$30 Off Sitewide",
+      "title": "$30 Off – Shop Sitewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for National Car Rental.",
-      "expires": "2026-12-30",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 13,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "$20 Off Weekend Base Rate For Car Rental",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for National Car Rental.",
-      "expires": "2026-12-30",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,7 +52,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for National Car Rental.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "national-car-rental-8846997",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "$20 Off – Lower the Cost of Your Weekend Car Rental Base Rate",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for National Car Rental.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -61,18 +75,6 @@
       "title": "$20 Off Weekly Car Rental — Book Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for National Car Rental.",
       "expires": "2026-12-22",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "national-car-rental-8846997",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "$20 Off Weekend Base Rate For Car Rental",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for National Car Rental.",
-      "expires": "2026-12-28",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -86,7 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for National Car Rental.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

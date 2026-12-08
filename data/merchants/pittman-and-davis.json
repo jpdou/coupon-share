@@ -1,7 +1,7 @@
 {
   "slug": "pittman-and-davis",
   "name": "Pittman & Davis",
-  "category": "Gifts",
+  "category": "Personalized Gifts",
   "tagline": "Pittman & Davis delivers tree-ripened citrus and gourmet food gifts that put grocery store fruit to shame.",
   "rating": 4.5,
   "reviews": 481,
@@ -9,11 +9,13 @@
   "website": "pittmandavis.com",
   "websiteUrl": "https://www.pittmandavis.com",
   "founded": 1926,
-  "shipping": "Free Shipping, No Minimum",
+  "shipping": "Free Shipping on All Orders With No Minimum",
   "returns": "",
   "logo": {
     "text": "PD",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/pittman-and-davis.webp",
+    "alt": "Pittman & Davis logo"
   },
   "offers": [
     {
@@ -25,9 +27,21 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 7,
+      "uses": 45,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "pittman-and-davis-8885052",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping on All Orders With No Minimum",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 24,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "pittman-and-davis-8828150",
@@ -36,21 +50,105 @@
       "badgeSub": "OFF",
       "title": "Flash Sale! 40% Off Select Holiday Favorites",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 14,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "pittman-and-davis-8885052",
+      "id": "pittman-and-davis-8846282",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Get More for Your Money at Pittman & Davis",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 9,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pittman-and-davis-8846281",
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Free Shipping, No Minimum",
+      "title": "Free Shipping on All Items at Pittman & Davis",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pittman-and-davis-8562711",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping On Sitewide Standard Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pittman-and-davis-8562713",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping On $75+ Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
+      "expires": "2026-12-15",
       "verified": false,
       "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pittman-and-davis-8562707",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pittman-and-davis-8846284",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Up to 10% Off Across the Entire Site",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pittman-and-davis-8562712",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Today Only! Free Shipping On $49+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "pittman-and-davis-8562708",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Free Standard Shipping With No Minimum",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,21 +158,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pittman-and-davis-8846282",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Storewide at Pittman & Davis",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "Up To 10% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -94,11 +180,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Sitewide",
+      "title": "10% Off – Shop the Entire Site Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,21 +194,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at Pittman & Davis",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pittman-and-davis-8846281",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping On (Storewide) at Pittman & Davis",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 24,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Pittman & Davis",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +218,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Select Items at Pittman & Davis",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -166,23 +240,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Storewide at Pittman & Davis",
+      "title": "10% Off – Enjoy Savings Across Pittman & Davis",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pittman-and-davis-8846284",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Up To 10% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -190,11 +252,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off Your Order",
+      "title": "10% Off – Save on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -218,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 0,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -230,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -243,42 +305,6 @@
       "expires": "2026-12-19",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pittman-and-davis-8562713",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping On $75+ Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pittman-and-davis-8562712",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Today Only! Free Shipping On $49+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pittman-and-davis-8562711",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping On Sitewide Standard Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -306,30 +332,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "pittman-and-davis-8562708",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Standard Shipping With No Minimum",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pittman-and-davis-8562707",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "pittman-and-davis-8562705",
       "type": "deal",
       "badge": "15%",
@@ -339,18 +341,6 @@
       "expires": "2026-12-15",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "pittman-and-davis-8519464",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Grab Free Shipping on Pittman & Davis Halloween Collection Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Pittman & Davis.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

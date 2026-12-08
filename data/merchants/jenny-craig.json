@@ -1,7 +1,7 @@
 {
   "slug": "jenny-craig",
   "name": "Jenny Craig",
-  "category": "Beauty",
+  "category": "Diet Fitness",
   "tagline": "Jenny Craig makes weight loss simple with structured meal delivery plans that take the guesswork out of healthy eating.",
   "rating": 4.7,
   "reviews": 15,
@@ -13,19 +13,21 @@
   "returns": "",
   "logo": {
     "text": "JC",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/jenny-craig.webp",
+    "alt": "Jenny Craig logo"
   },
   "offers": [
     {
-      "id": "jenny-craig-8377963",
+      "id": "jenny-craig-8429534",
       "type": "deal",
-      "badge": "$75",
+      "badge": "$65",
       "badgeSub": "OFF",
-      "title": "$75 Off Select Items at Jenny Craig",
+      "title": "$65 Off Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-02",
       "verified": false,
-      "uses": 3,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -50,15 +52,51 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "jenny-craig-8429526",
+      "id": "jenny-craig-8377963",
       "type": "deal",
-      "badge": "$195",
+      "badge": "$75",
       "badgeSub": "OFF",
-      "title": "Up To $195 Off Your Order",
+      "title": "$75 Off Select Items at Jenny Craig",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "jenny-craig-7349241",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Select Items at Jenny Craig",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "jenny-craig-7349240",
+      "type": "deal",
+      "badge": "$40",
+      "badgeSub": "OFF",
+      "title": "$40 Off Select Items at Jenny Craig",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "jenny-craig-8900912",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Jumpstart Your Weight Loss with Jenny Craig Select Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
       "expires": "2027-01-02",
       "verified": false,
@@ -66,11 +104,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "jenny-craig-8429524",
+      "id": "jenny-craig-8900911",
       "type": "deal",
-      "badge": "$100",
+      "badge": "$40",
       "badgeSub": "OFF",
-      "title": "$100 Off Every Shipment Of 14 Day Plan",
+      "title": "$40 Off – Kickstart Your Weight Loss With Jenny Craig Select Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
       "expires": "2027-01-02",
       "verified": false,
@@ -98,19 +136,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "jenny-craig-8429534",
-      "type": "deal",
-      "badge": "$65",
-      "badgeSub": "OFF",
-      "title": "$65 Off Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -122,7 +148,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,7 +160,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -146,7 +172,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -158,7 +184,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -186,6 +212,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "jenny-craig-8429526",
+      "type": "deal",
+      "badge": "$195",
+      "badgeSub": "OFF",
+      "title": "Up To $195 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "jenny-craig-8429525",
       "type": "deal",
       "badge": "$200",
@@ -194,7 +232,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "jenny-craig-8429524",
+      "type": "deal",
+      "badge": "$100",
+      "badgeSub": "OFF",
+      "title": "$100 Off Every Shipment Of 14 Day Plan",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,31 +256,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "jenny-craig-8900912",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Jumpstart Your Weight Loss with Jenny Craig Select Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "jenny-craig-8900911",
-      "type": "deal",
-      "badge": "$40",
-      "badgeSub": "OFF",
-      "title": "$40 Off – Kickstart Your Weight Loss With Jenny Craig Select Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -242,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -411,30 +437,6 @@
       "expires": "2026-12-21",
       "verified": false,
       "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "jenny-craig-7349241",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Select Items at Jenny Craig",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "jenny-craig-7349240",
-      "type": "deal",
-      "badge": "$40",
-      "badgeSub": "OFF",
-      "title": "$40 Off Select Items at Jenny Craig",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Jenny Craig.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

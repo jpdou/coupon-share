@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "M",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/maceoo.webp",
+    "alt": "Maceoo logo"
   },
   "offers": [
     {
@@ -23,35 +25,11 @@
       "badgeSub": "OFF",
       "title": "20% Off (Storewide) at Maceoo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "maceoo-8378377",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at Maceoo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "maceoo-7989533",
-      "type": "deal",
-      "badge": "$50",
-      "badgeSub": "OFF",
-      "title": "$50 Off (Storewide) at Maceoo",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "maceoo-7349669",
@@ -60,7 +38,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide (Minimum Order: $58) at Maceoo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,9 +50,33 @@
       "badgeSub": "OFF",
       "title": "10% Off Storewide at Maceoo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "maceoo-8378377",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off (Storewide) at Maceoo",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "maceoo-7989533",
+      "type": "deal",
+      "badge": "$50",
+      "badgeSub": "OFF",
+      "title": "$50 Off (Storewide) at Maceoo",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,9 +86,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at Maceoo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +98,9 @@
       "badgeSub": "OFF",
       "title": "$50 Off Storewide (minimum Order $150) at Maceoo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "$25 Off Storewide at Maceoo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "$25 Off Storewide at Maceoo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +134,9 @@
       "badgeSub": "OFF",
       "title": "$25 Off Storewide (minimum Order $95) at Maceoo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "10% Off (Storewide) at Maceoo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "Up to 50% Off - Shop Maceoo Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,41 +170,17 @@
       "badgeSub": "OFF",
       "title": "10% Off Dress Shirts at Maceoo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "maceoo-8901173",
+      "id": "maceoo-8901169",
       "type": "deal",
-      "badge": "10%",
+      "badge": "$25",
       "badgeSub": "OFF",
-      "title": "10% Off – Storewide Offer At Maceoo With Minimum Order $58",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "maceoo-8901172",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Upgrade Your Style with Maceoo Tailoring",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "maceoo-8901171",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off — Refresh Your Wardrobe with Maceoo",
+      "title": "$25 Off – Refresh Your Wardrobe with Maceoo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
       "expires": "2027-01-02",
       "verified": false,
@@ -222,11 +200,35 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "maceoo-8901169",
+      "id": "maceoo-8901172",
       "type": "deal",
-      "badge": "$25",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "$25 Off – Refresh Your Wardrobe with Maceoo",
+      "title": "10% Off – Upgrade Your Style with Maceoo Tailoring",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "maceoo-8901165",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Maceoo Dress Shirts",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "maceoo-8901171",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off — Refresh Your Wardrobe with Maceoo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
       "expires": "2027-01-02",
       "verified": false,
@@ -258,11 +260,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "maceoo-8901165",
+      "id": "maceoo-8901173",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off – Maceoo Dress Shirts",
+      "title": "10% Off – Storewide Offer At Maceoo With Minimum Order $58",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
       "expires": "2027-01-02",
       "verified": false,
@@ -274,11 +276,11 @@
       "type": "deal",
       "badge": "$50",
       "badgeSub": "OFF",
-      "title": "$50 Off (Storewide) at Maceoo",
+      "title": "$50 Off – Get More Style for Less at Maceoo",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -286,11 +288,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at Maceoo",
+      "title": "10% Off – Shop Maceoo Storewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -298,11 +300,11 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off (Storewide) at Maceoo",
+      "title": "20% Off – Shop Maceoo Storewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -310,11 +312,11 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at Maceoo",
+      "title": "10% Off – Save on Your Maceoo Storewide Shopping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Maceoo.",
       "expires": "2050-09-29",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

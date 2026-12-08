@@ -13,7 +13,9 @@
   "returns": "Free returns",
   "logo": {
     "text": "MK",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/michael-kors.webp",
+    "alt": "Michael Kors logo"
   },
   "offers": [
     {
@@ -25,9 +27,21 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 22,
+      "uses": 100,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "michael-kors-8897854",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Claim Your Order Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 52,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "michael-kors-8843282",
@@ -36,19 +50,19 @@
       "badgeSub": "OFF",
       "title": "25% Off Off Your Order at Michael Kors",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 18,
+      "uses": 25,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "michael-kors-8897854",
+      "id": "michael-kors-8897850",
       "type": "deal",
-      "badge": "15%",
+      "badge": "10%",
       "badgeSub": "OFF",
-      "title": "Extra 15% Off Your Order",
+      "title": "10% Off Extra Outlet Styles – Save More on Michael Kors Finds",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -58,9 +72,9 @@
       "type": "deal",
       "badge": "$50",
       "badgeSub": "OFF",
-      "title": "Get $50 Off Your Order with Michael Kors Promo Code",
+      "title": "$50 Off – Refresh Your Michael Kors Look",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -74,7 +88,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 8,
+      "uses": 9,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "michael-kors-8481115",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Clearance Items at Michael Kors",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -82,21 +108,21 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Get 20% Off Your Michael Kors Purchase",
+      "title": "20% Off - Elevate Your Look With Michael Kors Savings",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "michael-kors-8698718",
+      "id": "michael-kors-8897851",
       "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off - Refresh Your Look with Michael Kors",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Claim Free Shipping with Michael Kors Coupon Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
-      "expires": "2026-12-26",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -110,67 +136,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "michael-kors-8698721",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off – Extra Savings on Michael Kors Summer Styles",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
-      "expires": "2026-12-24",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "michael-kors-8698719",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off – Refresh Your Look With Extra Savings on Select Michael Kors Styles",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
-      "expires": "2026-12-26",
-      "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "michael-kors-8897851",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Get Free Shipping with Michael Kors Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "michael-kors-8481115",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Clearance Items at Michael Kors",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 120,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "michael-kors-8897850",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Extra 10% Off Outlet Styles at Michael Kors",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -182,7 +148,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 20,
+      "uses": 9,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "michael-kors-8698719",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Refresh Your Look With Extra Savings on Select Michael Kors Styles",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 18,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "michael-kors-8698718",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off - Refresh Your Look with Michael Kors",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 18,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -194,7 +184,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
       "expires": "2026-12-25",
       "verified": false,
-      "uses": 17,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "michael-kors-8698721",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Extra Savings on Michael Kors Summer Styles",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Michael Kors.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

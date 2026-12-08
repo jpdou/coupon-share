@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "MI",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/made-in.webp",
+    "alt": "Made In logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 10,
+      "uses": 15,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -37,6 +39,18 @@
       "title": "10% Off All Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
       "expires": "2026-12-21",
+      "verified": false,
+      "uses": 13,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "made-in-8430989",
+      "type": "deal",
+      "badge": "16%",
+      "badgeSub": "OFF",
+      "title": "16% Off Your First Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -50,15 +64,27 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 4,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "made-in-8430989",
+      "id": "made-in-8755028",
       "type": "deal",
-      "badge": "16%",
+      "badge": "$25",
       "badgeSub": "OFF",
-      "title": "16% Off Your First Order",
+      "title": "$25 Off - Reduce Your Total on Orders $100+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "made-in-8430987",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
       "expires": "2027-01-02",
       "verified": false,
@@ -78,63 +104,27 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "made-in-8901193",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Save On Premium Cooking Gear From Made In Cookware",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "made-in-8430985",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Your Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "made-in-8755028",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "$25 Off - Reduce Your Total on Orders $100+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "made-in-7353442",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift Storewide (minimum Order $149) at Made In Cookware",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "made-in-7353443",
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "GIFT",
       "title": "Free Gift Specific Categories at Made In Cookware",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "made-in-8901193",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Save On Premium Cooking Gear From Made In Cookware",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,81 +134,21 @@
       "badgeSub": "OFF",
       "title": "5% Off (Storewide) at Made In Cookware",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 14,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "made-in-7353444",
+      "id": "made-in-8901194",
       "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Specific Categories at Made In Cookware",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "made-in-8430991",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Purchase Of $150+",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Free Gift with Select Made In Cookware to Elevate Your Cooking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 11,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "made-in-8430990",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Extra 20% Off $150+Full Priced Qualifying Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "made-in-8430988",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Orders $299+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "made-in-8430987",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 9,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "made-in-8430986",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "Extra $20 Off Stock Up For Summer Over $149",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -234,15 +164,75 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "made-in-8901194",
+      "id": "made-in-8430991",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift with Select Made In Cookware to Elevate Your Cooking",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Your Purchase Of $150+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
       "expires": "2027-01-02",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "made-in-8430988",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Orders $299+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "made-in-8649724",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Select Items at Made In Cookware",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "made-in-8649723",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Save Money On (Storewide) at Made In Cookware",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
+      "expires": "2026-12-10",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "made-in-7353442",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Free Gift Storewide (minimum Order $149) at Made In Cookware",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "made-in-7353444",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Specific Categories at Made In Cookware",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -270,39 +260,39 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "made-in-8755024",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Grab Savings on Orders $299+ Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "made-in-8755027",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Save Big When You Spend $150+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 78,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "made-in-8755026",
+      "id": "made-in-8430990",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
       "title": "Extra 20% Off $150+Full Priced Qualifying Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
-      "expires": "2026-12-21",
+      "expires": "2027-01-02",
       "verified": false,
-      "uses": 8,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "made-in-8430986",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "Extra $20 Off Stock Up For Summer Over $149",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "made-in-8430985",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Your Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +304,43 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
       "expires": "2026-12-21",
       "verified": false,
-      "uses": 7,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "made-in-8755024",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Grab Savings on Orders $299+ Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "made-in-8755027",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Save Big When You Spend $150+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 35,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "made-in-8755026",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Extra 20% Off $150+Full Priced Qualifying Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,19 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "made-in-8649724",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Select Items at Made In Cookware",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,19 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "made-in-8649723",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Save Money On (Storewide) at Made In Cookware",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Made In.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 7,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

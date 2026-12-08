@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "RR",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/red-robin.webp",
+    "alt": "Red Robin Gourmet Burgers logo"
   },
   "offers": [
     {
@@ -23,23 +25,11 @@
       "badgeSub": "OFF",
       "title": "$25 Off – Save On Game-Day Meals At Red Robin During Hoops Season (Participating Locations)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Red Robin Gourmet Burgers.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 10,
+      "uses": 16,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "red-robin-8901791",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off - Enjoy Hassle-Free Tailgate Catering (Min Order $150) at Red Robin",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Red Robin Gourmet Burgers.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "red-robin-8901788",
@@ -48,9 +38,21 @@
       "badgeSub": "OFF",
       "title": "20% Off Red Robin Catering Packages",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Red Robin Gourmet Burgers.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "red-robin-8901791",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off - Enjoy Hassle-Free Tailgate Catering (Min Order $150) at Red Robin",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Red Robin Gourmet Burgers.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "50% Off Kids Meals — Bring Kids This Wednesday at Red Robin",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Red Robin Gourmet Burgers.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

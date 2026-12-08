@@ -1,7 +1,7 @@
 {
   "slug": "sony",
   "name": "Sony",
-  "category": "Entertainment",
+  "category": "Toys Games",
   "tagline": "Sony's Special Offers Program puts up to 15% back in your pocket on select products, and that's before you factor in the My Sony loyalty program, which hands free members 5% back in points on every qualifying purchase.",
   "rating": 4.5,
   "reviews": 460,
@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "S",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/sony.webp",
+    "alt": "Sony logo"
   },
   "offers": [
-    {
-      "id": "sony-8519171",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide at Sony Electronics: Shop Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Sony.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 68,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "sony-8699824",
       "type": "deal",
@@ -38,8 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sony.",
       "expires": "2026-12-25",
       "verified": false,
-      "uses": 26,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 59,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "sony-8900314",
@@ -48,9 +38,9 @@
       "badgeSub": "OFF",
       "title": "$25 Off – Save on Your Next Sony Electronics Purchase over $250",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sony.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 9,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "$25 Off – Save On Premium Sony Electronics (Minimum Order: $750)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Sony.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

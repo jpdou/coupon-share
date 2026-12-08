@@ -13,34 +13,11 @@
   "returns": "45-day returns",
   "logo": {
     "text": "MK",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/mileskimball.webp",
+    "alt": "Miles Kimball logo"
   },
   "offers": [
-    {
-      "id": "mileskimball-8883848",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Storewide at Miles Kimball",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "mileskimball-8897865",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
     {
       "id": "mileskimball-8477979",
       "type": "deal",
@@ -48,22 +25,11 @@
       "badgeSub": "OFF",
       "title": "20% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mileskimball-8897860",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Purchase with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "mileskimball-8477977",
@@ -72,7 +38,7 @@
       "badgeSub": "OFF",
       "title": "$20 Off Orders $75+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,7 +50,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Sitewide On $69+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,7 +62,7 @@
       "badgeSub": "SHIPPING",
       "title": "Free Shipping When You Buy 4 Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,9 +74,21 @@
       "badgeSub": "SHIPPING",
       "title": "Free Shipping Storewide (Minimum Order: $39) at Miles Kimball",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mileskimball-8883848",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Shop Storewide at Miles Kimball Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "20% Off Your Purchase with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,7 +110,7 @@
       "badgeSub": "OFF",
       "title": "Get 15% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,21 +122,9 @@
       "badgeSub": "OFF",
       "title": "Score 25% Off Your Purchase at Miles Kimball",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mileskimball-8332657",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Save 20% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,21 +134,21 @@
       "badgeSub": "OFF",
       "title": "Receive Up to 15% Off Your Order at Miles Kimball",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "mileskimball-7353539",
+      "id": "mileskimball-8897865",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "free shipping on $39 or more",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Sitewide Discount on All Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-02",
       "verified": false,
-      "uses": 0,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -190,31 +156,7 @@
       "type": "deal",
       "badge": "$20",
       "badgeSub": "OFF",
-      "title": "$20 Off Orders $75+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mileskimball-8897863",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Sitewide On $69+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mileskimball-8897862",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping When You Buy 4 Items",
+      "title": "$20 Off – Save $20 on Orders $75+ Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
       "expires": "2027-01-02",
       "verified": false,
@@ -226,11 +168,107 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Free Shipping Storewide (Minimum Order: $39) at Miles Kimball",
+      "title": "$39 Minimum - Enjoy Free Shipping on Every Order at Miles Kimball",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
       "expires": "2027-01-02",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mileskimball-8897860",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off - Shop Now with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mileskimball-8897863",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Save More on Everything When You Spend $69+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mileskimball-8897862",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Buy 4 Items — Get Free Shipping Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mileskimball-8897859",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Claim Your Discount Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mileskimball-8897858",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Purchases at Miles Kimball",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mileskimball-8897857",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Up to 15% Off - Save on Home Essentials at Miles Kimball",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mileskimball-8332657",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Save 20% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "mileskimball-7353539",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "free shipping on $39 or more",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -243,42 +281,6 @@
       "expires": "2027-01-02",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mileskimball-8897859",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Get 15% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mileskimball-8897858",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Score 25% Off Your Purchase at Miles Kimball",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mileskimball-8897857",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Receive Up to 15% Off Your Order at Miles Kimball",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -373,30 +375,6 @@
       "title": "Up to 25% Off Halloween Sale at Miles Kimball",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mileskimball-8517985",
-      "type": "deal",
-      "badge": "$0",
-      "badgeSub": "OFF",
-      "title": "Save $0 On Southern Pecan Caramels Set Of 3",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "mileskimball-8517984",
-      "type": "deal",
-      "badge": "$0",
-      "badgeSub": "OFF",
-      "title": "$0 Off Crystal-Like Angel Ornaments, Set Of 5",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Miles Kimball.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

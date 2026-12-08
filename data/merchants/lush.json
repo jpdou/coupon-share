@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "LC",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/lush.jpg",
+    "alt": "LUSH Cosmetics logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 5,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,9 +38,33 @@
       "badgeSub": "OFF",
       "title": "Enjoy 30% Off on All Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lush-8257615",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Get Free Storewide Shipping at Lush Decor Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lush-8923989",
+      "type": "deal",
+      "badge": "35%",
+      "badgeSub": "OFF",
+      "title": "Up To 35% Off Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "Score 20% Off at LUSH Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,9 +86,9 @@
       "badgeSub": "OFF",
       "title": "Take Extra 40% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 6,
+      "uses": 13,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "$15 Off $80+ With LUSH Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -119,18 +145,6 @@
       "badge": "15%",
       "badgeSub": "OFF",
       "title": "15% Off Storewide at Lush Decor — Refresh Your Home for Less",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lush-8257615",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Get Free Storewide Shipping at Lush Decor Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
       "expires": "2026-12-22",
       "verified": false,
@@ -277,102 +291,6 @@
       "title": "25% Off (Storewide) at Lush Decor",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lush-8519785",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Orders $75+ — Save Instantly at Checkout",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lush-8519784",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Sitewide to Save More on Every Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lush-8519783",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "40% Off All Items Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lush-8519782",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Sitewide - Shop Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lush-8519781",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Sitewide: Shop Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lush-8519780",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Sitewide — Shop Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lush-8519779",
-      "type": "deal",
-      "badge": "29%",
-      "badgeSub": "OFF",
-      "title": "29% Off Sitewide for Instant Savings",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lush-8519778",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "Claim 40% Off Sitewide Now — 3 Days Only",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for LUSH Cosmetics.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

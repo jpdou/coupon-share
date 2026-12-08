@@ -64,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AVG.",
       "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -176,11 +176,35 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "avg-8895500",
+      "type": "deal",
+      "badge": "$9",
+      "badgeSub": "OFF",
+      "title": "$9 Off – Instantly Lower Your Order Total",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AVG.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "avg-8895495",
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
       "title": "10% Off Any Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for AVG.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "avg-8895502",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Shop Now and Save on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AVG.",
       "expires": "2027-01-02",
       "verified": false,
@@ -236,30 +260,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "avg-8895500",
-      "type": "deal",
-      "badge": "$9",
-      "badgeSub": "OFF",
-      "title": "$9 Off – Instantly Lower Your Order Total",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AVG.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "avg-8895502",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Shop Now and Save on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for AVG.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "avg-8613397",
       "type": "deal",
       "badge": "10%",
@@ -268,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for AVG.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 7,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

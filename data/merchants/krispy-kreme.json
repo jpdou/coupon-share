@@ -1,7 +1,7 @@
 {
   "slug": "krispy-kreme",
   "name": "Krispy Kreme",
-  "category": "Food & Drink",
+  "category": "Coffee Tea",
   "tagline": "Krispy Kreme's making your doughnut budget stretch further with their brilliant BOGO promotion — buy any dozen and snag a second Original Glazed dozen for just $2.",
   "rating": 4.4,
   "reviews": 480,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "KK",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/krispy-kreme.webp",
+    "alt": "Krispy Kreme logo"
   },
   "offers": [
     {
@@ -25,21 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 168,
+      "uses": 178,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "krispy-kreme-8615664",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "Get $5 Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 55,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "krispy-kreme-8258643",
@@ -50,31 +40,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 49,
+      "uses": 56,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "krispy-kreme-8821271",
+      "id": "krispy-kreme-8615664",
       "type": "deal",
-      "badge": "50%",
+      "badge": "$5",
       "badgeSub": "OFF",
-      "title": "Krispy Kreme Discount Code: Up to 50% Off Doughnuts",
+      "title": "Get $5 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2026-12-27",
+      "expires": "2026-12-19",
       "verified": false,
-      "uses": 26,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "krispy-kreme-8715656",
-      "type": "deal",
-      "badge": "$6",
-      "badgeSub": "OFF",
-      "title": "$6 Off - Enjoy Any Assorted Dozen for Less",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 12,
+      "uses": 48,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -82,23 +60,11 @@
       "type": "deal",
       "badge": "$15",
       "badgeSub": "OFF",
-      "title": "Get Extra $15 Off Your Order",
+      "title": "$15 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "krispy-kreme-8646949",
-      "type": "deal",
-      "badge": "100%",
-      "badgeSub": "OFF",
-      "title": "100% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 7,
+      "uses": 33,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -110,6 +76,54 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
       "expires": "2026-12-17",
       "verified": false,
+      "uses": 25,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "krispy-kreme-8715656",
+      "type": "deal",
+      "badge": "$6",
+      "badgeSub": "OFF",
+      "title": "$6 Off - Enjoy Any Assorted Dozen for Less",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 16,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "krispy-kreme-8821271",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Krispy Kreme Discount Code: Up to 50% Off Doughnuts",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 14,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "krispy-kreme-8821277",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Krispy Kreme Discount Code: Save Up to 15% on Any Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "krispy-kreme-7992786",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "Buy Dozen Original Glazed for $5 With a Dozen Purchase at Krispy Kreme",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
+      "expires": "2026-12-15",
+      "verified": false,
       "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
@@ -120,9 +134,9 @@
       "badgeSub": "OFF",
       "title": "Krispy Kreme Coupon Code: 50% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -130,11 +144,35 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Krispy Kreme Discount Code: Get Free Shipping on Your Purchase",
+      "title": "Get Free Shipping on Your Krispy Kreme Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "krispy-kreme-8477662",
+      "type": "deal",
+      "badge": "$15",
+      "badgeSub": "OFF",
+      "title": "Get Extra $15 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "krispy-kreme-8646949",
+      "type": "deal",
+      "badge": "100%",
+      "badgeSub": "OFF",
+      "title": "100% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
+      "expires": "2026-12-10",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,17 +182,17 @@
       "badgeSub": "OFF",
       "title": "Krispy Kreme Discount Code: Up to 50% Off Doughnuts",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "krispy-kreme-8821273",
+      "id": "krispy-kreme-8821274",
       "type": "deal",
-      "badge": "$5",
+      "badge": "$2",
       "badgeSub": "OFF",
-      "title": "Krispy Kreme Coupon: $5 Off Your Order",
+      "title": "Get Product for $2 w/ Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
       "expires": "2026-12-27",
       "verified": false,
@@ -174,39 +212,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "krispy-kreme-8615665",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift With Sitewide Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2026-12-17",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "krispy-kreme-8883674",
-      "type": "deal",
-      "badge": "$3",
-      "badgeSub": "OFF",
-      "title": "Buy 1 Dozen, Get $3 Original Glazed Dozen + $0 Delivery Fee",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "krispy-kreme-8417172",
       "type": "deal",
       "badge": "$2",
       "badgeSub": "OFF",
       "title": "$2 Off Any Original Glazed Dozen at Krispy Kreme",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -214,23 +228,11 @@
       "type": "deal",
       "badge": "$1",
       "badgeSub": "OFF",
-      "title": "Get Original Glazed for $1 With Dozen Purchase (members Only) at Krispy Kreme",
+      "title": "$1 – Enjoy an Original Glazed With Your Dozen Purchase at Krispy Kreme (Members Only)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "krispy-kreme-8775243",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Up to 5% Off Your Purchase at Krispy Kreme",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -240,9 +242,9 @@
       "badgeSub": "OFF",
       "title": "Get Product for $2 w/ Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -252,7 +254,7 @@
       "badgeSub": "OFF",
       "title": "Krispy Kreme Coupon: $5 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -262,9 +264,9 @@
       "type": "deal",
       "badge": "$1",
       "badgeSub": "OFF",
-      "title": "Krispy Kreme Coupon: Products Starting at $1",
+      "title": "$1 Starting Prices – Get Krispy Kreme Products With a Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -276,45 +278,21 @@
       "badgeSub": "OFFER",
       "title": "On Sale! using Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "krispy-kreme-8477662",
+      "id": "krispy-kreme-8775243",
       "type": "deal",
-      "badge": "$15",
+      "badge": "5%",
       "badgeSub": "OFF",
-      "title": "Get Extra $15 Off Your Order",
+      "title": "Up to 5% Off Your Purchase at Krispy Kreme",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 283,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "krispy-kreme-8821274",
-      "type": "deal",
-      "badge": "$2",
-      "badgeSub": "OFF",
-      "title": "Get Product for $2 w/ Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "krispy-kreme-8821277",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Krispy Kreme Discount Code: Save Up to 15% on Any Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 24,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +304,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 6,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "krispy-kreme-8821273",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "Krispy Kreme Coupon: $5 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 29,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,19 +328,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "krispy-kreme-7992786",
+      "id": "krispy-kreme-8615665",
       "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "Buy Dozen Original Glazed for $5 With a Dozen Purchase at Krispy Kreme",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Free Gift With Sitewide Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Krispy Kreme.",
-      "expires": "2026-12-15",
+      "expires": "2026-12-17",
       "verified": false,
-      "uses": 9,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

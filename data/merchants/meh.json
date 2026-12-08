@@ -13,21 +13,11 @@
   "returns": "",
   "logo": {
     "text": "M",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/meh.webp",
+    "alt": "Meh logo"
   },
   "offers": [
-    {
-      "id": "meh-8901222",
-      "type": "deal",
-      "badge": "$6",
-      "badgeSub": "OFF",
-      "title": "$6 Off – Save Instantly on Select Items at Meh",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Meh.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
     {
       "id": "meh-6531781",
       "type": "deal",
@@ -37,9 +27,21 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Meh.",
       "expires": "2027-01-01",
       "verified": true,
-      "uses": 13,
+      "uses": 2,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
       "featured": true
+    },
+    {
+      "id": "meh-8901222",
+      "type": "deal",
+      "badge": "$6",
+      "badgeSub": "OFF",
+      "title": "$6 Off – Save Instantly on Select Items at Meh",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Meh.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]
 }

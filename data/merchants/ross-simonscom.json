@@ -13,22 +13,11 @@
   "returns": "Free returns",
   "logo": {
     "text": "R",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/ross-simonscom.webp",
+    "alt": "Ross-Simons logo"
   },
   "offers": [
-    {
-      "id": "ross-simonscom-8379162",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your 1st Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "ross-simonscom-8422921",
       "type": "deal",
@@ -36,19 +25,44 @@
       "badgeSub": "SHIPPING",
       "title": "Extra 15% Off Order + Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "ross-simonscom-8422923",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Thousands Of Styles Sitewide + Free Standard Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "ross-simonscom-8379163",
+      "id": "ross-simonscom-8844060",
       "type": "deal",
-      "badge": "20%",
+      "badge": "30%",
       "badgeSub": "OFF",
-      "title": "20% Off 72 Hour Sale at Ross-Simons Jewelry",
+      "title": "30% Off – Shop the Entire Site Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "ross-simonscom-8898615",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Refresh Your Look with Ross-Simons Jewelry",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -66,15 +80,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "ross-simonscom-8422923",
+      "id": "ross-simonscom-8379162",
       "type": "deal",
-      "badge": "25%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "25% Off Thousands Of Styles Sitewide + Free Standard Shipping",
+      "title": "15% Off Your 1st Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 15,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -82,35 +96,23 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Extra 15% Off Select Clearance + Free Shipping",
+      "title": "Extra 15% Off – Shop Select Clearance With Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "ross-simonscom-8844060",
+      "id": "ross-simonscom-8379163",
       "type": "deal",
-      "badge": "30%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "30% Off Sitewide",
+      "title": "20% Off 72 Hour Sale at Ross-Simons Jewelry",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ross-simonscom-8898615",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Refresh Your Look with Ross-Simons Jewelry",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "20% Off 18kt Gold Over Sterling Huggie Hoop Earrings at Ross-Simons Jewelry",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "13% Off Storewide at Ross-Simons Jewelry",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "Ross-Simons Halloween Collection 20% Off Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,7 +158,7 @@
       "badgeSub": "OFF",
       "title": "Save 30% Off 2+ Items at Ross-Simons",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -168,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "$50 Off Orders of $250+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -180,7 +182,7 @@
       "badgeSub": "OFF",
       "title": "Get Extra 25% Off on Ross-Simons Jewelry",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -192,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "Take 20% Off Gemstone and Pearl Jewelry at Ross-Simons",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Using This Ross-Simons Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -216,7 +218,7 @@
       "badgeSub": "OFF",
       "title": "Take 20% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -228,7 +230,7 @@
       "badgeSub": "OFF",
       "title": "Ross-Simons 48-Hour Sale Coupon Code for 35% Off Select Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -266,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 9,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -274,11 +276,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off Your 1st Order",
+      "title": "15% Off Your Initial Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -517,42 +519,6 @@
       "title": "Take 25% Off Select Gemstones at Ross-Simons",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ross-simonscom-8518357",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Ross-Simons Select Gold Jewelry with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ross-simonscom-8518356",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Ross-Simons 25% Off Select Gold Jewelry Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "ross-simonscom-8518355",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Select Diamond Jewelry at Ross-Simons",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Ross-Simons.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "LC",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/little-caesars.webp",
+    "alt": "Little Caesars logo"
   },
   "offers": [
     {
@@ -25,21 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 320,
+      "uses": 90,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "little-caesars-8517886",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "Enjoy $5 Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 237,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "little-caesars-8726852",
@@ -50,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 129,
+      "uses": 49,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 91,
+      "uses": 32,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 50,
+      "uses": 16,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -86,7 +76,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 49,
+      "uses": 13,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -98,55 +88,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 20,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8647056",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Save 20% Off $20 Orders Using Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 20,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8715753",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Claim a Free Gift with Any Pizza Purchase — Order Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 19,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8258646",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Little Caesars Coupon: 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2026-12-22",
-      "verified": false,
-      "uses": 19,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8715752",
-      "type": "deal",
-      "badge": "$3",
-      "badgeSub": "OFF",
-      "title": "$3 Off – Shop Sitewide Orders of $10 or More Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 11,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -158,7 +100,67 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 9,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8715753",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Claim a Free Gift with Any Pizza Purchase — Order Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8258646",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Little Caesars Coupon: 15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8647056",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Save 20% Off $20 Orders Using Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2026-12-22",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8897658",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Save on Every Pizza and Side at Little Caesars",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8715752",
+      "type": "deal",
+      "badge": "$3",
+      "badgeSub": "OFF",
+      "title": "$3 Off – Shop Sitewide Orders of $10 or More Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,33 +170,9 @@
       "badgeSub": "OFF",
       "title": "Take $5 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8715758",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Crazy Puffs With Pizza Purchase For A Crispy, Shareable Side",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8715759",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off – Save More on Sitewide Orders Over $10",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,115 +184,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8726851",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off - Save on Your Order Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2026-12-17",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8614485",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "LittleCaesars.com Coupon: 5% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8897658",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Storewide at Little Caesars",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2027-01-03",
-      "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "little-caesars-8477820",
+      "id": "little-caesars-8560939",
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "Get 15% Off Your Order",
+      "title": "Take 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2027-01-03",
+      "expires": "2026-12-15",
       "verified": false,
       "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8754277",
-      "type": "deal",
-      "badge": "$6",
-      "badgeSub": "OFF",
-      "title": "$6 - Satisfy Cravings with Slices-N-Stix and Mountain Dew 2-Liter at Little Caesars",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8897657",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Get 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8698688",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Delivery On $25+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8897659",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Select Items ( When You Buy a Stuffed Crunch Crust or Stuffed Crazy Crust Pizza) at Litt ...",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8897660",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Select Items at Little Caesars",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -330,47 +212,23 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "little-caesars-8715751",
+      "id": "little-caesars-8614487",
       "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Complimentary Gift Included with Pizza Purchase",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Receive 15% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2026-12-26",
+      "expires": "2026-12-19",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "little-caesars-8715749",
+      "id": "little-caesars-8614485",
       "type": "deal",
-      "badge": "15%",
+      "badge": "5%",
       "badgeSub": "OFF",
-      "title": "15% Off - Instant Savings on Your Purchase with Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8698687",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off – Shop Now and Save",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8614484",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Little Caesars Coupon: 15% Off Your Order",
+      "title": "LittleCaesars.com Coupon: 5% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-19",
       "verified": false,
@@ -384,9 +242,69 @@
       "badgeSub": "OFF",
       "title": "15% Off Select Items at Little Caesars",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8897659",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Enjoy Bigger Flavor with a Stuffed Crunch Crust or Stuffed Crazy Crust Pizza at Litt ...",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8477820",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Get 15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 10,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8897660",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Save on Select Little Caesars Favorites",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8897657",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Shop Now and Save Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8754277",
+      "type": "deal",
+      "badge": "$6",
+      "badgeSub": "OFF",
+      "title": "$6 - Satisfy Cravings with Slices-N-Stix and Mountain Dew 2-Liter at Little Caesars",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +316,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 14,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8715759",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off – Save More on Sitewide Orders Over $10",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 36,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8715758",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Free Crazy Puffs With Pizza Purchase For A Crispy, Shareable Side",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 26,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +352,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8698688",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Delivery On $25+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8715751",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Complimentary Gift Included with Pizza Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +388,31 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 4,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8715749",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off - Instant Savings on Your Purchase with Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8698687",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off – Shop Now and Save",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +424,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8726851",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off - Save on Your Order Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2026-12-17",
+      "verified": false,
+      "uses": 13,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 16,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,19 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8614487",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Receive 15% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2026-12-19",
-      "verified": false,
-      "uses": 7,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +472,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 10,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "little-caesars-8614484",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Little Caesars Coupon: 15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,19 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8560939",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Take 15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 10,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 8,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,19 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "little-caesars-8517887",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "$5 Off Orders Of $30+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Little Caesars.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 5,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

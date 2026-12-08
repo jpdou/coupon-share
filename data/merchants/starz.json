@@ -1,7 +1,7 @@
 {
   "slug": "starz",
   "name": "Starz",
-  "category": "Entertainment",
+  "category": "Movies",
   "tagline": "Starz is a premium streaming service packed with original series like Outlander, the Power franchise, and BMF — plus a deep library of Sony and Lionsgate films, all without a single ad.",
   "rating": 4.5,
   "reviews": 471,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "S",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/starz.jpg",
+    "alt": "Starz logo"
   },
   "offers": [
     {
@@ -23,23 +25,11 @@
       "badgeSub": "OFF",
       "title": "20% Off Your Cart at Starz",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Starz.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 14,
+      "uses": 21,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "starz-8424954",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Starz Promo Code: 15% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Starz.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "starz-8424952",
@@ -48,9 +38,21 @@
       "badgeSub": "OFF",
       "title": "Starz Coupon: 20% Off All Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Starz.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "starz-8424954",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Starz Promo Code: 15% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Starz.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

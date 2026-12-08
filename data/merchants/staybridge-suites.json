@@ -2,10 +2,10 @@
   "slug": "staybridge-suites",
   "name": "Staybridge Suites",
   "category": "Travel",
-  "tagline": "Will the BLUETTI Apex 200 run your fridge?",
+  "tagline": "Tired of antivirus that slows your laptop to a crawl?",
   "rating": 4.5,
   "reviews": 455,
-  "about": "Will the BLUETTI Apex 200 run your fridge? See what it powers, how it charges, and how to get an extra 5% off during the launch.",
+  "about": "Tired of antivirus that slows your laptop to a crawl? Here's what Webroot protects, how it stacks up, and how to save an extra 22%.",
   "website": "staybridge.com",
   "websiteUrl": "https://www.staybridge.com",
   "founded": 0,
@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "SS",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/staybridge-suites.jpg",
+    "alt": "Staybridge Suites logo"
   },
   "offers": [
-    {
-      "id": "staybridge-suites-8700534",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off – Cut Your Order Total Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Staybridge Suites.",
-      "expires": "2026-12-24",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "staybridge-suites-8700533",
       "type": "deal",
@@ -38,7 +27,20 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Staybridge Suites.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "staybridge-suites-8700534",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Cut Your Order Total Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Staybridge Suites.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

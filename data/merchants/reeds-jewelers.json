@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "RJ",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/reeds-jewelers.webp",
+    "alt": "REEDS Jewelers logo"
   },
   "offers": [
     {
@@ -23,11 +25,23 @@
       "badgeSub": "OFF",
       "title": "Take $40 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 8,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "reeds-jewelers-8561569",
+      "type": "deal",
+      "badge": "$50",
+      "badgeSub": "OFF",
+      "title": "$50 Off Orders Over $199 at Reeds",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
+      "expires": "2026-12-15",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "reeds-jewelers-8716026",
@@ -38,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 3,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,19 +62,31 @@
       "badgeSub": "OFF",
       "title": "Get $500 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "reeds-jewelers-8422406",
+      "id": "reeds-jewelers-8910400",
       "type": "deal",
-      "badge": "$200",
+      "badge": "$150",
       "badgeSub": "OFF",
-      "title": "Reeds Jewelers' Coupon: Get $200 Off Your Order",
+      "title": "$150 Off – Save $150 on Orders Over $700",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-14",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "reeds-jewelers-8898562",
+      "type": "deal",
+      "badge": "$500",
+      "badgeSub": "OFF",
+      "title": "$500 Off – Shop Reeds Jewelers Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
+      "expires": "2027-01-02",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "$75 Off Select Engagement Rings (Minimum Order: $499) at Reeds Jewelers",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "$25 Off Storewide (minimum Order $150) at Reeds Jewelers",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +134,9 @@
       "badgeSub": "OFF",
       "title": "$25 Off Select Items (Minimum Order: $100) Exclusions Apply at Reeds Jewelers",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +146,21 @@
       "badgeSub": "OFF",
       "title": "$100 Off Bridal Jewelry (minimum Order $999) at Reeds Jewelers",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "reeds-jewelers-8422406",
+      "type": "deal",
+      "badge": "$200",
+      "badgeSub": "OFF",
+      "title": "Reeds Jewelers' Coupon: Get $200 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +170,9 @@
       "badgeSub": "OFF",
       "title": "New Customers Save $50",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +182,9 @@
       "badgeSub": "OFF",
       "title": "Reeds Jewelers's Promo Code: Get $50 Off Orders $250+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,9 +194,9 @@
       "badgeSub": "OFF",
       "title": "$25 Off Any Purchase (minimum Order $150) (exclusions Apply ) at Reeds Jewelers",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,9 +206,9 @@
       "badgeSub": "OFF",
       "title": "$100 Off Storewide (minimum Order $700) at Reeds Jewelers",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -180,9 +218,9 @@
       "badgeSub": "OFF",
       "title": "Get $50 Off On $199+ Buys At Reeds.Com",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,9 +230,9 @@
       "badgeSub": "OFF",
       "title": "Reeds Jewelers's Promo Code: Get $500 Off Orders $4000+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -204,7 +242,67 @@
       "badgeSub": "OFF",
       "title": "Reeds Jewelers's Promo Code: Get $30 Off Orders $2500+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "reeds-jewelers-8884154",
+      "type": "deal",
+      "badge": "$50",
+      "badgeSub": "OFF",
+      "title": "$50 Off – Save on Reeds Jewelers Orders of $250+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "reeds-jewelers-8884152",
+      "type": "deal",
+      "badge": "$100",
+      "badgeSub": "OFF",
+      "title": "$100 Off – Place a $700+ Order Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "reeds-jewelers-8884153",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "$25 Off – Save Sitewide on Orders of $125+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "reeds-jewelers-8910399",
+      "type": "deal",
+      "badge": "$50",
+      "badgeSub": "OFF",
+      "title": "$50 Off – Shop Now on Orders over $199",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
+      "expires": "2026-12-14",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "reeds-jewelers-8910401",
+      "type": "deal",
+      "badge": "$250",
+      "badgeSub": "OFF",
+      "title": "$250 Off – Applied to Orders Over $1,500",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
+      "expires": "2026-12-14",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -218,91 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
       "expires": "2026-12-14",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "reeds-jewelers-8910401",
-      "type": "deal",
-      "badge": "$250",
-      "badgeSub": "OFF",
-      "title": "$250 Off – Applied to Orders Over $1,500",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2026-12-14",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "reeds-jewelers-8910400",
-      "type": "deal",
-      "badge": "$150",
-      "badgeSub": "OFF",
-      "title": "$150 Off – Save $150 on Orders Over $700",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2026-12-14",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "reeds-jewelers-8910399",
-      "type": "deal",
-      "badge": "$50",
-      "badgeSub": "OFF",
-      "title": "$50 Off – Shop Now on Orders over $199",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2026-12-14",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "reeds-jewelers-8898562",
-      "type": "deal",
-      "badge": "$500",
-      "badgeSub": "OFF",
-      "title": "$500 Off – Shop Reeds Jewelers Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "reeds-jewelers-8884154",
-      "type": "deal",
-      "badge": "$50",
-      "badgeSub": "OFF",
-      "title": "Reeds Jewelers's Promo Code: Get $50 Off Orders $250+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "reeds-jewelers-8884153",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "Sitewide $25 Off on $125+ Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "reeds-jewelers-8884152",
-      "type": "deal",
-      "badge": "$100",
-      "badgeSub": "OFF",
-      "title": "Save $100 on $700+ Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -361,30 +375,6 @@
       "title": "$100 Off Your Order – Enjoy Affordable Luxury at Reeds Jewelers",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
       "expires": "2026-12-31",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "reeds-jewelers-8824209",
-      "type": "deal",
-      "badge": "$200",
-      "badgeSub": "OFF",
-      "title": "$200 Off Select Items at Reeds Jewelers",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "reeds-jewelers-8824207",
-      "type": "deal",
-      "badge": "$50",
-      "badgeSub": "OFF",
-      "title": "Get $50 Off On $199+ Buys At Reeds.Com",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2026-12-27",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -398,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -418,11 +408,11 @@
       "type": "deal",
       "badge": "$30",
       "badgeSub": "OFF",
-      "title": "Reeds Jewelers's Promo Code: Get $30 Off Orders $2500+",
+      "title": "$30 Off – Shop Reeds Jewelers on Orders $2500+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -430,11 +420,11 @@
       "type": "deal",
       "badge": "$500",
       "badgeSub": "OFF",
-      "title": "Reeds Jewelers's Promo Code: Get $500 Off Orders $4000+",
+      "title": "$500 Off Reeds Jewelers Orders of $4000+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -442,11 +432,11 @@
       "type": "deal",
       "badge": "$25",
       "badgeSub": "OFF",
-      "title": "$25 Off Select Items (minimum Order $100) (exclusions Apply) at Reeds Jewelers",
+      "title": "$25 Off – Save on Select Reeds Jewelers Items With a $100 Minimum Order (Exclusions Apply)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 7,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -474,39 +464,27 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "reeds-jewelers-8807194",
+      "id": "reeds-jewelers-8824209",
+      "type": "deal",
+      "badge": "$200",
+      "badgeSub": "OFF",
+      "title": "$200 Off Select Items at Reeds Jewelers",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "reeds-jewelers-8824207",
       "type": "deal",
       "badge": "$50",
       "badgeSub": "OFF",
-      "title": "Shop Cyber Monday Gifts and Save $50 on Orders of $199+",
+      "title": "Get $50 Off On $199+ Buys At Reeds.Com",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2026-12-07",
+      "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "reeds-jewelers-8807193",
-      "type": "deal",
-      "badge": "$150",
-      "badgeSub": "OFF",
-      "title": "Ready to Treat Yourself? Save $150 on $700+ Jewelry Cyber Monday Picks",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "reeds-jewelers-8807192",
-      "type": "deal",
-      "badge": "$250",
-      "badgeSub": "OFF",
-      "title": "Looking for a Big Jewelry Splurge? Get $250 Off $1,500+ on Cyber Monday",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 12,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,19 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "reeds-jewelers-8561569",
-      "type": "deal",
-      "badge": "$50",
-      "badgeSub": "OFF",
-      "title": "$50 Off Orders Over $199 at Reeds",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -578,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for REEDS Jewelers.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

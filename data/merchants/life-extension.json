@@ -1,7 +1,7 @@
 {
   "slug": "life-extension",
   "name": "Life Extension",
-  "category": "Beauty",
+  "category": "Vitamins Supplements",
   "tagline": "Life Extension makes it easy to shop smarter for science-based vitamins and supplements, and right now, you can save up to 30% on select supplements.",
   "rating": 4.5,
   "reviews": 459,
@@ -13,34 +13,11 @@
   "returns": "365-day returns",
   "logo": {
     "text": "LE",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/life-extension.webp",
+    "alt": "Life Extension logo"
   },
   "offers": [
-    {
-      "id": "life-extension-8885247",
-      "type": "deal",
-      "badge": "$50",
-      "badgeSub": "OFF",
-      "title": "Black Friday Sale! Up To $50 Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "life-extension-8885246",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "$10 Off $100+ + Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
     {
       "id": "life-extension-8739007",
       "type": "deal",
@@ -51,18 +28,31 @@
       "expires": "2026-12-31",
       "verified": false,
       "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "life-extension-8885249",
       "type": "deal",
       "badge": "$50",
       "badgeSub": "OFF",
-      "title": "Up To $50 Off With Minimum Spend",
+      "title": "Up to $50 Off Your Purchase When You Meet the Minimum Spend",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 5,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "life-extension-8885247",
+      "type": "deal",
+      "badge": "$50",
+      "badgeSub": "OFF",
+      "title": "Up to $50 Off – Enjoy Black Friday Savings Sitewide",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -73,18 +63,6 @@
       "title": "$10 Off – Save on $75+ Orders with Free Shipping",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2027-01-02",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "life-extension-8429631",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "$10 Off Your Order + Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
-      "expires": "2027-01-04",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -99,30 +77,6 @@
       "expires": "2026-12-31",
       "verified": false,
       "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "life-extension-8699952",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Use Code Now — Unlock Savings on Select Life Extension Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
-      "expires": "2026-12-25",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "life-extension-8776351",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "$10 Off $75+ - Shop Now for Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -150,6 +104,54 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "life-extension-8429631",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "$10 Off Your Order + Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "life-extension-8885246",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "$10 Off $100+ – Save on Your Order With Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "life-extension-8885248",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "$10 Off – Order Now With Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "life-extension-8776351",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "$10 Off $75+ - Shop Now for Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "life-extension-8739008",
       "type": "deal",
       "badge": "10%",
@@ -158,19 +160,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "life-extension-8885248",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "$10 Off Your Order + Free Shipping",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -182,7 +172,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -194,51 +184,15 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "life-extension-8699958",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Up to 30% Off – Stock Up on Select Formulas Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
-      "expires": "2026-12-24",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "life-extension-8716619",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "40% Off – Claim Advanced Curcumin Elite from Life Extension",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
-      "expires": "2026-12-26",
-      "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "life-extension-8699953",
+      "id": "life-extension-8699952",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Enjoy a Free Gift with Select Purchases at Life Extension",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
-      "expires": "2026-12-25",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "life-extension-8699951",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off – Grab Select Life Extension Items Now",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Use Code Now — Unlock Savings on Select Life Extension Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-25",
       "verified": false,
@@ -258,6 +212,54 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "life-extension-8699958",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Up to 30% Off – Stock Up on Select Formulas Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
+      "expires": "2026-12-24",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "life-extension-8716619",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40% Off – Claim Advanced Curcumin Elite from Life Extension",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 11,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "life-extension-8699953",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Enjoy a Free Gift with Select Purchases at Life Extension",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
+      "expires": "2026-12-25",
+      "verified": false,
+      "uses": 9,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "life-extension-8699951",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Grab Select Life Extension Items Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
+      "expires": "2026-12-25",
+      "verified": false,
+      "uses": 9,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "life-extension-8699965",
       "type": "deal",
       "badge": "50%",
@@ -266,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 1,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 1,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -410,7 +412,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -434,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -446,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-10",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -458,7 +460,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2027-02-02",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,7 +472,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -482,7 +484,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -494,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -506,7 +508,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -518,7 +520,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -530,7 +532,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 7,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -542,7 +544,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -554,31 +556,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "life-extension-7989424",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Clearance Items at Life Extension",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "life-extension-7989418",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Storewide (Minimum Order: $79) at Life Extension",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -590,7 +568,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 7,
       "terms": "Terms and Exclusions Apply, See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -602,7 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2027-01-01",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "Terms and Exclusions Apply, See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -614,7 +592,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 7,
       "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -626,7 +604,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2027-11-02",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -638,7 +616,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2027-01-01",
       "verified": false,
-      "uses": 1,
+      "uses": 9,
       "terms": "Terms and Exclusions Apply,See Site for Details. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -650,7 +628,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2027-10-27",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -662,7 +640,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2027-08-08",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -674,7 +652,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Life Extension.",
       "expires": "2027-08-13",
       "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

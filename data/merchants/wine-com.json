@@ -1,7 +1,7 @@
 {
   "slug": "wine-com",
   "name": "wine.com",
-  "category": "Food & Drink",
+  "category": "Wine Alcohol",
   "tagline": "Wine.com is one of the best places online to shop for red, white, and sparkling wines, plus spirits like aged rum and single malt Scotch.",
   "rating": 4.5,
   "reviews": 457,
@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "W",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/wine-com.webp",
+    "alt": "wine.com logo"
   },
   "offers": [
-    {
-      "id": "wine-com-8808938",
-      "type": "deal",
-      "badge": "$75",
-      "badgeSub": "OFF",
-      "title": "Could You Use $75 Off Your Wine Order? Cyber Monday Codes Are Live",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for wine.com.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "wine-com-8547214",
       "type": "deal",
@@ -38,20 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for wine.com.",
       "expires": "2027-01-01",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "wine-com-8808940",
-      "type": "deal",
-      "badge": "$20",
-      "badgeSub": "OFF",
-      "title": "New to Wine.com? Tiered Holiday Codes Save You More on Bigger Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for wine.com.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "wine-com-8881913",
@@ -62,8 +40,20 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for wine.com.",
       "expires": "2027-01-01",
       "verified": false,
-      "uses": 2,
+      "uses": 15,
       "terms": "New customers only.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "wine-com-8808940",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "New to Wine.com? Tiered Holiday Codes Save You More on Bigger Orders",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for wine.com.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 12,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "wine-com-8254729",
@@ -74,7 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for wine.com.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

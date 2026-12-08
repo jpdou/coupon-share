@@ -1,7 +1,7 @@
 {
   "slug": "nortiv8",
   "name": "Nortiv8",
-  "category": "Fashion",
+  "category": "Sneakers",
   "tagline": "Nortiv8 builds serious boots and trail shoes for people who actually use them.",
   "rating": 4.6,
   "reviews": 10,
@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "N",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/nortiv8.webp",
+    "alt": "Nortiv8 logo"
   },
   "offers": [
-    {
-      "id": "nortiv8-8342168",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% off across the entire site!",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Nortiv8.",
-      "expires": "2027-01-01",
-      "verified": false,
-      "uses": 1,
-      "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
-      "featured": true
-    },
     {
       "id": "nortiv8-8887860",
       "type": "deal",
@@ -39,7 +28,8 @@
       "expires": "2026-12-08",
       "verified": false,
       "uses": 1,
-      "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
+      "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
+      "featured": true
     },
     {
       "id": "nortiv8-8887859",
@@ -49,6 +39,18 @@
       "title": "40% Off Treeline Thielsen Men's Wide Toe Box Waterproof Hiking Shoes",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Nortiv8.",
       "expires": "2026-12-08",
+      "verified": false,
+      "uses": 1,
+      "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
+    },
+    {
+      "id": "nortiv8-8342168",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% off across the entire site!",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Nortiv8.",
+      "expires": "2027-01-01",
       "verified": false,
       "uses": 1,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."

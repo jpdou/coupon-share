@@ -1,7 +1,7 @@
 {
   "slug": "modify-health",
   "name": "Modify Health",
-  "category": "Beauty",
+  "category": "Diet Fitness",
   "tagline": "Modify Health specializes in meal delivery for people living with chronic health conditions like IBS, Celiac Disease, and Type 2 Diabetes.",
   "rating": 4.5,
   "reviews": 361,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "MH",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/modify-health.webp",
+    "alt": "Modify Health logo"
   },
   "offers": [
     {
@@ -30,16 +32,16 @@
       "featured": true
     },
     {
-      "id": "modify-health-8874236",
+      "id": "modify-health-6260782",
       "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Your First Order + Free Shipping on Healthy Meal Delivery",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "15% Off Your First Order + Free Shipping for New Customers",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Modify Health.",
-      "expires": "2026-12-07",
+      "expires": "2029-07-19",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 1,
+      "terms": "Some Exclusions Apply. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "modify-health-6260781",
@@ -49,18 +51,6 @@
       "title": "Claim 35% Off Your Order Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Modify Health.",
       "expires": "2029-07-25",
-      "verified": false,
-      "uses": 2,
-      "terms": "Some Exclusions Apply. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "modify-health-6260782",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "15% Off Your First Order + Free Shipping for New Customers",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Modify Health.",
-      "expires": "2029-07-19",
       "verified": false,
       "uses": 1,
       "terms": "Some Exclusions Apply. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

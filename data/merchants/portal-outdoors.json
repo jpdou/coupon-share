@@ -1,7 +1,7 @@
 {
   "slug": "portal-outdoors",
   "name": "Portal Outdoors",
-  "category": "Sports & Fitness",
+  "category": "Camping Outdoor",
   "tagline": "Portal Outdoors is running its Fall Sale with up to 50% off camping chairs, tents, wagons, and more, and the markdowns go deeper than you'd expect.",
   "rating": 4.8,
   "reviews": 11,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "PO",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/portal-outdoors.jpg",
+    "alt": "Portal Outdoors logo"
   },
   "offers": [
     {

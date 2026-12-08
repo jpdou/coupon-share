@@ -1,7 +1,7 @@
 {
   "slug": "smartbuyglasses",
   "name": "SmartBuyGlasses",
-  "category": "Beauty",
+  "category": "Contacts & Glasses",
   "tagline": "SmartBuyGlasses offers a vast selection of designer eyewear at unbeatable prices.",
   "rating": 4.5,
   "reviews": 466,
@@ -13,9 +13,24 @@
   "returns": "100-day returns",
   "logo": {
     "text": "S",
-    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)"
+    "bg": "linear-gradient(135deg,#7c3aed,#2563eb)",
+    "imageUrl": "/logos/smartbuyglasses.webp",
+    "alt": "SmartBuyGlasses logo"
   },
   "offers": [
+    {
+      "id": "smartbuyglasses-8884326",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Purchases With a Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "smartbuyglasses-8898863",
       "type": "deal",
@@ -23,34 +38,9 @@
       "badgeSub": "OFF",
       "title": "20% Off – Clear, Comfortable Rx Lenses From SmartBuyGlasses",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "smartbuyglasses-8884326",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Purchase with Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "smartbuyglasses-8424331",
-      "type": "deal",
-      "badge": "5%",
-      "badgeSub": "OFF",
-      "title": "Get 5% Off Contact Lenses",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,7 +50,7 @@
       "badgeSub": "OFF",
       "title": "Smartbuyglasses's Discount Code: $25 Off All Designer Eyeglasses and Sunglasses $350+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,7 +62,7 @@
       "badgeSub": "OFF",
       "title": "$10 Off $150+ Designer Eyewear at SmartBuyGlasses",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "$10 Off Your $150+ Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -94,11 +84,11 @@
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Save 30% on Prescription Lenses at SmartBuyGlasses",
+      "title": "30% Off – Prescription Lenses at SmartBuyGlasses",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Order with Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -118,9 +108,9 @@
       "type": "deal",
       "badge": "10%",
       "badgeSub": "OFF",
-      "title": "10% Off at Smartbuyglasses with Promo Code",
+      "title": "10% Off – Shop Smartbuyglasses Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -130,9 +120,9 @@
       "type": "deal",
       "badge": "12%",
       "badgeSub": "OFF",
-      "title": "Get 12% Off Frames & Lenses at SmartBuyGlasses",
+      "title": "12% Off – Find Frames & Lenses for Your Style at SmartBuyGlasses",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "7% Off – Discount Applied to Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -156,9 +146,9 @@
       "badgeSub": "OFF",
       "title": "Use This Discount Code for 30% Off Instantly",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,7 +158,19 @@
       "badgeSub": "OFF",
       "title": "Get 12% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "smartbuyglasses-8424331",
+      "type": "deal",
+      "badge": "5%",
+      "badgeSub": "OFF",
+      "title": "Get 5% Off Contact Lenses",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
+      "expires": "2027-01-05",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -206,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -349,54 +351,6 @@
       "title": "Score 15% Off Transitions Lenses at SmartBuyGlasses",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
       "expires": "2026-12-15",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "smartbuyglasses-8518500",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "smartbuyglasses-8518499",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Extra 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "smartbuyglasses-8518498",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Extra 10% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "smartbuyglasses-8518497",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Smartbuyglasses Promo Code: 10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for SmartBuyGlasses.",
-      "expires": "2026-12-08",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."

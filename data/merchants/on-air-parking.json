@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "OA",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/on-air-parking.webp",
+    "alt": "On Air Parking logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for On Air Parking.",
       "expires": "2027-05-22",
       "verified": false,
-      "uses": 18,
+      "uses": 16,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
       "featured": true
     },
@@ -38,20 +40,8 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for On Air Parking.",
       "expires": "2027-05-22",
       "verified": true,
-      "uses": 4,
+      "uses": 3,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website."
-    },
-    {
-      "id": "on-air-parking-8378721",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "$5 Off Select Items (members Only) at On Air Parking",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for On Air Parking.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "on-air-parking-8378727",
@@ -60,31 +50,19 @@
       "badgeSub": "OFF",
       "title": "$5 Off Select Items at On Air Parking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for On Air Parking.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "on-air-parking-8378724",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "$5 Off Select Items (Members Only) at On Air Parking",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for On Air Parking.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "on-air-parking-8846171",
+      "id": "on-air-parking-8378721",
       "type": "deal",
       "badge": "$5",
       "badgeSub": "OFF",
       "title": "$5 Off Select Items (members Only) at On Air Parking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for On Air Parking.",
-      "expires": "2026-12-28",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "$5 Off When Booking Through Our App (members Only) at On Air Parking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for On Air Parking.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +86,7 @@
       "badgeSub": "OFF",
       "title": "$5 Off How to Save on Dallas Fort Worth Parking at On Air Parking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for On Air Parking.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,9 +98,21 @@
       "badgeSub": "OFF",
       "title": "$5 Off Charlotte Douglas Parking at On Air Parking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for On Air Parking.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "on-air-parking-8378724",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 Off Select Items (Members Only) at On Air Parking",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for On Air Parking.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,7 +124,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for On Air Parking.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "on-air-parking-8846171",
+      "type": "deal",
+      "badge": "$5",
+      "badgeSub": "OFF",
+      "title": "$5 Off Select Items (members Only) at On Air Parking",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for On Air Parking.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -142,11 +144,11 @@
       "type": "deal",
       "badge": "$5",
       "badgeSub": "OFF",
-      "title": "$5 Off How to Save on Dallas Fort Worth Parking at On Air Parking",
+      "title": "$5 Off – Book Dallas Fort Worth Parking With On Air Parking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for On Air Parking.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -158,7 +160,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for On Air Parking.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -170,31 +172,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for On Air Parking.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "on-air-parking-8519447",
-      "type": "deal",
-      "badge": "$4",
-      "badgeSub": "OFF",
-      "title": "Save $4 on Airport Parking for Stress-Free Travel",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for On Air Parking.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "on-air-parking-8519446",
-      "type": "deal",
-      "badge": "$5",
-      "badgeSub": "OFF",
-      "title": "Get $5 Off Airport Parking Now — 48 Hours Only",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for On Air Parking.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 18,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

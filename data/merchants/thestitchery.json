@@ -13,9 +13,36 @@
   "returns": "",
   "logo": {
     "text": "TS",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/thestitchery.gif",
+    "alt": "The Stitchery logo"
   },
   "offers": [
+    {
+      "id": "thestitchery-7354349",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Enjoy Free Shipping Storewide When You Spend $75 At The Stitchery",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Stitchery.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "thestitchery-7354348",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Storewide (use Vpn) at The Stitchery",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Stitchery.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
     {
       "id": "thestitchery-8902044",
       "type": "deal",
@@ -25,9 +52,8 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Stitchery.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "thestitchery-8902043",
@@ -38,31 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for The Stitchery.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "thestitchery-7354349",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Enjoy Free Shipping Storewide When You Spend $75 At The Stitchery",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Stitchery.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "thestitchery-7354348",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide (use Vpn) at The Stitchery",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for The Stitchery.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

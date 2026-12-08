@@ -9,25 +9,39 @@
   "website": "lakeside.com",
   "websiteUrl": "https://www.lakeside.com",
   "founded": 0,
-  "shipping": "Free Shipping On $69+",
+  "shipping": "Free Shipping When You Buy 4+ Items",
   "returns": "60-day returns",
   "logo": {
     "text": "LC",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/lakeside-collection.webp",
+    "alt": "Lakeside Collection logo"
   },
   "offers": [
     {
-      "id": "lakeside-collection-8885245",
+      "id": "lakeside-collection-8429595",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping When You Buy 4+ Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "lakeside-collection-8429594",
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Extra 30% Off",
+      "title": "Extra 30% Off Americana",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "lakeside-collection-8429593",
@@ -36,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "Up To $25 Off With Minimum Spend",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +62,9 @@
       "badgeSub": "SHIPPING",
       "title": "20% Off + Free Shipping When You Buy 4 Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +74,9 @@
       "badgeSub": "SHIPPING",
       "title": "Extra 25% Off Clearance + Free Shipping On 4+ Items",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +86,9 @@
       "badgeSub": "OFF",
       "title": "43% Off Storewide On $79+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,9 +98,9 @@
       "badgeSub": "SHIPPING",
       "title": "Free Shipping On $69+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +110,21 @@
       "badgeSub": "OFF",
       "title": "30% Off Clearance Items: Online Only",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lakeside-collection-8885245",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Extra 30% Off – Shop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +134,9 @@
       "badgeSub": "SHIPPING",
       "title": "Extra 50% Off Clearance + Free Shipping on $59+ — Save More Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +146,9 @@
       "badgeSub": "SHIPPING",
       "title": "Extra 25% Off Clearance - Grab Free Shipping on 4+ Items Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,141 +158,9 @@
       "badgeSub": "OFF",
       "title": "30% Off Sitewide — All Items Included",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2027-01-02",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lakeside-collection-8429595",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping When You Buy 4+ Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lakeside-collection-8429594",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Extra 30% Off Americana",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lakeside-collection-8846940",
-      "type": "deal",
-      "badge": "43%",
-      "badgeSub": "OFF",
-      "title": "43% Off Storewide On $79+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lakeside-collection-8846942",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "20% Off + Free Shipping When You Buy 4 Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lakeside-collection-8846941",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Extra 25% Off Clearance + Free Shipping On 4+ Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lakeside-collection-8846944",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Extra 30% Off Americana",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lakeside-collection-8846943",
-      "type": "deal",
-      "badge": "$25",
-      "badgeSub": "OFF",
-      "title": "Up To $25 Off With Minimum Spend",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lakeside-collection-8846945",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping When You Buy 4+ Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lakeside-collection-8846936",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Extra 25% Off Clearance + Free Shipping On 4+ Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lakeside-collection-8846935",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "lakeside-collection-8846938",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "Online Only! 30% Off Clearance Items",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -274,11 +168,35 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Extra 50% Off Clearance + Free Shipping On $59+",
+      "title": "Extra 50% Off – Shop Clearance and Get Free Shipping on $59+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lakeside-collection-8846945",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Shop 4+ Items Today for Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lakeside-collection-8846940",
+      "type": "deal",
+      "badge": "43%",
+      "badgeSub": "OFF",
+      "title": "43% Off – Shop Storewide on Orders of $79+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -286,11 +204,95 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "SHIPPING",
-      "title": "Free Shipping On $69+",
+      "title": "Get Free Shipping on Orders of $69+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lakeside-collection-8846942",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "20% Off and Free Shipping With the Purchase of 4 Items",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lakeside-collection-8846941",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Extra 25% Off Clearance – Shop 4+ Items for Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lakeside-collection-8846936",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Extra 25% Off Clearance – Shop 4+ Items for Free Shipping",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lakeside-collection-8846944",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Extra 30% Off – Americana Collection",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lakeside-collection-8846935",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Shop the Entire Site Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lakeside-collection-8846943",
+      "type": "deal",
+      "badge": "$25",
+      "badgeSub": "OFF",
+      "title": "Up to $25 Off – Shop Now With a Minimum Spend",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "lakeside-collection-8846938",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Save on Online-Only Clearance Finds",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Lakeside Collection.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

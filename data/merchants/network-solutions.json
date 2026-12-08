@@ -13,21 +13,35 @@
   "returns": "",
   "logo": {
     "text": "NS",
-    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)"
+    "bg": "linear-gradient(135deg,#ea580c,#f59e0b)",
+    "imageUrl": "/logos/network-solutions.webp",
+    "alt": "Network Solutions logo"
   },
   "offers": [
     {
-      "id": "network-solutions-8807583",
+      "id": "network-solutions-8843522",
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Take 30% Off Your Network Solutions Order During Cyber Monday Savings",
+      "title": "30% Off – Find the Right Domain at Network Solutions Hosting",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2026-12-07",
+      "expires": "2026-12-28",
       "verified": false,
-      "uses": 6,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "network-solutions-8478171",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Get 50% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "network-solutions-8898058",
@@ -42,15 +56,87 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "network-solutions-8843522",
+      "id": "network-solutions-8419860",
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "30% Off Domains at Network Solutions Hosting",
+      "title": "30% Off Your Order with Network Solutions Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2026-12-28",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-8419864",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Your Purchase w/ Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-8698782",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Up to 50% Off – Save on Your Purchase at Network Solutions Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2026-12-25",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-7350035",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Storewide at Network Solutions Hosting",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-7989716",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Ai Website Builder at Network Solutions Hosting",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-7350032",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Storewide at Network Solutions Hosting",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-7350034",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Free Gift Select Items at Network Solutions Hosting",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +146,45 @@
       "badgeSub": "OFF",
       "title": "20% Off Select Items at Network Solutions Hosting",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-7989714",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Select Items at Network Solutions Hosting",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-8898060",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Secure Your Brand with a Domain from Network Solutions Hosting",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-7989717",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Hosting Plans Discounted at Network Solutions Hosting",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +194,93 @@
       "badgeSub": "OFF",
       "title": "30% Off Domains at Network Solutions Hosting",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 2,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-8419866",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off with Network Solutions Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 9,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-7350033",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Free Gift Select Items at Network Solutions Hosting",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-8419861",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "GIFT",
+      "title": "Receive Free Gift on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-8419859",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Score 25% Off Your Purchase at Network Solutions",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-8419855",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Your Order with Network Solutions Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-7350036",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Domains at Network Solutions Hosting",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-8419853",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Take up to 10% Off at Network Solutions",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,7 +290,19 @@
       "badgeSub": "OFF",
       "title": "Network Solutions Promo Code: 50% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-8419851",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Take 20% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -98,151 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-7989716",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Ai Website Builder at Network Solutions Hosting",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-7350032",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Storewide at Network Solutions Hosting",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-8898060",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off – Secure Your Brand with a Domain from Network Solutions Hosting",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-8419866",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off with Network Solutions Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-8419864",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Purchase w/ Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-7350033",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift Select Items at Network Solutions Hosting",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-8419861",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Receive Free Gift on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-8419859",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Score 25% Off Your Purchase at Network Solutions",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-8419855",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Your Order with Network Solutions Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-7350036",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Domains at Network Solutions Hosting",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-8419853",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take up to 10% Off at Network Solutions",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-8419851",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Take 20% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,19 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-8898062",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off – Claim Your Domain at Network Solutions Hosting Today",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -278,7 +340,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "network-solutions-8898062",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Claim Your Domain at Network Solutions Hosting Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +436,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -422,7 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -433,18 +507,6 @@
       "title": "15% Off Ai Website Builder at Network Solutions Hosting",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
       "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-8698782",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Up to 50% Off – Save on Your Purchase at Network Solutions Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2026-12-25",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -518,19 +580,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-8518076",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off Google Workspace at Network Solutions",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -556,78 +606,6 @@
       "verified": false,
       "uses": 1,
       "terms": "Cannot be combined with other coupons or offers. All plans and products are renewed automatically to the card on file; cancel any time before renewal via your billing center,phone,or chat. Enter promo code NEW30 at checkout if you do not see the promo code applied. Promo valid until December 31st,20‌25 ‌at ‌11‌‌:‌‌59‌‌:‌‌59‌‌PM ‌E‌ST. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-7350035",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Storewide at Network Solutions Hosting",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-7350034",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "GIFT",
-      "title": "Free Gift Select Items at Network Solutions Hosting",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-8419860",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Your Order with Network Solutions Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-7989714",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Select Items at Network Solutions Hosting",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-7989717",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Hosting Plans Discounted at Network Solutions Hosting",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "network-solutions-8478171",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Get 50% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Network Solutions.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 16,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]
 }

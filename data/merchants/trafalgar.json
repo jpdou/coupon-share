@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "TT",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/trafalgar.webp",
+    "alt": "Trafalgar Tours logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 9,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 9,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -50,31 +52,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 10,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "trafalgar-8716261",
+      "id": "trafalgar-8479166",
       "type": "deal",
       "badge": "12%",
       "badgeSub": "OFF",
-      "title": "12% Off – Book Trafalgar Tours Today",
+      "title": "Get 12% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
-      "expires": "2026-12-26",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "trafalgar-8775936",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Neckwear Sale at Trafalgar Store",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,7 +74,7 @@
       "badgeSub": "OFF",
       "title": "$200 Off – Big Savings on Orders $500+ at Trafalgar Store",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,9 +86,153 @@
       "badgeSub": "OFF",
       "title": "$100 Off – Shop Trafalgar Store Now (Min Order $300)",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "trafalgar-8379635",
+      "type": "deal",
+      "badge": "$50",
+      "badgeSub": "OFF",
+      "title": "$50 Off (Storewide) (Minimum Order: $175) at Trafalgar Store",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "trafalgar-7990494",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off (Storewide) at Trafalgar Store",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "trafalgar-8426730",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "trafalgar-8426729",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "trafalgar-8775936",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Neckwear Sale at Trafalgar Store",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "trafalgar-8775935",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Take 10% Off Costa Rica Adventure at Trafalgar",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "trafalgar-8775934",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Selected Tours at Trafalgar with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "trafalgar-8899229",
+      "type": "deal",
+      "badge": "12%",
+      "badgeSub": "OFF",
+      "title": "12% Off - Reduce Your Order Total Instantly",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "trafalgar-8905662",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "Buy One, Get One 50% Off – Bring a Friend on Best of Rhine & Amsterdam and Save",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
+      "expires": "2026-12-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "Save with a BOGO 50% offer on the July 18, 2027 Best of Rhine & Amsterdam cruise—book by December 7 and apply promo code 26BFBOGO57 at booking.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "trafalgar-8844616",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off (Storewide) at Trafalgar Store",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "trafalgar-8844617",
+      "type": "deal",
+      "badge": "$50",
+      "badgeSub": "OFF",
+      "title": "$50 Off (Storewide) (Minimum Order: $175) at Trafalgar Store",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "trafalgar-8826666",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "10% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -114,15 +248,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "trafalgar-8379635",
+      "id": "trafalgar-8716261",
       "type": "deal",
-      "badge": "$50",
+      "badge": "12%",
       "badgeSub": "OFF",
-      "title": "$50 Off (Storewide) (Minimum Order: $175) at Trafalgar Store",
+      "title": "12% Off – Book Trafalgar Tours Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
-      "expires": "2027-01-04",
+      "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -138,30 +272,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "trafalgar-7990494",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at Trafalgar Store",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "trafalgar-8775935",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take 10% Off Costa Rica Adventure at Trafalgar",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "trafalgar-8716259",
       "type": "deal",
       "badge": "$267",
@@ -169,18 +279,6 @@
       "title": "Up to $267 Off – Discover Rome, Venice and Florence on a Stress-Free 7-Day Tour",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
       "expires": "2026-12-26",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "trafalgar-8775934",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Selected Tours at Trafalgar with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
-      "expires": "2027-01-04",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -210,18 +308,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "trafalgar-8479166",
-      "type": "deal",
-      "badge": "12%",
-      "badgeSub": "OFF",
-      "title": "Get 12% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "trafalgar-8716256",
       "type": "deal",
       "badge": "50%",
@@ -234,18 +320,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "trafalgar-8426730",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "trafalgar-8716255",
       "type": "deal",
       "badge": "50%",
@@ -253,18 +327,6 @@
       "title": "Buy 1 Get 1 50% Off – Double Your Adventure on Eastern Canada & USA Tour",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
       "expires": "2026-12-26",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "trafalgar-8426729",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
-      "expires": "2027-01-04",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -294,18 +356,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "trafalgar-8905662",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "Buy One, Get One 50% Off – Bring a Friend on Best of Rhine & Amsterdam and Save",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 0,
-      "terms": "Save with a BOGO 50% offer on the July 18, 2027 Best of Rhine & Amsterdam cruise—book by December 7 and apply promo code 26BFBOGO57 at booking.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "trafalgar-8716252",
       "type": "deal",
       "badge": "50%",
@@ -315,18 +365,6 @@
       "expires": "2026-12-26",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "trafalgar-8899229",
-      "type": "deal",
-      "badge": "12%",
-      "badgeSub": "OFF",
-      "title": "12% Off - Reduce Your Order Total Instantly",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -375,42 +413,6 @@
       "expires": "2026-12-26",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "trafalgar-8844616",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off (Storewide) at Trafalgar Store",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "trafalgar-8844617",
-      "type": "deal",
-      "badge": "$50",
-      "badgeSub": "OFF",
-      "title": "$50 Off (Storewide) (Minimum Order: $175) at Trafalgar Store",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "trafalgar-8826666",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Trafalgar Tours.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

@@ -1,7 +1,7 @@
 {
   "slug": "keeps",
   "name": "Keeps",
-  "category": "Beauty",
+  "category": "Vitamins Supplements",
   "tagline": "Keeps is an online health service built for men who'd rather handle things from the couch than a waiting room.",
   "rating": 4.4,
   "reviews": 471,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "K",
-    "bg": "linear-gradient(135deg,#111827,#4b5563)"
+    "bg": "linear-gradient(135deg,#111827,#4b5563)",
+    "imageUrl": "/logos/keeps.webp",
+    "alt": "Keeps logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "Take 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keeps.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,7 +38,19 @@
       "badgeSub": "OFF",
       "title": "Keeps Promo Code: Get Extra 3% Off Any Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keeps.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keeps-8821090",
+      "type": "deal",
+      "badge": "3%",
+      "badgeSub": "OFF",
+      "title": "Keeps Promo Code: Get Extra 3% Off Any Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keeps.",
+      "expires": "2026-12-27",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -50,19 +64,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Keeps.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keeps-8821090",
-      "type": "deal",
-      "badge": "3%",
-      "badgeSub": "OFF",
-      "title": "Keeps Promo Code: Get Extra 3% Off Any Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Keeps.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 0,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

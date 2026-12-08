@@ -1,7 +1,7 @@
 {
   "slug": "oshkosh-bgosh",
   "name": "OshKosh B'gosh",
-  "category": "Baby & Kids",
+  "category": "Kids Clothes",
   "tagline": "OshKosh B'gosh is where parents go to dress their kids well without paying full price — and right now, the deals are genuinely worth your attention.",
   "rating": 4.5,
   "reviews": 468,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "OB",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/oshkosh-bgosh.jpg",
+    "alt": "OshKosh B'gosh logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for OshKosh B'gosh.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -38,19 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for OshKosh B'gosh.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 11,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "oshkosh-bgosh-8755095",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Save on Your Child's Wardrobe at OshKosh B'gosh",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for OshKosh B'gosh.",
-      "expires": "2026-12-21",
-      "verified": false,
-      "uses": 10,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -62,7 +52,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for OshKosh B'gosh.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "oshkosh-bgosh-8755095",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Save on Your Child's Wardrobe at OshKosh B'gosh",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for OshKosh B'gosh.",
+      "expires": "2026-12-21",
+      "verified": false,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

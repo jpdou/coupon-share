@@ -1,7 +1,7 @@
 {
   "slug": "lifepro-fitness",
   "name": "Lifepro Fitness",
-  "category": "Sports & Fitness",
+  "category": "Sports Equipment",
   "tagline": "Lifepro Fitness offers top-notch wellness gear, from vibration plates to massage guns.",
   "rating": 4.5,
   "reviews": 210,
@@ -13,17 +13,19 @@
   "returns": "",
   "logo": {
     "text": "LF",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/lifepro-fitness.webp",
+    "alt": "Lifepro Fitness logo"
   },
   "offers": [
     {
-      "id": "lifepro-fitness-8887062",
+      "id": "lifepro-fitness-8921383",
       "type": "deal",
       "badge": "50%",
       "badgeSub": "OFF",
-      "title": "Up to 50% Off - Sitewide Sale with Extra 10% Off Saunas",
+      "title": "Up to 50% Off Sitewide + Extra 10% Off Saunas—Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Lifepro Fitness.",
-      "expires": "2026-12-06",
+      "expires": "2026-12-10",
       "verified": false,
       "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",

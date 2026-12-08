@@ -9,7 +9,7 @@
   "website": "anthropologie.com",
   "websiteUrl": "https://www.anthropologie.com",
   "founded": 0,
-  "shipping": "Free Shipping Sitewide",
+  "shipping": "Free Shipping Across the Entire Site",
   "returns": "",
   "logo": {
     "text": "A",
@@ -19,6 +19,19 @@
   },
   "offers": [
     {
+      "id": "anthropologie-8635709",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Instantly - Save on Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
+      "expires": "2026-12-19",
+      "verified": false,
+      "uses": 12,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
       "id": "anthropologie-8754831",
       "type": "deal",
       "badge": "30%",
@@ -27,9 +40,20 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "uses": 8,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "anthropologie-8841378",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off (Storewide) at Anthropologie",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 5,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "anthropologie-8776143",
@@ -40,39 +64,39 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
       "expires": "2027-01-05",
       "verified": false,
-      "uses": 4,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "anthropologie-8776142",
+      "id": "anthropologie-8882748",
       "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off Sitewide",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping Across the Entire Site",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
-      "expires": "2027-01-05",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "anthropologie-8635709",
+      "id": "anthropologie-8405990",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off Instantly - Save on Your Purchase",
+      "title": "20% Off $100+ Anthropologie Orders with Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
-      "expires": "2026-12-19",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "anthropologie-8776139",
+      "id": "anthropologie-8776144",
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "30% Off Sitewide",
+      "title": "30% Off Sitewide + $50 Back On $200+",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
       "expires": "2027-01-05",
       "verified": false,
@@ -92,39 +116,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "anthropologie-8882748",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Free Shipping Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
-      "expires": "2027-01-06",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "anthropologie-8841378",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at Anthropologie",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
-      "expires": "2027-01-06",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "anthropologie-8405990",
+      "id": "anthropologie-8559444",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off $100+ Anthropologie Orders with Discount Code",
+      "title": "20% Off Regular-Price Anthropologie App Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
-      "expires": "2027-01-06",
+      "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -164,11 +164,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "anthropologie-8776144",
+      "id": "anthropologie-8776142",
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "30% Off Sitewide + $50 Back On $200+",
+      "title": "30% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
       "expires": "2027-01-05",
       "verified": false,
@@ -188,11 +188,11 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "anthropologie-8776140",
+      "id": "anthropologie-8776139",
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "Up To 30% Off + $50 Back With $200+ Spend",
+      "title": "30% Off Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
       "expires": "2027-01-05",
       "verified": false,
@@ -212,30 +212,6 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "anthropologie-8754830",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off – Save on Stylish Finds at Anthropologie When You Spend $200+",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "anthropologie-8754829",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off – Refresh Your Home with Anthropologie Style",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
-      "expires": "2027-01-02",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "anthropologie-8754828",
       "type": "deal",
       "badge": "30%",
@@ -248,6 +224,42 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "anthropologie-8776140",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "Up To 30% Off + $50 Back With $200+ Spend",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "anthropologie-8754830",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off – Save on Stylish Finds at Anthropologie When You Spend $200+",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "anthropologie-8754829",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Refresh Your Home with Anthropologie Style",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 10,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "anthropologie-8754827",
       "type": "deal",
       "badge": "30%",
@@ -256,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -268,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -280,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -292,7 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
       "expires": "2027-01-02",
       "verified": false,
-      "uses": 1,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -304,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 1,
+      "uses": 15,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -316,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 1,
+      "uses": 11,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -328,31 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "anthropologie-8559444",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Regular-Price Anthropologie App Orders",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
-      "expires": "2026-12-15",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "anthropologie-8519024",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Storewide — Save On Favorite Finds (Minimum Order $150) At Anthropologie",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Anthropologie.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

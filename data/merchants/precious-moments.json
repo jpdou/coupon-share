@@ -1,7 +1,7 @@
 {
   "slug": "precious-moments",
   "name": "Precious Moments",
-  "category": "Gifts",
+  "category": "Personalized Gifts",
   "tagline": "Precious Moments is running a Special Values sale with up to 75% off hundreds of hand-painted figurines, ornaments, snow globes, and unique gifts — and prices start as low as $3.75.",
   "rating": 4.4,
   "reviews": 496,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "PM",
-    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)"
+    "bg": "linear-gradient(135deg,#b91c1c,#ef4444)",
+    "imageUrl": "/logos/precious-moments.jpg",
+    "alt": "Precious Moments logo"
   },
   "offers": [
     {

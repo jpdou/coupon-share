@@ -13,9 +13,24 @@
   "returns": "",
   "logo": {
     "text": "VA",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/virgin-atlantic.jpg",
+    "alt": "Virgin Atlantic logo"
   },
   "offers": [
+    {
+      "id": "virgin-atlantic-8427657",
+      "type": "deal",
+      "badge": "$200",
+      "badgeSub": "OFF",
+      "title": "$200 Off On Any Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
     {
       "id": "virgin-atlantic-8827248",
       "type": "deal",
@@ -26,19 +41,6 @@
       "expires": "2026-12-27",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "virgin-atlantic-8427657",
-      "type": "deal",
-      "badge": "$200",
-      "badgeSub": "OFF",
-      "title": "$200 Off On Any Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2027-01-01",
-      "verified": false,
-      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +50,9 @@
       "badgeSub": "OFFER",
       "title": "Saving On Your Hotel At Virgin Atlantic Select Items at Virgin Atlantic",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +62,9 @@
       "badgeSub": "OFFER",
       "title": "Virgin Atlantic Coupon: Up to Â£300 Per Booking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +74,9 @@
       "badgeSub": "OFFER",
       "title": "Get Â£200 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,9 +86,9 @@
       "badgeSub": "OFFER",
       "title": "Save Up to Â£200 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -96,9 +98,9 @@
       "badgeSub": "OFF",
       "title": "Virgin Atlantic Discount Code: 15% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -108,9 +110,9 @@
       "badgeSub": "OFF",
       "title": "Save $300 on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +122,9 @@
       "badgeSub": "OFFER",
       "title": "Virgin Atlantic Coupon: Take Â£300 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -132,9 +134,9 @@
       "badgeSub": "OFF",
       "title": "Enjoy $30 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,9 +146,9 @@
       "badgeSub": "OFFER",
       "title": "Virgin Atlantic Discount Code: Â£100 Per Booking",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -156,45 +158,21 @@
       "badgeSub": "OFFER",
       "title": "Â£300 Off - Virgin Atlantic Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "virgin-atlantic-8827249",
-      "type": "deal",
-      "badge": "$300",
-      "badgeSub": "OFF",
-      "title": "Save $300 on Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "virgin-atlantic-8827245",
+      "id": "virgin-atlantic-8844709",
       "type": "deal",
       "badge": "DEAL",
       "badgeSub": "OFFER",
-      "title": "Â£300 Off - Virgin Atlantic Promo Code",
+      "title": "Hotel Savings and Select Items at Virgin Atlantic",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2026-12-27",
+      "expires": "2026-12-28",
       "verified": false,
-      "uses": 8,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "virgin-atlantic-8827246",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Virgin Atlantic Discount Code: Â£100 Per Booking",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -206,19 +184,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "virgin-atlantic-8827247",
-      "type": "deal",
-      "badge": "$30",
-      "badgeSub": "OFF",
-      "title": "Enjoy $30 Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -230,7 +196,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -242,19 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "virgin-atlantic-8827252",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Get Â£200 Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -266,19 +220,55 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 7,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "virgin-atlantic-8844709",
+      "id": "virgin-atlantic-8827249",
+      "type": "deal",
+      "badge": "$300",
+      "badgeSub": "OFF",
+      "title": "Save $300 on Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "virgin-atlantic-8827245",
       "type": "deal",
       "badge": "DEAL",
       "badgeSub": "OFFER",
-      "title": "Saving on Your Hotel at Virgin Atlantic Select Items at Virgin Atlantic",
+      "title": "Â£300 Off - Virgin Atlantic Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2026-12-28",
+      "expires": "2026-12-27",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "virgin-atlantic-8827246",
+      "type": "deal",
+      "badge": "DEAL",
+      "badgeSub": "OFFER",
+      "title": "Virgin Atlantic Discount Code: Â£100 Per Booking",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "virgin-atlantic-8827247",
+      "type": "deal",
+      "badge": "$30",
+      "badgeSub": "OFF",
+      "title": "Enjoy $30 Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 8,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -302,7 +292,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,19 +304,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "virgin-atlantic-8648297",
-      "type": "deal",
-      "badge": "DEAL",
-      "badgeSub": "OFFER",
-      "title": "Save up to £400 Per Room Select Items at Virgin Atlantic",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
-      "expires": "2026-12-10",
-      "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Virgin Atlantic.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 4,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

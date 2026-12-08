@@ -13,7 +13,9 @@
   "returns": "30-day returns",
   "logo": {
     "text": "KF",
-    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)"
+    "bg": "linear-gradient(135deg,#1d4ed8,#0ea5e9)",
+    "imageUrl": "/logos/keen.webp",
+    "alt": "KEEN Footwear logo"
   },
   "offers": [
     {
@@ -25,21 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 24,
+      "uses": 10,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
-    },
-    {
-      "id": "keen-8519758",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "35% Off Sitewide - Shop Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 21,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "keen-8821065",
@@ -50,91 +40,19 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 17,
+      "uses": 8,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "keen-8416792",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Keen Promo Code: 20% Off Orders Over $100",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 12,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keen-8416790",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Your Cart with Promo Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 11,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keen-8883636",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Save 20% on Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 7,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keen-8883635",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Save 25% Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keen-8897356",
+      "id": "keen-8883637",
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "OFFER",
-      "title": "Keen Promo Code: Free Standard Shipping",
+      "title": "Free Standard Shipping on All Sitewide Orders",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keen-8821067",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Take Up to 10% Off at KEEN with Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 6,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keen-8897357",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Keen Coupon: Free Shipping on Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -144,69 +62,33 @@
       "badgeSub": "OFF",
       "title": "Get 10% Discount Across Website Using Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 5,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "keen-8821073",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Unlock $10 Discount With Promo Code Usage",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 5,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keen-8883637",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "OFFER",
-      "title": "Free Standard Shipping Sitewide",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keen-8416797",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "Keen Coupon: 10% Off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keen-8416786",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Bestseller Footwear at Keen",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 4,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keen-8416782",
+      "id": "keen-8883635",
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Keen Coupon Code: 25% Off Your Purchase",
+      "title": "25% Off – Keep More of Your Money on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 4,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keen-8416792",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "Keen Promo Code: 20% Off Orders Over $100",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -216,21 +98,9 @@
       "badgeSub": "OFF",
       "title": "15% Off Your Purchase w/ Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keen-8416794",
-      "type": "deal",
-      "badge": "$10",
-      "badgeSub": "OFF",
-      "title": "Unlock $10 Discount With Promo Code Usage",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
-      "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -240,9 +110,129 @@
       "badgeSub": "OFF",
       "title": "Score Up to 20% Off Your Order w/ Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keen-8416782",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Keen Coupon Code: 25% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keen-8416797",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Keen Coupon: 10% Off",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keen-8923773",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Enjoy Free Delivery on Your Keen Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keen-8897357",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Keen Coupon: Free Shipping on Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 6,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keen-8883636",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop Now and Save",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 13,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keen-8923772",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keen-8923771",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Keen Coupon: 25% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keen-8416794",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "Unlock $10 Discount With Promo Code Usage",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keen-8897356",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "OFFER",
+      "title": "Keen Free Standard Shipping Offer",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 7,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keen-8416790",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Your Cart with Promo Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 12,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -252,9 +242,21 @@
       "badgeSub": "OFF",
       "title": "Up to 20% Off Your Order at KEEN",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keen-8416786",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Bestseller Footwear at Keen",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
+      "expires": "2027-01-07",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -264,7 +266,7 @@
       "badgeSub": "OFF",
       "title": "Take Up to 10% Off at KEEN with Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -276,9 +278,9 @@
       "badgeSub": "SHIPPING",
       "title": "Free Shipping On Orders At Keen",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 3,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -288,9 +290,9 @@
       "badgeSub": "OFF",
       "title": "Extra 20% Off Sale Footwear at KEEN",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-07",
       "verified": false,
-      "uses": 3,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -300,7 +302,7 @@
       "badgeSub": "OFF",
       "title": "Keen 10% Off Orders Over $100 Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2027-01-03",
+      "expires": "2027-01-07",
       "verified": false,
       "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -339,6 +341,18 @@
       "expires": "2026-12-27",
       "verified": false,
       "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "keen-8821067",
+      "type": "deal",
+      "badge": "10%",
+      "badgeSub": "OFF",
+      "title": "Take Up to 10% Off at KEEN with Discount Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 6,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -414,6 +428,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "keen-8821073",
+      "type": "deal",
+      "badge": "$10",
+      "badgeSub": "OFF",
+      "title": "Unlock $10 Discount With Promo Code Usage",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 13,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "keen-8821070",
       "type": "deal",
       "badge": "15%",
@@ -422,7 +448,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
       "expires": "2026-12-27",
       "verified": false,
-      "uses": 3,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -470,79 +496,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
       "expires": "2026-12-15",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keen-8519757",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "Save 25% Sitewide On Everything You Love",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keen-8519756",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off Orders $150+ Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keen-8519755",
-      "type": "deal",
-      "badge": "10%",
-      "badgeSub": "OFF",
-      "title": "10% Off Your Next Order Over $100 - Act Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keen-8519754",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off and Free Standard Shipping for Instant Savings",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keen-8519753",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off $100+ Orders - Shop Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "keen-8519752",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Orders Over $125 — Shop Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for KEEN Footwear.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 3,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

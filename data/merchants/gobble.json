@@ -19,19 +19,6 @@
   },
   "offers": [
     {
-      "id": "gobble-8896857",
-      "type": "deal",
-      "badge": "$100",
-      "badgeSub": "OFF",
-      "title": "$100 Off – New Customers Only at Gobble. Claim Your Offer Now",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Gobble.",
-      "expires": "2027-01-06",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
       "id": "gobble-8896858",
       "type": "deal",
       "badge": "10%",
@@ -40,7 +27,20 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Gobble.",
       "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "gobble-8896857",
+      "type": "deal",
+      "badge": "$100",
+      "badgeSub": "OFF",
+      "title": "$100 Off – New Customers Only at Gobble. Claim Your Offer Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Gobble.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -49,30 +49,6 @@
       "badge": "$30",
       "badgeSub": "OFF",
       "title": "$30 Off First 4 Orders (Members Only) at Gobble",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Gobble.",
-      "expires": "2027-01-06",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "gobble-8413914",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Gobble Promo Code: Free Shipping on Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Gobble.",
-      "expires": "2027-01-06",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "gobble-8413912",
-      "type": "deal",
-      "badge": "$100",
-      "badgeSub": "OFF",
-      "title": "Gobble Promo Code: Get $100 Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Gobble.",
       "expires": "2027-01-06",
       "verified": false,
@@ -104,6 +80,18 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "gobble-8413914",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Gobble Promo Code: Free Shipping on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Gobble.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "gobble-8413913",
       "type": "deal",
       "badge": "75%",
@@ -113,6 +101,18 @@
       "expires": "2027-01-06",
       "verified": false,
       "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "gobble-8413912",
+      "type": "deal",
+      "badge": "$100",
+      "badgeSub": "OFF",
+      "title": "Gobble Promo Code: Get $100 Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Gobble.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

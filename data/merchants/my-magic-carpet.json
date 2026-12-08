@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "MM",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/my-magic-carpet.webp",
+    "alt": "My Magic Carpet logo"
   },
   "offers": [
     {
@@ -23,9 +25,9 @@
       "badgeSub": "OFF",
       "title": "25% Off Storewide at My Magic Carpet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,7 +38,7 @@
       "badgeSub": "OFF",
       "title": "15% Off Storewide at My Magic Carpet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -48,7 +50,7 @@
       "badgeSub": "OFF",
       "title": "25% Off Storewide at My Magic Carpet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -60,9 +62,9 @@
       "badgeSub": "OFF",
       "title": "20% Off Storewide at My Magic Carpet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -78,27 +80,39 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "my-magic-carpet-8900042",
+      "id": "my-magic-carpet-8884788",
       "type": "deal",
-      "badge": "15%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "15% Off – Refresh Your Space at My Magic Carpet",
+      "title": "20% Off – Get More for Less at My Magic Carpet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
-      "expires": "2027-01-02",
+      "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "my-magic-carpet-8900041",
+      "id": "my-magic-carpet-8884784",
       "type": "deal",
-      "badge": "25%",
+      "badge": "20%",
       "badgeSub": "OFF",
-      "title": "25% Off – Refresh Your Home for Less at My Magic Carpet",
+      "title": "20% Off All Items at My Magic Carpet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
-      "expires": "2027-01-02",
+      "expires": "2026-12-31",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "my-magic-carpet-8884787",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off All Items at My Magic Carpet",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -114,11 +128,47 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "my-magic-carpet-8884783",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Storewide – Bring Comfort and Style Home With My Magic Carpet",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "my-magic-carpet-8884791",
       "type": "deal",
       "badge": "30%",
       "badgeSub": "OFF",
-      "title": "30% Off Storewide at My Magic Carpet",
+      "title": "30% Off – Save on Every Find at My Magic Carpet",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "my-magic-carpet-8900041",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Refresh Your Home for Less at My Magic Carpet",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
+      "expires": "2027-01-02",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "my-magic-carpet-8884786",
+      "type": "deal",
+      "badge": "35%",
+      "badgeSub": "OFF",
+      "title": "35% Off – Shop My Magic Carpet Storewide Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
       "expires": "2026-12-31",
       "verified": false,
@@ -130,7 +180,7 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Storewide at My Magic Carpet",
+      "title": "25% Off Storewide – Bring Comfort and Style Home With My Magic Carpet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
       "expires": "2026-12-31",
       "verified": false,
@@ -142,43 +192,7 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Storewide at My Magic Carpet",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "my-magic-carpet-8884788",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Storewide at My Magic Carpet",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "my-magic-carpet-8884787",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Storewide at My Magic Carpet",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "my-magic-carpet-8884786",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "35% Off (Storewide) at My Magic Carpet",
+      "title": "25% Off Storewide – Bring Comfort and Style Home With My Magic Carpet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
       "expires": "2026-12-31",
       "verified": false,
@@ -190,7 +204,7 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Storewide at My Magic Carpet",
+      "title": "25% Off Storewide – Bring Comfort and Style Home With My Magic Carpet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
       "expires": "2026-12-31",
       "verified": false,
@@ -198,39 +212,15 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "my-magic-carpet-8884784",
+      "id": "my-magic-carpet-8900042",
       "type": "deal",
-      "badge": "20%",
+      "badge": "15%",
       "badgeSub": "OFF",
-      "title": "20% Off Storewide at My Magic Carpet",
+      "title": "15% Off – Refresh Your Space at My Magic Carpet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
-      "expires": "2026-12-31",
+      "expires": "2027-01-02",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "my-magic-carpet-8884783",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off Storewide at My Magic Carpet",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
-      "expires": "2026-12-31",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "my-magic-carpet-8845236",
-      "type": "deal",
-      "badge": "40%",
-      "badgeSub": "OFF",
-      "title": "40% Off (Storewide) at My Magic Carpet",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -238,59 +228,11 @@
       "type": "deal",
       "badge": "15%",
       "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at My Magic Carpet",
+      "title": "15% Off – Shop My Magic Carpet Storewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "my-magic-carpet-8845234",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off (Storewide) at My Magic Carpet",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "my-magic-carpet-8845235",
-      "type": "deal",
-      "badge": "30%",
-      "badgeSub": "OFF",
-      "title": "30% Off (Storewide) at My Magic Carpet",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "my-magic-carpet-8845238",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off (Storewide) at My Magic Carpet",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "my-magic-carpet-8845232",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off (Storewide) at My Magic Carpet",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -298,11 +240,71 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "20% Off (Storewide) at My Magic Carpet",
+      "title": "20% Off Every Item at My Magic Carpet",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "my-magic-carpet-8845234",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Storewide at My Magic Carpet – Find More for Less",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "my-magic-carpet-8845238",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Storewide at My Magic Carpet – Save on Every Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "my-magic-carpet-8845235",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Storewide at My Magic Carpet – Find More for Less",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "my-magic-carpet-8845236",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40% Off – Save on Every My Magic Carpet Find",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "my-magic-carpet-8845232",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Across My Magic Carpet",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -314,7 +316,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
       "expires": "2026-12-29",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -326,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
       "expires": "2036-01-01",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -338,7 +340,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
       "expires": "2036-01-01",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -350,7 +352,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
       "expires": "2036-01-01",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -362,7 +364,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
       "expires": "2036-01-01",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -374,7 +376,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
       "expires": "2036-01-01",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -386,7 +388,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
       "expires": "2036-01-01",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -398,7 +400,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for My Magic Carpet.",
       "expires": "2036-01-01",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

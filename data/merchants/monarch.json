@@ -2,10 +2,10 @@
   "slug": "monarch",
   "name": "Monarch",
   "category": "Financial",
-  "tagline": "Monarch is the budgeting app that actually shows you the full picture: every account, every dollar, zero ads.",
+  "tagline": "Monarch knocks 30% off your first year of the Core Plan for new subscribers, a nice head start on a budgeting app that does the heavy lifting.",
   "rating": 4.4,
   "reviews": 14,
-  "about": "Monarch is the budgeting app that actually shows you the full picture: every account, every dollar, zero ads. Right now, new subscribers can snag 30% off their first year with a Monarch promo code, which is a genuinely solid deal on a platform that tracks spending, investments, and net worth across 13,000-plus institutions. Whether you're flying solo or syncing finances with a partner, Monarch makes it feel less like homework and more like having a real grip on your money.",
+  "about": "Monarch knocks 30% off your first year of the Core Plan for new subscribers, a nice head start on a budgeting app that does the heavy lifting. It sorts your transactions automatically, tracks your net worth, and connects to over 13,000 financial institutions, all without ads. Think of a Monarch promo code as a lower cover charge for a place you'll actually want to hang out in. Your future self will thank you.",
   "website": "monarch.com",
   "websiteUrl": "https://www.monarch.com",
   "founded": 0,
@@ -13,7 +13,9 @@
   "returns": "",
   "logo": {
     "text": "M",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/monarch.webp",
+    "alt": "Monarch logo"
   },
   "offers": [
     {
@@ -25,7 +27,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Monarch.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 4,
+      "uses": 3,
       "terms": "Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice. One per person. For full Terms & Conditions please see website.",
       "featured": true
     }

@@ -1,7 +1,7 @@
 {
   "slug": "wsj-wine",
   "name": "WSJwine",
-  "category": "Food & Drink",
+  "category": "Wine Alcohol",
   "tagline": "WSJwine's Discovery Club intro offer puts 12 top wines, worth over $290, in your cart for $79.99 plus shipping, and it throws in two bonus bottles and two glasses.",
   "rating": 4.5,
   "reviews": 466,
@@ -13,21 +13,95 @@
   "returns": "",
   "logo": {
     "text": "W",
-    "bg": "linear-gradient(135deg,#be123c,#fb7185)"
+    "bg": "linear-gradient(135deg,#be123c,#fb7185)",
+    "imageUrl": "/logos/wsj-wine.webp",
+    "alt": "WSJwine logo"
   },
   "offers": [
     {
-      "id": "wsj-wine-8807439",
+      "id": "wsj-wine-8920669",
       "type": "deal",
-      "badge": "30%",
+      "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Get an Extra 30% Off 12 Rich Reds This Cyber Monday",
+      "title": "25% Off – Shop Orders of $110 or More Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for WSJwine.",
-      "expires": "2026-12-07",
+      "expires": "2026-12-31",
       "verified": false,
-      "uses": 3,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "uses": 1,
+      "terms": "25% off orders with a minimum spend of $110 when using code 25OFF. Free delivery,normally $19.99. See https://www.laithwaites.com/jsp/content/us/index.jsp#/law/terms-and-conditions for full terms and conditions and https://www.laithwaites.com/jsp/content/us/index.jsp#/law/privacy-policy for our privacy policy.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
+    },
+    {
+      "id": "wsj-wine-8920668",
+      "type": "deal",
+      "badge": "40%",
+      "badgeSub": "OFF",
+      "title": "40% Off – Save on Orders of $180 or More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for WSJwine.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 1,
+      "terms": "40% off orders with a minimum spend of $180 when using code SAVE40. Free delivery,normally $19.99. See https://www.laithwaites.com/jsp/content/us/index.jsp#/law/terms-and-conditions for full terms and conditions and https://www.laithwaites.com/jsp/content/us/index.jsp#/law/privacy-policy for our privacy policy. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "wsj-wine-8920855",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Spend $120 on Your Order Today",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for WSJwine.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "wsj-wine-8920667",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "$20 Off Orders of $120 or More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for WSJwine.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 0,
+      "terms": "$20 off orders with a minimum spend of $120 when using code WINE20. Free delivery,normally $19.99. See https://www.laithwaites.com/jsp/content/us/index.jsp#/law/terms-and-conditions for full terms and conditions and https://www.laithwaites.com/jsp/content/us/index.jsp#/law/privacy-policy for our privacy policy.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "wsj-wine-8920666",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Orders With a $120 Minimum Spend",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for WSJwine.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "wsj-wine-8920665",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off – Save on Orders of $110 or More",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for WSJwine.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 0,
+      "terms": "25% off orders with a minimum spend of $110 when using code CHEERS25. Free delivery,normally $19.99. See https://www.laithwaites.com/jsp/content/us/index.jsp#/law/terms-and-conditions for full terms and conditions and https://www.laithwaites.com/jsp/content/us/index.jsp#/law/privacy-policy for our privacy policy.. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "wsj-wine-8920664",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "$20 Off Orders of $120+ – Save on Your Purchase",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for WSJwine.",
+      "expires": "2026-12-31",
+      "verified": false,
+      "uses": 0,
+      "terms": "Some Exclusions Apply. One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]
 }

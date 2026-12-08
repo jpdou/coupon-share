@@ -13,19 +13,21 @@
   "returns": "30-day returns",
   "logo": {
     "text": "S",
-    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)"
+    "bg": "linear-gradient(135deg,#0f766e,#14b8a6)",
+    "imageUrl": "/logos/shiseido.webp",
+    "alt": "Shiseido logo"
   },
   "offers": [
     {
-      "id": "shiseido-8884236",
+      "id": "shiseido-8423733",
       "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "15% Off $100+ + Free Shipping",
+      "badge": "35%",
+      "badgeSub": "OFF",
+      "title": "Up To 35% Off Sitewide For VIP",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
       "featured": true
     },
@@ -36,31 +38,19 @@
       "badgeSub": "OFF",
       "title": "Shiseido Coupon Code: Take 20% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
-      "id": "shiseido-8844155",
+      "id": "shiseido-8884236",
       "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "Get 20% Off Your Order",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "15% Off $100+ + Free Shipping—Shop Now",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shiseido-8423733",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "Up To 35% Off Sitewide For VIP",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -72,7 +62,7 @@
       "badgeSub": "GIFT",
       "title": "Claim free gifts with $225 or more purchase using this Shiseido promotional code at checkout.",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -84,7 +74,7 @@
       "badgeSub": "GIFT",
       "title": "Free Gift On (Storewide) (Minimum Order: $125) at Shiseido",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,9 +86,9 @@
       "badgeSub": "GIFT",
       "title": "$125+ Claim Free Gift Now Storewide at Shiseido",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -106,11 +96,23 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "GIFT",
-      "title": "Shiseido Coupon: Free Gift on Your Order",
+      "title": "Enjoy a Free Gift With Your Shiseido Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 3,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "shiseido-8844155",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off – Shop Now and Save on Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -120,9 +122,9 @@
       "badgeSub": "OFF",
       "title": "10% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-05",
       "verified": false,
-      "uses": 18,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -134,7 +136,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
       "expires": "2026-12-31",
       "verified": false,
-      "uses": 4,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -142,11 +144,11 @@
       "type": "deal",
       "badge": "$125",
       "badgeSub": "OFF",
-      "title": "Shiseido Free 5-Piece Skincare Gift With $125+ Purchase",
+      "title": "Shop Shiseido Now for a Free 5-Piece Skincare Gift With $125+ Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -154,11 +156,11 @@
       "type": "deal",
       "badge": "35%",
       "badgeSub": "OFF",
-      "title": "Up To 35% Off Sitewide For VIP",
+      "title": "Up to 35% Off – Shop Sitewide Now as a VIP",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -166,11 +168,11 @@
       "type": "deal",
       "badge": "FREE",
       "badgeSub": "OFFER",
-      "title": "Free Items on Your Purchase",
+      "title": "Get More Value With Free Items on Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
       "expires": "2026-12-28",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -183,18 +185,6 @@
       "expires": "2026-12-27",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shiseido-8808466",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Cyber Monday: Get 15% Off Your First $100 Shiseido Order When You Text",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
-      "expires": "2026-12-07",
-      "verified": false,
-      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -218,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 3,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -254,7 +244,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -290,7 +280,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -339,18 +329,6 @@
       "expires": "2026-12-15",
       "verified": false,
       "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "shiseido-8518461",
-      "type": "deal",
-      "badge": "$125",
-      "badgeSub": "OFF",
-      "title": "Free 7-Piece Gift with $125 Purchase + Extra 4-Piece Gift with $175 Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Shiseido.",
-      "expires": "2026-12-08",
-      "verified": false,
-      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

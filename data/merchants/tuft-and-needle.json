@@ -13,22 +13,11 @@
   "returns": "",
   "logo": {
     "text": "TN",
-    "bg": "linear-gradient(135deg,#6d28d9,#db2777)"
+    "bg": "linear-gradient(135deg,#6d28d9,#db2777)",
+    "imageUrl": "/logos/tuft-and-needle.webp",
+    "alt": "Tuft & Needle logo"
   },
   "offers": [
-    {
-      "id": "tuft-and-needle-8899283",
-      "type": "deal",
-      "badge": "20%",
-      "badgeSub": "OFF",
-      "title": "20% Off Storewide - Save on Better Sleep at Tuft & Needle",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 2,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
     {
       "id": "tuft-and-needle-8426927",
       "type": "deal",
@@ -36,9 +25,22 @@
       "badgeSub": "OFF",
       "title": "Take 15% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 0,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "tuft-and-needle-8899283",
+      "type": "deal",
+      "badge": "20%",
+      "badgeSub": "OFF",
+      "title": "20% Off Storewide - Save on Better Sleep at Tuft & Needle",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
+      "expires": "2027-01-06",
+      "verified": false,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -48,9 +50,9 @@
       "badgeSub": "OFF",
       "title": "Save 30% Off Any Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 1,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -60,9 +62,9 @@
       "badgeSub": "OFF",
       "title": "Get 35% Off Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -72,9 +74,9 @@
       "badgeSub": "OFF",
       "title": "Take 45% Off With Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 2,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -84,7 +86,7 @@
       "badgeSub": "OFF",
       "title": "Score 5% off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -96,7 +98,7 @@
       "badgeSub": "OFF",
       "title": "Save 35% Off With This Tuft & Needle Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +110,7 @@
       "badgeSub": "OFF",
       "title": "Tuft & Needle Coupon: 40% Off At Checkout",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -120,7 +122,7 @@
       "badgeSub": "OFF",
       "title": "Save 25% with Tuft & Needle Promo Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -132,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "Get 15% Off at Tuft & Needle",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -144,7 +146,7 @@
       "badgeSub": "OFF",
       "title": "Save 55% Off Wood Frames & Nightstands With Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -154,11 +156,11 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "25% Off Your Purchase",
+      "title": "25% Off Your Purchase Total",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 14,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -168,7 +170,7 @@
       "badgeSub": "OFF",
       "title": "Tuft & Needle Promo Code: 25% Off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -178,11 +180,11 @@
       "type": "deal",
       "badge": "25%",
       "badgeSub": "OFF",
-      "title": "Take 25% Off Your Order With Coupon Code",
+      "title": "25% Off Your Order With a Coupon Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 16,
+      "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -192,7 +194,7 @@
       "badgeSub": "OFF",
       "title": "25% off Bundles + Extra 10% off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -204,7 +206,7 @@
       "badgeSub": "OFF",
       "title": "25% Off with Tuft & Needle Coupon",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -214,11 +216,11 @@
       "type": "deal",
       "badge": "16%",
       "badgeSub": "OFF",
-      "title": "Save 16% Off at Tuft & Needle With Code",
+      "title": "16% Off – Shop Tuft & Needle Today",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
+      "expires": "2027-01-06",
       "verified": false,
-      "uses": 9,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -228,67 +230,7 @@
       "badgeSub": "OFF",
       "title": "25% Off - Tuft & Needle Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2027-01-04",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "tuft-and-needle-8826828",
-      "type": "deal",
-      "badge": "45%",
-      "badgeSub": "OFF",
-      "title": "Take 45% Off With Coupon Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "tuft-and-needle-8826829",
-      "type": "deal",
-      "badge": "35%",
-      "badgeSub": "OFF",
-      "title": "Get 35% Off Your Order",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "tuft-and-needle-8826817",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off - Tuft & Needle Discount Code",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "tuft-and-needle-8826818",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off with Tuft & Needle Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2026-12-27",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "tuft-and-needle-8826819",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% off Bundles + Extra 10% off",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
-      "expires": "2026-12-27",
+      "expires": "2027-01-06",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -311,6 +253,18 @@
       "badge": "15%",
       "badgeSub": "OFF",
       "title": "Take 15% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "tuft-and-needle-8826817",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off - Tuft & Needle Discount Code",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
       "expires": "2026-12-27",
       "verified": false,
@@ -354,11 +308,35 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "tuft-and-needle-8826818",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off with Tuft & Needle Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "tuft-and-needle-8826825",
       "type": "deal",
       "badge": "40%",
       "badgeSub": "OFF",
       "title": "Tuft & Needle Coupon: 40% Off At Checkout",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "tuft-and-needle-8826819",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% off Bundles + Extra 10% off",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
       "expires": "2026-12-27",
       "verified": false,
@@ -414,6 +392,30 @@
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
+      "id": "tuft-and-needle-8826828",
+      "type": "deal",
+      "badge": "45%",
+      "badgeSub": "OFF",
+      "title": "Take 45% Off With Coupon Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "tuft-and-needle-8826829",
+      "type": "deal",
+      "badge": "35%",
+      "badgeSub": "OFF",
+      "title": "Get 35% Off Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
+      "expires": "2026-12-27",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "tuft-and-needle-8637277",
       "type": "deal",
       "badge": "10%",
@@ -422,7 +424,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for Tuft & Needle.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
