@@ -4,7 +4,12 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
 import { SavedProvider } from "@/components/SavedProvider";
-import { getCategories, getPopularStores } from "@/lib/catalog";
+import {
+  getCategories,
+  getNavCategories,
+  getNavCategoriesByStoreCount,
+  getPopularStores,
+} from "@/lib/catalog";
 import {
   SITE_DESCRIPTION,
   SITE_NAME,
@@ -56,6 +61,8 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   const categories = getCategories();
+  const navCategories = getNavCategories(10);
+  const desktopCategories = getNavCategoriesByStoreCount(10);
   const popularStores = getPopularStores(6);
 
   return (
@@ -65,7 +72,10 @@ export default function RootLayout({
         <JsonLd data={organizationJsonLd()} />
         <SavedProvider>
           <div className="flex min-h-screen flex-col">
-            <Header categories={categories} />
+            <Header
+              categories={navCategories}
+              desktopCategories={desktopCategories}
+            />
             <main className="flex-1">{children}</main>
             <Footer popularStores={popularStores} categories={categories} />
           </div>

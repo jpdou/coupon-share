@@ -105,7 +105,7 @@ export default function AllBrandsPage() {
                 <section
                   key={letter}
                   id={`brands-${anchor}`}
-                  className="scroll-mt-[150px] min-[861px]:scroll-mt-[460px]"
+                  className="scroll-mt-[150px] min-[861px]:scroll-mt-[150px]"
                 >
                   <h2 className="flex items-baseline gap-2.5 border-b border-line pb-2 text-[20px] font-extrabold tracking-[-0.4px] text-ink sm:text-[22px]">
                     {letter}

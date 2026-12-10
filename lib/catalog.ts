@@ -52,6 +52,33 @@ export function getCategories(): string[] {
   return categories.length ? categories : BASE_CATEGORIES;
 }
 
+/** Categories with at least `minStores` merchants, used only by the header nav. */
+export function getNavCategories(minStores = 10): string[] {
+  const counts = getCategoryCounts();
+  return getCategories().filter(
+    (category) => (counts.get(category) ?? 0) >= minStores
+  );
+}
+
+/** Desktop nav order: most stores first, then alphabetical. */
+export function getNavCategoriesByStoreCount(minStores = 10): string[] {
+  const counts = getCategoryCounts();
+  return getCategories()
+    .filter((category) => (counts.get(category) ?? 0) >= minStores)
+    .sort(
+      (a, b) =>
+        (counts.get(b) ?? 0) - (counts.get(a) ?? 0) || a.localeCompare(b)
+    );
+}
+
+function getCategoryCounts(): Map<string, number> {
+  const counts = new Map<string, number>();
+  for (const store of readCatalog().stores) {
+    counts.set(store.category, (counts.get(store.category) ?? 0) + 1);
+  }
+  return counts;
+}
+
 export function getStats(): Catalog["stats"] {
   return readCatalog().stats;
 }

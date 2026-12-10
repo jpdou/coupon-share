@@ -8,7 +8,13 @@ import { Icon } from "./Icons";
 import { useSaved } from "./SavedProvider";
 import { SearchForm } from "./SearchForm";
 
-export function Header({ categories }: { categories: string[] }) {
+export function Header({
+  categories,
+  desktopCategories,
+}: {
+  categories: string[];
+  desktopCategories: string[];
+}) {
   const pathname = usePathname();
   const { saved } = useSaved();
   const [menuOpen, setMenuOpen] = useState(false);
@@ -93,47 +99,96 @@ export function Header({ categories }: { categories: string[] }) {
 
         <nav
           aria-label="Coupon categories"
-          className="border-t border-[#eef2e9] max-[860px]:hidden"
+          className="relative border-t border-[#eef2e9] max-[860px]:hidden"
         >
-          <div className="container-page flex flex-wrap items-center gap-1 py-1.5">
-            <Link
-              href="/coupons/"
-              className={cn(
-                "rounded-full px-3 py-2 text-[13px] font-semibold text-[#4d5646] transition-colors hover:bg-bg-alt hover:text-brand-dark",
-                isCoupons &&
-                  !activeCategory &&
-                  "bg-brand-soft font-bold text-brand-dark"
-              )}
-            >
-              All coupons
-            </Link>
-            <Link
-              href="/coupons/all-brands/"
-              className={cn(
-                "rounded-full px-3 py-2 text-[13px] font-semibold text-[#4d5646] transition-colors hover:bg-bg-alt hover:text-brand-dark",
-                isAllBrands && "bg-brand-soft font-bold text-brand-dark"
-              )}
-            >
-              All brands
-            </Link>
-            {categories.map((category) => (
+          <div className="group">
+            <div className="container-page flex items-center gap-1 py-1.5">
               <Link
-                key={category}
-                href={`/coupons/?category=${encodeURIComponent(category)}`}
+                href="/coupons/"
                 className={cn(
-                  "rounded-full px-3 py-2 text-[13px] font-semibold text-[#4d5646] transition-colors hover:bg-bg-alt hover:text-brand-dark",
+                  "shrink-0 whitespace-nowrap rounded-full px-3 py-2 text-[13px] font-semibold text-[#4d5646] transition-colors hover:bg-bg-alt hover:text-brand-dark",
                   isCoupons &&
-                    activeCategory === category &&
+                    !activeCategory &&
                     "bg-brand-soft font-bold text-brand-dark"
                 )}
               >
-                {category}
+                All coupons
               </Link>
-            ))}
-            <span className="ml-auto inline-flex items-center gap-1 text-[11.5px] font-bold text-brand-dark">
-              <Icon name="sparkles" className="h-[13px] w-[13px]" />
-              New codes daily
-            </span>
+              <Link
+                href="/coupons/all-brands/"
+                className={cn(
+                  "shrink-0 whitespace-nowrap rounded-full px-3 py-2 text-[13px] font-semibold text-[#4d5646] transition-colors hover:bg-bg-alt hover:text-brand-dark",
+                  isAllBrands && "bg-brand-soft font-bold text-brand-dark"
+                )}
+              >
+                All brands
+              </Link>
+              <span
+                tabIndex={0}
+                aria-haspopup="true"
+                className="inline-flex shrink-0 cursor-default items-center gap-1 whitespace-nowrap rounded-full px-3 py-2 text-[13px] font-semibold text-[#4d5646] transition-colors hover:bg-bg-alt hover:text-brand-dark focus-visible:bg-bg-alt focus-visible:text-brand-dark focus-visible:outline-none"
+              >
+                All categories
+                <Icon name="chevronRight" className="h-3.5 w-3.5 rotate-90" />
+              </span>
+              <div className="flex min-w-0 items-center gap-1 overflow-hidden">
+                {desktopCategories.map((category, index) => (
+                  <Link
+                    key={category}
+                    href={`/coupons/?category=${encodeURIComponent(category)}`}
+                    className={cn(
+                      "shrink-0 whitespace-nowrap rounded-full px-3 py-2 text-[13px] font-semibold text-[#4d5646] transition-colors hover:bg-bg-alt hover:text-brand-dark",
+                      index >= 4 && "hidden",
+                      index >= 4 && index < 5 && "min-[1024px]:inline-flex",
+                      index >= 5 && index < 7 && "min-[1200px]:inline-flex",
+                      isCoupons &&
+                        activeCategory === category &&
+                        "bg-brand-soft font-bold text-brand-dark"
+                    )}
+                  >
+                    {category}
+                  </Link>
+                ))}
+              </div>
+              <span className="ml-auto inline-flex shrink-0 items-center gap-1 whitespace-nowrap text-[11.5px] font-bold text-brand-dark">
+                <Icon name="sparkles" className="h-[13px] w-[13px]" />
+                New codes daily
+              </span>
+            </div>
+
+            <div className="invisible absolute inset-x-0 top-full z-[70] opacity-0 transition-[opacity,visibility] duration-150 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+              <div className="container-page pb-3">
+                <div className="max-h-[calc(100dvh-150px)] overflow-y-auto rounded-b-[16px] border border-t-0 border-line bg-white p-4 shadow-[0_20px_45px_rgba(20,40,14,0.16)]">
+                  <div className="mb-2 flex items-center justify-between gap-3 px-2">
+                    <span className="text-[10.5px] font-extrabold uppercase tracking-[1.1px] text-muted">
+                      All categories
+                    </span>
+                    <Link
+                      href="/coupons/all-brands/"
+                      className="text-[11.5px] font-bold text-brand-dark underline-offset-2 hover:underline"
+                    >
+                      All brands A–Z
+                    </Link>
+                  </div>
+                  <div className="grid grid-cols-4 gap-x-4 gap-y-0.5">
+                    {desktopCategories.map((category) => (
+                      <Link
+                        key={category}
+                        href={`/coupons/?category=${encodeURIComponent(category)}`}
+                        className={cn(
+                          "rounded-md px-2 py-1.5 text-[12.5px] font-semibold text-[#4d5646] transition-colors hover:bg-bg-alt hover:text-brand-dark",
+                          isCoupons &&
+                            activeCategory === category &&
+                            "bg-brand-soft font-bold text-brand-dark"
+                        )}
+                      >
+                        {category}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </nav>
 
