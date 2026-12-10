@@ -19,43 +19,6 @@
   },
   "offers": [
     {
-      "id": "e-file-7988661",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "15% Off Federal Filing Software at E-File. com",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
-      "expires": "2027-01-05",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
-    },
-    {
-      "id": "e-file-8715038",
-      "type": "deal",
-      "badge": "50%",
-      "badgeSub": "OFF",
-      "title": "50% Off – File Now with Fast Income Tax Software",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "e-file-8715028",
-      "type": "deal",
-      "badge": "25%",
-      "badgeSub": "OFF",
-      "title": "25% Off - Save on Your Tax Filing Fee",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
       "id": "e-file-8715025",
       "type": "deal",
       "badge": "40%",
@@ -64,20 +27,9 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "e-file-8715024",
-      "type": "deal",
-      "badge": "15%",
-      "badgeSub": "OFF",
-      "title": "Up to 15% Off on Orders with Coupon",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
-      "expires": "2026-12-26",
-      "verified": false,
-      "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+      "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
     },
     {
       "id": "e-file-8715023",
@@ -88,7 +40,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 0,
+      "uses": 4,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -100,7 +52,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 0,
+      "uses": 3,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -112,7 +64,55 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 0,
+      "uses": 3,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "e-file-7988661",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "15% Off Federal Filing Software at E-File. com",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
+      "expires": "2027-01-05",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "e-file-8715038",
+      "type": "deal",
+      "badge": "50%",
+      "badgeSub": "OFF",
+      "title": "50% Off – File Now with Fast Income Tax Software",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "e-file-8715028",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off - Save on Your Tax Filing Fee",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "e-file-8715024",
+      "type": "deal",
+      "badge": "15%",
+      "badgeSub": "OFF",
+      "title": "Up to 15% Off on Orders with Coupon",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
+      "expires": "2026-12-26",
+      "verified": false,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -124,7 +124,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 0,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -136,7 +136,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 0,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -148,7 +148,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 0,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -160,7 +160,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 0,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -172,7 +172,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
       "expires": "2026-12-24",
       "verified": false,
-      "uses": 0,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -184,7 +184,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
       "expires": "2026-12-22",
       "verified": false,
-      "uses": 0,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -196,7 +196,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
       "expires": "2026-12-14",
       "verified": false,
-      "uses": 0,
+      "uses": 2,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -208,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for E-file.com.",
       "expires": "2050-01-01",
       "verified": false,
-      "uses": 0,
+      "uses": 2,
       "terms": "Cannot be used in conjunction with any other offer. One per person. For full Terms & Conditions please see website. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     }
   ]

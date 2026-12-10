@@ -9,7 +9,7 @@
   "website": "fitflop.com",
   "websiteUrl": "https://www.fitflop.com",
   "founded": 0,
-  "shipping": "",
+  "shipping": "Free Shipping Included With Your Order",
   "returns": "28-day returns",
   "logo": {
     "text": "F",
@@ -19,17 +19,65 @@
   },
   "offers": [
     {
+      "id": "fitflop-8923319",
+      "type": "deal",
+      "badge": "$20",
+      "badgeSub": "OFF",
+      "title": "$20 Off – Shop Select FitFlop Items With a $100 Minimum Order for Your Birthday",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FitFlop.",
+      "expires": "2027-01-09",
+      "verified": false,
+      "uses": 2,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
+      "featured": true
+    },
+    {
+      "id": "fitflop-8923318",
+      "type": "deal",
+      "badge": "30%",
+      "badgeSub": "OFF",
+      "title": "30% Off Your Order – Shop Now",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FitFlop.",
+      "expires": "2027-01-09",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
       "id": "fitflop-8842395",
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Take 20% Off Sitewide with Promo Code",
+      "title": "20% Off Everything Sitewide",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FitFlop.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-09",
       "verified": false,
       "uses": 1,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice.",
-      "featured": true
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fitflop-8842391",
+      "type": "deal",
+      "badge": "FREE",
+      "badgeSub": "SHIPPING",
+      "title": "Free Shipping Included With Your Order",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FitFlop.",
+      "expires": "2026-12-28",
+      "verified": false,
+      "uses": 1,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fitflop-8939621",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "25% Off Select Items at FitFlop",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FitFlop.",
+      "expires": "2027-01-09",
+      "verified": false,
+      "uses": 0,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
       "id": "fitflop-8476998",
@@ -38,7 +86,7 @@
       "badgeSub": "OFF",
       "title": "Enjoy 20% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FitFlop.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-09",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -48,9 +96,9 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Save 20% Off Your Order",
+      "title": "20% Off – Save More on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FitFlop.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-09",
       "verified": false,
       "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -62,9 +110,21 @@
       "badgeSub": "OFFER",
       "title": "Get Â£15 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FitFlop.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-09",
       "verified": false,
       "uses": 4,
+      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
+    },
+    {
+      "id": "fitflop-8939620",
+      "type": "deal",
+      "badge": "25%",
+      "badgeSub": "OFF",
+      "title": "Take 25% Off With This FitFlop Code",
+      "description": "This offer requires a code. Open it on Groupon to reveal the code for FitFlop.",
+      "expires": "2027-01-09",
+      "verified": false,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -74,7 +134,7 @@
       "badgeSub": "OFF",
       "title": "Receive 20% Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FitFlop.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-09",
       "verified": false,
       "uses": 9,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -86,7 +146,7 @@
       "badgeSub": "SHIPPING",
       "title": "Receive Free Shipping on Your Order",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FitFlop.",
-      "expires": "2027-01-06",
+      "expires": "2027-01-09",
       "verified": false,
       "uses": 5,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
@@ -108,7 +168,7 @@
       "type": "deal",
       "badge": "20%",
       "badgeSub": "OFF",
-      "title": "Receive 20% Off Your Purchase",
+      "title": "20% Off the Purchase Price",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FitFlop.",
       "expires": "2026-12-28",
       "verified": false,
@@ -120,19 +180,7 @@
       "type": "deal",
       "badge": "DEAL",
       "badgeSub": "OFFER",
-      "title": "Get Â£15 Off Your Purchase",
-      "description": "This offer requires a code. Open it on Groupon to reveal the code for FitFlop.",
-      "expires": "2026-12-28",
-      "verified": false,
-      "uses": 0,
-      "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
-    },
-    {
-      "id": "fitflop-8842391",
-      "type": "deal",
-      "badge": "FREE",
-      "badgeSub": "SHIPPING",
-      "title": "Receive Free Shipping on Your Order",
+      "title": "£15 Off Your Purchase",
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FitFlop.",
       "expires": "2026-12-28",
       "verified": false,
@@ -160,7 +208,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FitFlop.",
       "expires": "2026-12-26",
       "verified": false,
-      "uses": 1,
+      "uses": 0,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -220,7 +268,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FitFlop.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 2,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {
@@ -280,7 +328,7 @@
       "description": "This offer requires a code. Open it on Groupon to reveal the code for FitFlop.",
       "expires": "2026-12-19",
       "verified": false,
-      "uses": 5,
+      "uses": 1,
       "terms": "One per person. For full Terms & Conditions please see website. Cannot be used in conjunction with any other offer. Available whilst stocks last. All brands reserve the right to remove any offer without giving prior notice."
     },
     {

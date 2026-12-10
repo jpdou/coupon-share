@@ -70,6 +70,46 @@ go run . -brand https://www.groupon.com/coupons/jeulia
 
 商户启动时会自动探测 Chrome：`-chrome` → `CHROME_PATH` → Windows 的 Chrome/Edge 安装目录 → macOS/Linux 常见路径。探测失败会直接报错退出；确实要用原生 HTTP 请显式加 `-no-browser`。
 
+## 重点商户筛选（top-merchants）
+
+从构建期摘要 `data/generated/catalog.json` 中挑选重点商户，只读这一个文件，不会扫描 `data/merchants/` 下的商户 JSON：
+
+```bash
+cd crawler
+go run ./cmd/top-merchants -category Jewelry
+go run ./cmd/top-merchants -category "Home & Living" -limit 50
+```
+
+`-category` 必填，大小写不敏感，按 catalog 的 `category` 字段精确匹配。
+
+排序规则：
+
+1. `offerCount`（优惠条数）降序；
+2. `reviews`（评价数）降序；
+3. `rating`（评分）降序；
+4. `name` 升序（大小写不敏感），最后以 `slug` 升序兜底，保证结果稳定。
+
+| 参数 | 默认值 | 说明 |
+| --- | --- | --- |
+| `-category` | 必填 | 要筛选的分类，大小写不敏感 |
+| `-limit` | `100` | 最大输出商户数；匹配不足时输出实际数量并打印警告 |
+| `-catalog` | 自动探测 `data/generated/catalog.json` | catalog 文件路径 |
+| `-out` | catalog 同目录的 `top-merchants.csv` | CSV 输出路径 |
+
+输出列为 `slug,名称,分类,优惠数,评价数,评分`。不同分类同时使用时，建议通过 `-out` 指定不同文件名，避免覆盖。
+
+## 全部商户导出（all-merchants）
+
+从同一个 `data/generated/catalog.json` 导出全部商户，字段和排序规则与 `top-merchants` 一致，同样不会扫描 `data/merchants/`：
+
+```bash
+cd crawler
+go run ./cmd/all-merchants
+go run ./cmd/all-merchants -out ../data/generated/all-merchants.csv
+```
+
+默认写入 `data/generated/all-merchants.csv`，列为 `slug,名称,分类,优惠数,评价数,评分`，排序为优惠数降序 → 评价数降序 → 评分降序 → 名称升序 → slug 升序。可通过 `-catalog`、`-out` 调整输入输出路径。
+
 ## 商户发现、队列与断点续抓
 
 - **队列来源**：`brands.txt` 由 `-discover-html` 从保存的 `https://www.groupon.com/coupons/all-brands` 页面解析生成，只保留单段路径 `/coupons/<slug>`，自动去重、排序，并排除 `all-brands`、`categories`、`seasonal` 等导航页。原 `seeds.txt` 已移除；临时指定商户请用 `-brand`。
