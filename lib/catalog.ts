@@ -162,3 +162,15 @@ export function getSimilarStores(store: Store, limit = 3): StoreSummary[] {
 
   return sameCategory.slice(0, limit);
 }
+
+/** Same-category stores only, for the "more in this category" section. */
+export function getSameCategoryStores(
+  store: Store,
+  limit = 5
+): StoreSummary[] {
+  return getAllStoreSummaries()
+    .filter(
+      (item) => item.slug !== store.slug && item.category === store.category
+    )
+    .slice(0, limit);
+}

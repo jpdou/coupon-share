@@ -4,16 +4,23 @@ import Link from "next/link";
 import { useState } from "react";
 import type { CouponOffer } from "@/lib/data";
 import { copyText } from "@/lib/clipboard";
-import { cn, formatDate } from "@/lib/utils";
+import {
+  offerApplicability,
+  offerExpiryLabel,
+  offerMinimumSpend,
+} from "@/lib/store-content";
+import { cn } from "@/lib/utils";
 import { Icon } from "./Icons";
 import { useSaved } from "./SavedProvider";
 
 export function CouponCard({
   offer,
   showStore = false,
+  showOfferDetails = false,
 }: {
   offer: CouponOffer;
   showStore?: boolean;
+  showOfferDetails?: boolean;
 }) {
   const { isSaved, toggle, notify } = useSaved();
   const [revealed, setRevealed] = useState(false);
@@ -82,18 +89,65 @@ export function CouponCard({
           {offer.description}
         </p>
 
-        <div className="mt-px flex flex-wrap gap-4 text-[11.5px] text-[#8b9483]">
-          <span className="inline-flex items-center">
-            <Icon name="clock" className="mr-1 h-[13px] w-[13px]" />
-            Expires {formatDate(offer.expires)}
-          </span>
-          {offer.uses ? (
+        {showOfferDetails ? (
+          <>
+            <dl className="mt-1 grid grid-cols-2 gap-x-4 gap-y-2 rounded-xl border border-[#e9f0e3] bg-[#f8fbf5] p-3 text-[11.5px] sm:grid-cols-4">
+              <div>
+                <dt className="text-[10px] font-bold uppercase tracking-[0.7px] text-[#98a091]">
+                  Applies to
+                </dt>
+                <dd className="mt-0.5 font-semibold text-[#3c4636]">
+                  {offerApplicability(offer.title)}
+                </dd>
+              </div>
+              <div>
+                <dt className="text-[10px] font-bold uppercase tracking-[0.7px] text-[#98a091]">
+                  Minimum spend
+                </dt>
+                <dd className="mt-0.5 font-semibold text-[#3c4636]">
+                  {offerMinimumSpend(offer.title) ?? "No minimum stated"}
+                </dd>
+              </div>
+              <div>
+                <dt className="text-[10px] font-bold uppercase tracking-[0.7px] text-[#98a091]">
+                  Valid until
+                </dt>
+                <dd className="mt-0.5 font-semibold text-[#3c4636]">
+                  {offerExpiryLabel(offer)}
+                </dd>
+              </div>
+              <div>
+                <dt className="text-[10px] font-bold uppercase tracking-[0.7px] text-[#98a091]">
+                  Verification status
+                </dt>
+                <dd className="mt-0.5 font-semibold text-[#3c4636]">
+                  {offer.verified ? "Verified" : "Not yet verified"}
+                </dd>
+              </div>
+            </dl>
+            {offer.uses ? (
+              <div className="flex flex-wrap gap-4 text-[11.5px] text-[#8b9483]">
+                <span className="inline-flex items-center">
+                  <Icon name="users" className="mr-1 h-[13px] w-[13px]" />
+                  {offer.uses.toLocaleString("en-US")} used today
+                </span>
+              </div>
+            ) : null}
+          </>
+        ) : (
+          <div className="mt-px flex flex-wrap gap-4 text-[11.5px] text-[#8b9483]">
             <span className="inline-flex items-center">
-              <Icon name="users" className="mr-1 h-[13px] w-[13px]" />
-              {offer.uses.toLocaleString("en-US")} used today
+              <Icon name="clock" className="mr-1 h-[13px] w-[13px]" />
+              Expires {offerExpiryLabel(offer)}
             </span>
-          ) : null}
-        </div>
+            {offer.uses ? (
+              <span className="inline-flex items-center">
+                <Icon name="users" className="mr-1 h-[13px] w-[13px]" />
+                {offer.uses.toLocaleString("en-US")} used today
+              </span>
+            ) : null}
+          </div>
+        )}
 
         {offer.terms ? (
           <details className="text-[11.5px] text-[#8b9483]">

@@ -7,7 +7,13 @@ import { CouponCard } from "./CouponCard";
 
 type Filter = "all" | "code" | "deal";
 
-export function OfferList({ store }: { store: Store }) {
+export function OfferList({
+  store,
+  showOfferDetails = false,
+}: {
+  store: Store;
+  showOfferDetails?: boolean;
+}) {
   const [filter, setFilter] = useState<Filter>("all");
   const codeCount = store.offers.filter((offer) => offer.type === "code").length;
   const dealCount = store.offers.filter((offer) => offer.type === "deal").length;
@@ -42,6 +48,7 @@ export function OfferList({ store }: { store: Store }) {
             <CouponCard
               key={offer.id}
               offer={{ ...offer, store }}
+              showOfferDetails={showOfferDetails}
             />
           ))
         ) : (

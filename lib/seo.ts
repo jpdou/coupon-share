@@ -1,4 +1,5 @@
 import type { Offer, Store, StoreSummary } from "./data";
+import { splitOffers } from "./store-content";
 import { bestPercent } from "./utils";
 
 export const SITE_URL = (
@@ -22,41 +23,6 @@ export function topOfferOf(store: Store): Offer | undefined {
   return [...store.offers].sort(
     (a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured))
   )[0];
-}
-
-/** FAQ copy shared by the visible accordion and the FAQPage JSON-LD. */
-export function getStoreFaqs(store: Store): { question: string; answer: string }[] {
-  const percent = bestPercent(store);
-  const topOffer = topOfferOf(store);
-
-  return [
-    {
-      question: `How do I use a ${store.name} coupon code?`,
-      answer: `Add your items to the cart on ${store.website}, then paste the code into the promo code box at checkout and apply it. The discount should appear before you confirm payment.`,
-    },
-    {
-      question: `Are these ${store.name} coupon codes verified?`,
-      answer: `Offers marked "Verified" have been tested by our team and confirmed with the merchant. Codes can still expire early if the store changes its promotion, so check the expiry date before you shop.`,
-    },
-    {
-      question: `What is the best ${store.name} discount right now?`,
-      answer: topOffer
-        ? percent
-          ? `Our strongest current offer is ${topOffer.title} — up to ${percent}% off. It is updated daily, so bookmark this page before your next order.`
-          : `Our strongest current offer is ${topOffer.title}. It is updated daily, so bookmark this page before your next order.`
-        : `We don't have a live ${store.name} offer right now. New codes are checked every day, so check back soon or browse similar stores.`,
-    },
-    {
-      question: `Can I combine multiple ${store.name} coupons?`,
-      answer:
-        "Most stores allow only one promo code per order, and some exclude clearance or gift cards. Check the terms under each offer for the exact restrictions.",
-    },
-    {
-      question: `When are new ${store.name} coupons added?`,
-      answer:
-        "We scan for new offers every day and publish fresh codes as soon as they are confirmed. Save this store or join our weekly email to get them first.",
-    },
-  ];
 }
 
 export function websiteJsonLd() {
@@ -115,7 +81,7 @@ export function storeJsonLd(store: Store) {
     description: store.about,
     url: store.websiteUrl,
     sameAs: [store.websiteUrl],
-    foundingDate: String(store.founded),
+    ...(store.founded ? { foundingDate: String(store.founded) } : {}),
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: store.rating,
@@ -219,10 +185,14 @@ export function storesItemListJsonLd(stores: StoreSummary[]) {
 }
 
 export function storeSummary(store: Store): string {
-  const percent = bestPercent(store);
-  const discount = percent ? `up to ${percent}% off` : "fresh deals daily";
+  const { active } = splitOffers(store.offers);
+  const percent = bestPercent({ offers: active });
+  const discount = percent ? `up to ${percent}% off` : "current deals";
   const tagline = /[.!?]$/.test(store.tagline)
     ? store.tagline
     : `${store.tagline}.`;
-  return `${store.name} coupons and promo codes: ${store.offers.length} live offers with ${discount}. ${tagline}`;
+  const count = active.length
+    ? `${active.length} active offers`
+    : "no active offers right now";
+  return `${store.name} coupons and promo codes: ${count} with ${discount}. ${tagline}`;
 }
